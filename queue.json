@@ -1,16 +1,6 @@
 {
   "IT / AI": [
     {
-      "title": "AI made self-hosting fun again",
-      "link": "https://janlukas.blog/posts/ai-self-hosting",
-      "summary": "<p>Article URL: <a href=\"https://janlukas.blog/posts/ai-self-hosting\">https://janlukas.blog/posts/ai-self-hosting</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50660180\">https://news.ycombinator.com/item?id=50660180</a></p>\n<p>Points: 163</p>\n<p># Comments: 94</p>",
-      "published": "2026-11-26T21:47:45+00:00",
-      "source": "Hacker News: Front Page",
-      "ai_summary": "Розвиток штучного інтелекту знову зробив самостійне розгортання та хостинг серверів захопливим і доступним заняттям. Ентузіасти знаходять нові способи запускати та керувати власними AI-моделями вдома.",
-      "ai_title": "Штучний інтелект повернув інтерес до локального хостингу",
-      "video_keywords": "server rack, blinking lights, computer screen, developer typing"
-    },
-    {
       "title": "The need for a formally verifiable mainstream programming language",
       "link": "https://blainehansen.me/post/mainstream-verifiable-language/",
       "summary": "<p>Article URL: <a href=\"https://blainehansen.me/post/mainstream-verifiable-language/\">https://blainehansen.me/post/mainstream-verifiable-language/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50663089\">https://news.ycombinator.com/item?id=50663089</a></p>\n<p>Points: 10</p>\n<p># Comments: 2</p>",
@@ -179,6 +169,36 @@
       "ai_summary": "Amazon випустила пристрій Alexa Photo Frame, який пропонує функціонал екрана Echo Show, але позбавлений дратівливих елементів інтерфейсу. Гаджет створений спеціально для зручного та естетичного перегляду сімейних фотографій.",
       "ai_title": "Нова цифрової фоторамка від Amazon без зайвих функцій",
       "video_keywords": "digital photo frame, living room interior, family photos, modern home decor"
+    },
+    {
+      "title": "Werner Vogels' Tech predictions for 2027 and beyond",
+      "link": "https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html",
+      "summary": "<p>Article URL: <a href=\"https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html\">https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50681878\">https://news.ycombinator.com/item?id=50681878</a></p>\n<p>Points: 5</p>\n<p># Comments: 4</p>",
+      "published": "2026-11-28T20:47:38+00:00",
+      "source": "Hacker News: Front Page",
+      "ai_summary": "Головний технологічний директор Amazon Вернер Фогельс поділився своїм баченням майбутнього індустрії. Його прогнози охоплюють ключові тренди розвитку хмарних технологій, штучного інтелекту та розподілених систем на найближчі роки.",
+      "ai_title": "Технологічні прогнози від Вернера Фогельса на 2027 рік і далі",
+      "video_keywords": "futuristic city, server room, glowing screens, digital data"
+    },
+    {
+      "title": "Gmail \"Send as\" ends January 2027",
+      "link": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+      "summary": "<p>Article URL: <a href=\"https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing\">https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50681509\">https://news.ycombinator.com/item?id=50681509</a></p>\n<p>Points: 166</p>\n<p># Comments: 121</p>",
+      "published": "2026-11-28T20:07:37+00:00",
+      "source": "Hacker News: Front Page",
+      "ai_summary": "Користувачі Gmail зіштовхнуться з важливою зміною в роботі поштового сервісу. Популярна функція надсилання листів від імені інших адрес буде остаточно закрита на початку 2027 року, що змусить багатьох шукати альтернативні рішення.",
+      "ai_title": "Функція \"Send as\" у Gmail припинить роботу у січні 2027 року",
+      "video_keywords": "person typing laptop, smartphone screen, inbox notification, office desk"
+    },
+    {
+      "title": "Language Modeling Is Compression [pdf]",
+      "link": "https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf",
+      "summary": "<p>Article URL: <a href=\"https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf\">https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50681474\">https://news.ycombinator.com/item?id=50681474</a></p>\n<p>Points: 34</p>\n<",
+      "published": "2026-11-28T20:03:12+00:00",
+      "source": "Hacker News: Front Page",
+      "ai_summary": "Наукова робота досліджує глибокий зв'язок між можливостями мовних моделей та алгоритмами стиснення інформації. Дослідження доводить, що передбачення наступного токена в ШІ еквівалентне ефективному стисненню даних.",
+      "ai_title": "Мовне моделювання як процес стиснення даних",
+      "video_keywords": "matrix code, digital data stream, glowing server racks, futuristic computer interface"
     }
   ],
   "Бізнес / Стартапи": [
@@ -191,49 +211,29 @@
       "ai_summary": "Компанія Sakana AI розробляє власні моделі штучного інтелекту не лише для національної безпеки, а й для підсилення промислової конкурентоспроможності Японії. Локальні технології мають допомогти країні зайняти лідерські позиції на світовому ринку AI. Стартап фокусується на унікальних архітектурних рішеннях та адаптації під азійський ринок.",
       "ai_title": "Японський стартап Sakana AI створює національні моделі штучного інтелекту",
       "video_keywords": "artificial intelligence, server room, coding laptop, futuristic technology"
+    },
+    {
+      "title": "Iran reportedly used Starlink in military operations against U.S.",
+      "link": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+      "summary": "Sounds like SpaceX CEO Elon Musk was not happy when he found out.",
+      "published": "2026-11-28T22:28:01+00:00",
+      "source": "TechCrunch",
+      "ai_summary": "З'явилися повідомлення про те, що Іран задіяв супутниковий інтернет від Starlink під час військових дій проти американських сил. Це викликало серйозне занепокоєння та, за чутками, неабияк розлютило генерального директора SpaceX Ілона Маска.",
+      "ai_title": "Іран нібито використовував термінали Starlink у військових операціях проти США",
+      "video_keywords": "satellite dish, antenna, military operation, desert"
+    },
+    {
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "published": "2026-11-28T20:45:00+00:00",
+      "source": "TechCrunch",
+      "ai_summary": "Компанія Anthropic змушена реагувати на гучні звинувачення про те, що їхній чат-бот Claude нібито запрограмований на саботаж певних видів завдань. Розробники рішуче спростовують ці чутки, намагаючись зберегти довіру користувачів до своєї технології.",
+      "ai_title": "Anthropic заперечує звинувачення у навмисному саботажі робіт штучним інтелектом Claude",
+      "video_keywords": "artificial intelligence, futuristic interface, coding, computer screen"
     }
   ],
   "Крипта": [
-    {
-      "title": "Binance completes withdrawal recovery four weeks after $6.3B hack",
-      "link": "https://cointelegraph.com/news/binance-completes-withdrawal-recovery-four-weeks-after-63b-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Binance completes withdrawal recovery four weeks after $6.3B hack\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8CRF7Q3J730C588BDSC03H1/hi-why-has-central-bank-of-brazil-included-crypto-assets-in-trade-balance-new-2.png\" /></p><p>The announcement concludes a phased withdrawal reco",
-      "published": "2026-11-26T21:33:47+00:00",
-      "source": "Cointelegraph.com News",
-      "ai_summary": "Криптовалютна біржа Binance успішно завершила процес відновлення функцій виведення активів через чотири тижні після масштабного злому на 6,3 мільярда доларів. Це значний крок до стабілізації роботи платформи та повернення повної довіри користувачів після однієї з найбільших кібератак в індустрії.",
-      "ai_title": "Binance відновила виведення коштів після мащабного хакерського злому",
-      "video_keywords": "cryptocurrency exchange, digital screen, financial trading, data security"
-    },
-    {
-      "title": "BNB Chain details new layer-1 for trading, private finance and AI",
-      "link": "https://cointelegraph.com/news/bnb-chain-details-new-layer-1-trading-private-finance-ai?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"BNB Chain details new layer-1 for trading, private finance and AI\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8CNTJ5QY7JX07X77DZB8QA2/hi-malaysian-gvnt-backed-coin-1st-coin-to-fund-political-campaigns3.png\" /></p><p>\nThe proposed network will operate alongside BNB Smart Chain an",
-      "published": "2026-11-26T21:42:43+00:00",
-      "source": "Cointelegraph.com News",
-      "ai_summary": "Команда BNB Chain представила концепцію нової мережі першого рівня, яка буде орієнтована на торгові операції, конфіденційні фінанси та проєкти зі штучного інтелекту. Цей блокчейн функціонуватиме паралельно з уже існуючою мережею BNB Smart Chain для розширення її можливостей.",
-      "ai_title": "BNB Chain анонсувала новий блокчейн першого рівня для торгівлі та штучного інтелекту",
-      "video_keywords": "blockchain technology, server rack, digital network, glowing lines"
-    },
-    {
-      "title": "UK is ‘getting it wrong’ on DeFi regulation, says Coinbase",
-      "link": "https://cointelegraph.com/news/uk-wrong-defi-regulation-coinbase?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"UK is ‘getting it wrong’ on DeFi regulation, says Coinbase\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8CJBJZM1MK2FZDDPQ6PK8RE/token-character-pushing-gavel.png\" /></p><p>Coinbase and Stand With Crypto argue that the FCA’s proposed DeFi rules could leave UK users without regulat",
-      "published": "2026-11-26T21:13:53+00:00",
-      "source": "Cointelegraph.com News",
-      "ai_summary": "Представники біржі Coinbase та організації Stand With Crypto заявляють, що регуляторні ініціативи Великої Британії щодо децентралізованих фінансів є помилковими. На їхню думку, нові правила від FCA можуть залишити британських користувачів без належного захисту та витіснити інновації з країни.",
-      "ai_title": "Coinbase критикує підхід Великої Британії до регулювання DeFi",
-      "video_keywords": "london parliament, legal gavel, financial district, businessman talking"
-    },
-    {
-      "title": "Binance says customer withdrawals are fully restored, four weeks after the $6.3 billion hack",
-      "link": "https://www.coindesk.com/markets/2026/11/27/binance-says-its-withdrawal-suspension-is-over-four-weeks-after-a-usd6-3-billion-hack",
-      "summary": "",
-      "published": "2026-11-27T04:45:47+00:00",
-      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-      "ai_summary": "Криптовалютна біржа Binance повністю відновила роботу систем виведення коштів для клієнтів. Це сталося через чотири тижні після масштабного зламу, в результаті якого було викрадено понад 6 мільярдів доларів.",
-      "ai_title": "Binance відновила виведення коштів після масивної хакерської атаки",
-      "video_keywords": "cryptocurrency exchange, digital dashboard, smartphone screen, trading graphs"
-    },
     {
       "title": "Ethereum's much-awaited Glamsterdam upgrade cleared for December test. Here's what to know",
       "link": "https://www.coindesk.com/tech/2026/11/27/ethereum-s-much-awaited-glamsterdam-upgrade-cleared-for-december-test-here-s-what-to-know",
