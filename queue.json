@@ -1,66 +1,6 @@
 {
   "IT / AI": [
     {
-      "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
-      "link": "https://research.google/blog/supercharging-transformer-residual-connections/",
-      "summary": "<p>Article URL: <a href=\"https://research.google/blog/supercharging-transformer-residual-connections/\">https://research.google/blog/supercharging-transformer-residual-connections/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50672565\">https://news.ycombinator.com/item?id=50672565</a></p>\n<p>Points: 6</p>\n<p># Comments: 1</p>",
-      "published": "2026-11-27T23:06:29+00:00",
-      "source": "Hacker News: Front Page",
-      "ai_summary": "Компанія Google розробила новий метод DeepCrossAttention, який дозволяє значно прискорити роботу моделей штучного інтелекту без втрати їхньої якості. Цей підхід покращує обробку даних у нейромережах, роблячи їх продуктивнішими до трьох разів.",
-      "ai_title": "Google представила алгоритм DeepCrossAttention для прискорення штучного інтелекту",
-      "video_keywords": "artificial intelligence, server room, computer screen, data center"
-    },
-    {
-      "title": "Why drivers want cheap, dumb cars again",
-      "link": "https://slate.com/business/2026/11/dumb-cars-cheap-low-tech.html",
-      "summary": "<p>Article URL: <a href=\"https://slate.com/business/2026/11/dumb-cars-cheap-low-tech.html\">https://slate.com/business/2026/11/dumb-cars-cheap-low-tech.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50672762\">https://news.ycombinator.com/item?id=50672762</a></p>\n<p>Points: 21</p>\n<p># Comments: 3</p>",
-      "published": "2026-11-27T23:39:15+00:00",
-      "source": "Hacker News: Front Page",
-      "ai_summary": "На тлі перенасичення сучасних машин складними сенсорними екранами та зайвою електронікою зростає попит на базові авто. Водії втомлюються від постійних збоїв софту та шукають надійність у мінімалізмі.",
-      "ai_title": "Чому водії знову обирають прості та дешеві автомобілі",
-      "video_keywords": "driving old car, dashboard, steering wheel, road trip"
-    },
-    {
-      "title": "Tabernetes: A Kubernetes cluster whose nodes are browser tabs",
-      "link": "https://tabernet.es/",
-      "summary": "<p>Article URL: <a href=\"https://tabernet.es/\">https://tabernet.es/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50672521\">https://news.ycombinator.com/item?id=50672521</a></p>\n<p>Points: 10</p>\n<p># Comments: 3</p>",
-      "published": "2026-11-27T23:00:30+00:00",
-      "source": "Hacker News: Front Page",
-      "ai_summary": "Розробники створили незвичний проєкт, який перетворює звичайні вкладки інтернет-браузера на повноцінні вузли кластера Kubernetes. Це експериментальне рішення демонструє нові підходи до розподілених обчислень.",
-      "ai_title": "Tabernetes: кластер Kubernetes, де вузлами є вкладки браузера",
-      "video_keywords": "web browser, laptop screen, typing code, programmer working"
-    },
-    {
-      "title": "9/UX: a Macintosh-inspired desktop for 9front",
-      "link": "https://progrium.github.io/9ux/",
-      "summary": "<p>Article URL: <a href=\"https://progrium.github.io/9ux/\">https://progrium.github.io/9ux/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50672008\">https://news.ycombinator.com/item?id=50672008</a></p>\n<p>Points: 48</p>\n<p># Comments: 9</p>",
-      "published": "2026-11-27T21:48:14+00:00",
-      "source": "Hacker News: Front Page",
-      "ai_summary": "Ентузіасти створили ностальгійний десктопний інтерфейс 9/UX, натхнений легендарними комп'ютерами Macintosh для системи 9front. Проєкт поєднує ретро-дизайн із сучасними можливостями операційних систем.",
-      "ai_title": "9/UX: новий інтерфейс у стилі класичного Macintosh",
-      "video_keywords": "vintage computer, retro tech, old monitor, typing keyboard"
-    },
-    {
-      "title": "This purple electric Chinese minivan can go up to 559 miles on a charge",
-      "link": "https://www.theverge.com/transportation/1044706/this-purple-electric-chinese-minivan-can-go-up-to-559-miles-on-a-charge",
-      "summary": "Electric minivans could be the ultimate in utility, with room for passengers, gear, and huge batteries. While VW's ID Buzz only gave us 200 miles on a charge in 2023, China's BYD has just announced a flagship purple peoplemover that can go an estimated 559 miles (900 km) on electricity. It's called the BYD Whale, [&#8230;]",
-      "published": "2026-11-28T00:02:49+00:00",
-      "source": "The Verge",
-      "ai_summary": "Компанія BYD представила новий електричний мінівен у яскравому кольорі, здатний подолати до 900 кілометрів на одному заряді. Автомобіль поєднує місткий салон для пасажирів та передові акумуляторні технології.",
-      "ai_title": "Китайський мінівен на електротязі вражає запасом ходу",
-      "video_keywords": "electric car, charging station, futuristic vehicle, driving highway"
-    },
-    {
-      "title": "Physics Breakthrough Simulator",
-      "link": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
-      "summary": "<p>Article URL: <a href=\"https://pages.ethanmdavidson.com/ai-physics-breakthrough\">https://pages.ethanmdavidson.com/ai-physics-breakthrough</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50678273\">https://news.ycombinator.com/item?id=50678273</a></p>\n<p>Points: 64</p>\n<p># Comments: 11</p>",
-      "published": "2026-11-28T14:52:45+00:00",
-      "source": "Hacker News: Front Page",
-      "ai_summary": "Розроблено новий інструмент на базі штучного інтелекту, призначений для моделювання та прогнозування наукових проривів у фізиці. Ця система допомагає дослідникам швидше тестувати гіпотези та аналізувати складні фізичні процеси.",
-      "ai_title": "Симулятор проривів у фізиці за допомогою штучного інтелекту",
-      "video_keywords": "scientific laboratory, computer screen, data visualization, physics formulas"
-    },
-    {
       "title": "Police reportedly turn water cannons on protesters outside Meta offices in India",
       "link": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices",
       "summary": "Police in the Indian state of Haryana turned water cannons on protesters from the opposition Congress party outside Meta's offices, according to Reuters. The protests are just the latest from the party's youth wing, which has accused Meta of bowing to pressure from Prime Minister Narendra &#8203;Modi's Bharatiya Janata Party (BJP) and censoring Congress party [&#8230;]",
@@ -199,6 +139,56 @@
       "ai_summary": "На тлі стагнації ринку графічних чіпів та зростання цін на оперативну пам'ять покупка нового ноутбука стала складним завданням. Проте розпродажі допомагають знайти моделі, які пропонують максимальну продуктивність GPU за розумні гроші.",
       "ai_title": "Ігрові ноутбуки зі знижками: як обрати найкращу відеокарту за вигідною ціною",
       "video_keywords": "gaming laptop, keyboard lighting, playing video game, desk setup"
+    },
+    {
+      "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
+      "link": "https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4",
+      "summary": "<p>Article URL: <a href=\"https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4\">https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50694304\">https://news.ycombinator.com/item?id=50694304</a></p>\n<p>Points: 26</p>\n<p># Comments: 2</p>",
+      "published": "2026-11-30T00:53:27+00:00",
+      "source": "Hacker News: Front Page",
+      "ai_summary": "Компанія Nvidia планує зменшити обсяги постачання ігрових графічних чипів на 20-30% у четвертому кварталі. Це може призвести до дефіциту та зростання цін на відеокарти для ПК на ринку.",
+      "ai_title": "Nvidia знову скорочує постачання відеокарт для геймерів",
+      "video_keywords": "computer graphics card, microchip, factory assembly line, computer hardware"
+    },
+    {
+      "title": "Claude and I found a dwarf planet candidate",
+      "link": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "summary": "<p><a href=\"https://www.scientificamerican.com/article/amateur-astronomers-and-ai-spot-a-potential-dwarf-planet/\" rel=\"nofollow\">https://www.scientificamerican.com/article/amateur-astronome...</a></p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50693649\">https://news.ycombinator.com/item?id=50693649</a></p>\n<p>Points: 135</p>\n<p># Comments: 61</p>",
+      "published": "2026-11-29T23:39:37+00:00",
+      "source": "Hacker News: Front Page",
+      "ai_summary": "Аматори-астрономи спільно зі штучним інтелектом Claude виявили новий небесний об'єкт, який може виявитися карликовою планетою. Це демонструє зростаючу роль сучасних нейромереж у наукових відкриттях та аналізі космічних даних.",
+      "ai_title": "Штучний інтелект допогiг відкрити потенційну карликову планету",
+      "video_keywords": "telescope, starry night sky, astronomer working, laptop screen cosmos"
+    },
+    {
+      "title": "Cyanobacterium can adapt to simulated Martian conditions",
+      "link": "https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/",
+      "summary": "<p>Article URL: <a href=\"https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/\">https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50693623\">https://news.ycombinator.com/item?id=50693623",
+      "published": "2026-11-29T23:36:54+00:00",
+      "source": "Hacker News: Front Page",
+      "ai_summary": "Вчені з'ясували, що ціанобактерії здатні виживати та змінювати метаболізм під час симуляції марсіанського середовища. Це відкриття має величезне значення для майбутніх космічних місій та створення систем життєзабезпечення.",
+      "ai_title": "Земні бактерії адаптувалися до умов Марса",
+      "video_keywords": "laboratory microscope, petri dish, mars landscape, green bacteria"
+    },
+    {
+      "title": "Self-hosted software development factory",
+      "link": "https://kudmitry.com/articles/self-hosted-software-development-factory/",
+      "summary": "<p>Article URL: <a href=\"https://kudmitry.com/articles/self-hosted-software-development-factory/\">https://kudmitry.com/articles/self-hosted-software-development-factory/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50693617\">https://news.ycombinator.com/item?id=50693617</a></p>\n<p>Points: 40</p>\n<p># Comments: 21</p>",
+      "published": "2026-11-29T23:36:19+00:00",
+      "source": "Hacker News: Front Page",
+      "ai_summary": "Експерти обговорюють концепцію створення повністю самостійних середовищ для розробки софту. Такі системи здатні автоматизувати значну частину процесу написання та тестування коду без участі людини.",
+      "ai_title": "Автономна фабрика розробки програмного забезпечення",
+      "video_keywords": "developer typing keyboard, multiple monitors code, server room, modern office"
+    },
+    {
+      "title": "Post-Quantum Encryption Adoption",
+      "link": "https://radar.cloudflare.com/post-quantum",
+      "summary": "<p>Article URL: <a href=\"https://radar.cloudflare.com/post-quantum\">https://radar.cloudflare.com/post-quantum</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50693569\">https://news.ycombinator.com/item?id=50693569</a></p>\n<p>Points: 77</p>\n<p># Comments: 22</p>",
+      "published": "2026-11-29T23:31:48+00:00",
+      "source": "Hacker News: Front Page",
+      "ai_summary": "Компанія Cloudflare поділилася новими даними щодо впровадження постквантових алгоритмів безпеки. Індустрія починає активну підготовку до ери квантових комп'ютерів, які зможуть зламати сучасні методи захисту даних.",
+      "ai_title": "Перехід інтернет-ресурсів на постквантове шифрування",
+      "video_keywords": "cyber security digital lock, server racks blinking lights, matrix code, futuristic computer screen"
     }
   ],
   "Бізнес / Стартапи": [
@@ -261,6 +251,16 @@
       "ai_summary": "Нові електронні беруші QuietOn 4 ефективно блокують гучні звуки навколишнього середовища, проте мають суттєвий мінус. Пристрої коштують понад 300 доларів, що робить їх доволі дорогим задоволенням для повсякденного використання.",
       "ai_title": "Преміальні беруші QuietOn 4: захист від шуму за високу ціну",
       "video_keywords": "person inserting earplugs, quiet meditation, busy city street, traffic noise hands"
+    },
+    {
+      "title": "India’s Astrobase raises $75M to build SpaceX-style reusable rockets",
+      "link": "https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/",
+      "summary": "The Bengaluru-based startup is targeting its first orbital launch in 2029 with a rocket powered by an engine using the same combustion cycle as SpaceX's Raptor.",
+      "published": "2026-11-30T00:00:00+00:00",
+      "source": "TechCrunch",
+      "ai_summary": "Космічний стартап із Бенгалуру планує здійснити свій перший орбітальний запуск до 2029 року. Компанія розробляє ракету з двигуном, який використовує той самий тип циклу згоряння, що й двигуни Raptor від SpaceX.",
+      "ai_title": "Індійський стартап Astrobase залучив $75 млн на створення багаторазових ракет",
+      "video_keywords": "rocket launch, space center, engineers working, futuristic spacecraft"
     }
   ],
   "Крипта": [
