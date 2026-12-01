@@ -1,76 +1,6 @@
 {
   "IT / AI": [
     {
-      "title": "Police reportedly turn water cannons on protesters outside Meta offices in India",
-      "link": "https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices",
-      "summary": "Police in the Indian state of Haryana turned water cannons on protesters from the opposition Congress party outside Meta's offices, according to Reuters. The protests are just the latest from the party's youth wing, which has accused Meta of bowing to pressure from Prime Minister Narendra &#8203;Modi's Bharatiya Janata Party (BJP) and censoring Congress party [&#8230;]",
-      "published": "2026-11-28T16:04:47+00:00",
-      "source": "The Verge",
-      "ai_summary": "Поліція в індійському штаті Хар'яна використала водомети проти протестувальників біля офісу компанії Meta. Активісти звинувачують технологічного гіганта в цензурі та потаканні чинній владі країни.",
-      "ai_title": "Поліція застосувала водомети проти протестувальників біля офісу Meta в Індії",
-      "video_keywords": "protest crowd, police water cannon, office building, riot police"
-    },
-    {
-      "title": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run",
-      "link": "https://github.com/RiccardoSottini/AffrescoUI",
-      "summary": "<p>Article URL: <a href=\"https://github.com/RiccardoSottini/AffrescoUI\">https://github.com/RiccardoSottini/AffrescoUI</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50677861\">https://news.ycombinator.com/item?id=50677861</a></p>\n<p>Points: 35</p>\n<p># Comments: 34</p>",
-      "published": "2026-11-28T14:09:39+00:00",
-      "source": "Hacker News: Front Page",
-      "ai_summary": "Представлено новий проєкт, що дозволяє розробникам та штучному інтелекту динамічно змінювати код нативних програм мовою Clojure під час їх виконання. Це відкриває нові можливості для адаптивного та надзвичайно гнучкого програмування.",
-      "ai_title": "Створення нативних додатків, які штучний інтелект перепрограмовує \"на льоту\"",
-      "video_keywords": "coding on laptop, software developer, digital interface, programming code"
-    },
-    {
-      "title": "Google will soon share Android developers' addresses publicly",
-      "link": "https://www.engadget.com/2329389/google-will-soon-share-android-developers-addresses-publicly/",
-      "summary": "<p>Article URL: <a href=\"https://www.engadget.com/2329389/google-will-soon-share-android-developers-addresses-publicly/\">https://www.engadget.com/2329389/google-will-soon-share-android-developers-addresses-publicly/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50678026\">https://news.ycombinator.com/item?id=50678026</a></p>\n<p>Points: 32</p>\n<p># Comments: 9</p>",
-      "published": "2026-11-28T14:23:44+00:00",
-      "source": "Hacker News: Front Page",
-      "ai_summary": "Компанія Google оголосила про зміни в політиці магазину додатків, згідно з якими особисті адреси розробників Android стануть загальнодоступними. Це викликало занепокоєння в спільноті щодо приватності та безпеки розробників.",
-      "ai_title": "Google почне публічно розкривати адреси розробників Android",
-      "video_keywords": "person typing on computer, digital security, office desk, notification on screen"
-    },
-    {
-      "title": "The Alexa Photo Frame is the Echo Show without the bits you hate",
-      "link": "https://www.theverge.com/tech/1043764/amazon-alexa-photo-frame-review",
-      "summary": "I have to face facts: I'm a digital hoarder. My son graduated high school this year, and to mark the occasion, I made him a scrapbook of his 12 years of school. He loved it, but one reaction surprised me: He said he'd never seen most of these photos. Unlike my childhood - documented in [&#8230;]",
-      "published": "2026-11-28T14:00:00+00:00",
-      "source": "The Verge",
-      "ai_summary": "Amazon випустила пристрій Alexa Photo Frame, який пропонує функціонал екрана Echo Show, але позбавлений дратівливих елементів інтерфейсу. Гаджет створений спеціально для зручного та естетичного перегляду сімейних фотографій.",
-      "ai_title": "Нова цифрової фоторамка від Amazon без зайвих функцій",
-      "video_keywords": "digital photo frame, living room interior, family photos, modern home decor"
-    },
-    {
-      "title": "Werner Vogels' Tech predictions for 2027 and beyond",
-      "link": "https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html",
-      "summary": "<p>Article URL: <a href=\"https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html\">https://www.allthingsdistributed.com/2026/11/tech-predictions-for-2027-and-beyond.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50681878\">https://news.ycombinator.com/item?id=50681878</a></p>\n<p>Points: 5</p>\n<p># Comments: 4</p>",
-      "published": "2026-11-28T20:47:38+00:00",
-      "source": "Hacker News: Front Page",
-      "ai_summary": "Головний технологічний директор Amazon Вернер Фогельс поділився своїм баченням майбутнього індустрії. Його прогнози охоплюють ключові тренди розвитку хмарних технологій, штучного інтелекту та розподілених систем на найближчі роки.",
-      "ai_title": "Технологічні прогнози від Вернера Фогельса на 2027 рік і далі",
-      "video_keywords": "futuristic city, server room, glowing screens, digital data"
-    },
-    {
-      "title": "Gmail \"Send as\" ends January 2027",
-      "link": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
-      "summary": "<p>Article URL: <a href=\"https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing\">https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50681509\">https://news.ycombinator.com/item?id=50681509</a></p>\n<p>Points: 166</p>\n<p># Comments: 121</p>",
-      "published": "2026-11-28T20:07:37+00:00",
-      "source": "Hacker News: Front Page",
-      "ai_summary": "Користувачі Gmail зіштовхнуться з важливою зміною в роботі поштового сервісу. Популярна функція надсилання листів від імені інших адрес буде остаточно закрита на початку 2027 року, що змусить багатьох шукати альтернативні рішення.",
-      "ai_title": "Функція \"Send as\" у Gmail припинить роботу у січні 2027 року",
-      "video_keywords": "person typing laptop, smartphone screen, inbox notification, office desk"
-    },
-    {
-      "title": "Language Modeling Is Compression [pdf]",
-      "link": "https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf",
-      "summary": "<p>Article URL: <a href=\"https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf\">https://proceedings.iclr.cc/paper_files/paper/2024/file/3cbf627fa24fb6cb576e04e689b9428b-Paper-Conference.pdf</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50681474\">https://news.ycombinator.com/item?id=50681474</a></p>\n<p>Points: 34</p>\n<",
-      "published": "2026-11-28T20:03:12+00:00",
-      "source": "Hacker News: Front Page",
-      "ai_summary": "Наукова робота досліджує глибокий зв'язок між можливостями мовних моделей та алгоритмами стиснення інформації. Дослідження доводить, що передбачення наступного токена в ШІ еквівалентне ефективному стисненню даних.",
-      "ai_title": "Мовне моделювання як процес стиснення даних",
-      "video_keywords": "matrix code, digital data stream, glowing server racks, futuristic computer interface"
-    },
-    {
       "title": "Aschenbrenner's Situational Awareness Tells Investors It Lost 65% in 3rd Quarter",
       "link": "https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797",
       "summary": "<p>Article URL: <a href=\"https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797\">https://www.wsj.com/finance/investing/aschenbrenners-situational-awareness-tells-investors-it-lost-65-in-third-quarter-de8e9797</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50683882\">https://news.ycombinator.com/item?id=",
@@ -219,19 +149,59 @@
       "ai_summary": "Офіс суду округу Кук тимчасово повернувся до роботи виключно з паперовими документами. Причиною став серйозний кіберінцидент, який повністю вивів з ладу електронну систему управління справами та базу даних.",
       "ai_title": "Американський суд перейшов на паперовий документообіг через кібератаку",
       "video_keywords": "stacks of paper, courthouse, filing cabinet, old office archive"
+    },
+    {
+      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
+      "link": "https://cirg.org/statements/1/?dedupe",
+      "summary": "<p>Article URL: <a href=\"https://cirg.org/statements/1/?dedupe\">https://cirg.org/statements/1/?dedupe</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50707834\">https://news.ycombinator.com/item?id=50707834</a></p>\n<p>Points: 198</p>\n<p># Comments: 119</p>",
+      "published": "2026-11-30T22:55:32+00:00",
+      "source": "Hacker News: Front Page",
+      "ai_summary": "Нещодавня публікація щодо криптографії на решітках від дослідників спільноти CIRG сколихнула експертну спільноту. Провідні криптографи з провідних інститутів оцінюють можливі загрози безпеці, що виникають через нові алгоритми та розвиток штучного інтелекту.",
+      "ai_title": "Нова доповідь з криптографії викликає занепокоєння у світі штучного інтелекту",
+      "video_keywords": "cybersecurity, server room, code on screen, hacker typing"
+    },
+    {
+      "title": "Galactic quasi-polynomial quantum algorithms for integral and module lattices [pdf]",
+      "link": "https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf",
+      "summary": "<p>Article URL: <a href=\"https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf\">https://github.com/anthropics/formal-math/blob/main/lattices/papers/01-quasi-polynomial-quantum-algorithms.pdf</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50707904\">https://news.ycombinator.com/item?id=50707904</a></p>\n<p>Points: 105</p",
+      "published": "2026-11-30T23:00:42+00:00",
+      "source": "Hacker News: Front Page",
+      "ai_summary": "Дослідники опублікували наукову роботу про нові квазіполіноміальні квантові алгоритми для інтегральних та модульних ґраток. Це дослідження є важливою віхою для розвитку формальної математики та квантових обчислень.",
+      "ai_title": "Квантові алгоритми для ґраток: новий прорив у математиці",
+      "video_keywords": "quantum computer, laboratory, glowing data, futuristic technology"
+    },
+    {
+      "title": "Writing a paper is no longer a signal",
+      "link": "https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/",
+      "summary": "<p>Article URL: <a href=\"https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/\">https://lemire.me/blog/2026/11/30/writing-a-paper-is-no-longer-a-signal/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50706635\">https://news.ycombinator.com/item?id=50706635</a></p>\n<p>Points: 120</p>\n<p># Comments: 114</p>",
+      "published": "2026-11-30T21:27:13+00:00",
+      "source": "Hacker News: Front Page",
+      "ai_summary": "Експерти обговорюють проблему втрати значущості традиційних наукових публікацій у сучасній академічній сфері. Масове використання інструментів генерації тексту призвело до того, що сам факт наявності статті вже не гарантує високого внеску дослідника.",
+      "ai_title": "Написання наукових статей більше не є показником унікальності",
+      "video_keywords": "person writing at desk, laptop, library, studying"
+    },
+    {
+      "title": "Usb2shell: Root on Linux from a USB Plug-In",
+      "link": "https://usb2shell.com/",
+      "summary": "<p>Article URL: <a href=\"https://usb2shell.com/\">https://usb2shell.com/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50706614\">https://news.ycombinator.com/item?id=50706614</a></p>\n<p>Points: 91</p>\n<p># Comments: 29</p>",
+      "published": "2026-11-30T21:26:04+00:00",
+      "source": "Hacker News: Front Page",
+      "ai_summary": "Новий інструмент Usb2shell демонструє вразливість систем Linux при підключенні спеціально налаштованих USB-пристроїв. Це викликало обговорення серед системних адміністраторів щодо методів захисту та безпеки обладнання.",
+      "ai_title": "Usb2shell дозволяє отримати права суперкористувача на Linux через USB",
+      "video_keywords": "usb flash drive, plugging into laptop, computer port, technician"
+    },
+    {
+      "title": "Best Buy will officially sell physical media in stores again",
+      "link": "https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/",
+      "summary": "<p>Article URL: <a href=\"https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/\">https://www.mediaplaynews.com/the-odyssey-was-not-a-one-off-best-buy-putting-4k-uhd-discs-back-on-store-shelves/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50707866\">https://news.ycombinator.com/item?id=50707866</a></p>\n<p>Points: 55",
+      "published": "2026-11-30T22:58:26+00:00",
+      "source": "Hacker News: Front Page",
+      "ai_summary": "Мережа магазинів Best Buy вирішила знову продавати фізичні диски 4K UHD безпосередньо в магазинах. Це рішення стало приємною несподіванкою для колекціонерів та кіноманів, які надають перевагу фізичним носіям замість стрімінгу.",
+      "ai_title": "Best Buy повертає фізичні носії на полиці магазинів",
+      "video_keywords": "browsing movie discs, retail store shelves, blu-ray movies, shopping"
     }
   ],
   "Бізнес / Стартапи": [
-    {
-      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-      "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
-      "published": "2026-11-28T20:45:00+00:00",
-      "source": "TechCrunch",
-      "ai_summary": "Компанія Anthropic змушена реагувати на гучні звинувачення про те, що їхній чат-бот Claude нібито запрограмований на саботаж певних видів завдань. Розробники рішуче спростовують ці чутки, намагаючись зберегти довіру користувачів до своєї технології.",
-      "ai_title": "Anthropic заперечує звинувачення у навмисному саботажі робіт штучним інтелектом Claude",
-      "video_keywords": "artificial intelligence, futuristic interface, coding, computer screen"
-    },
     {
       "title": "Is the newsletter business slowing down?",
       "link": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/",
@@ -281,39 +251,29 @@
       "ai_summary": "Космічний стартап із Бенгалуру планує здійснити свій перший орбітальний запуск до 2029 року. Компанія розробляє ракету з двигуном, який використовує той самий тип циклу згоряння, що й двигуни Raptor від SpaceX.",
       "ai_title": "Індійський стартап Astrobase залучив $75 млн на створення багаторазових ракет",
       "video_keywords": "rocket launch, space center, engineers working, futuristic spacecraft"
+    },
+    {
+      "title": "Allstate’s tech outage enters second week as some systems come back online",
+      "link": "https://techcrunch.com/2026/11/30/allstates-tech-outage-enters-second-week-as-some-systems-come-back-online/",
+      "summary": "Employees are turning to Reddit for tech support as the insurer has yet to publicly explain what caused the outage.",
+      "published": "2026-11-30T23:27:25+00:00",
+      "source": "TechCrunch",
+      "ai_summary": "Велика страхова компанія Allstate вже два тижні намагається відновити роботу своїх цифрових систем після загадкового технічного збою. Через брак офіційних пояснень від керівництва співробітники змушені шукати технічну підтримку навіть на форумі Reddit.",
+      "ai_title": "Масштабний збій у страховій компанії Allstate триває вже другий тиждень",
+      "video_keywords": "frustrated employee, computer screen, office desk, IT support"
+    },
+    {
+      "title": "Nine European gadgets worth gifting this holiday season",
+      "link": "https://techcrunch.com/2026/11/30/nine-european-gadgets-worth-gifting-this-holiday-season/",
+      "summary": "While browsing the aisles of consumer gadgets show IFA Berlin, we found some very cool European gadgets that would make great gifts for the tech lovers in your life.",
+      "published": "2026-11-30T22:40:40+00:00",
+      "source": "TechCrunch",
+      "ai_summary": "Під час огляду виставки споживчої електроніки IFA в Берліні експерти обрали найцікавіші європейські технологічні новинки. Ці інноваційні пристрої стануть ідеальними подарунками для поціновувачів сучасних ґаджетів.",
+      "ai_title": "Дев'ять найкращих європейських ґаджетів для подарунків на святковий сезон",
+      "video_keywords": "unboxing gifts, smart gadgets, consumer electronics, modern technology"
     }
   ],
   "Крипта": [
-    {
-      "title": "Tether adds $10 million in Bitdeer stock after holding through an 87% drop",
-      "link": "https://www.coindesk.com/business/2026/11/28/tether-adds-usd10-million-in-bitdeer-stock-after-holding-through-an-87-drop",
-      "summary": "",
-      "published": "2026-11-28T16:01:54+00:00",
-      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-      "ai_summary": "Компанія Tether інвестувала ще 10 мільйонів доларів у майнінгову компанію Bitdeer. Це сталося після того, як Tether утримувала свої позиції попри драматичне падіння вартості акцій на 87%.",
-      "ai_title": "Tether докупила акції Bitdeer після різкого падіння ринку",
-      "video_keywords": "cryptocurrency trading, stock market chart, digital coins, financial screen"
-    },
-    {
-      "title": "Bybit’s $1.4 billion hack postmortem is ready. You won’t get to see it.",
-      "link": "https://www.coindesk.com/business/2026/11/28/bybit-s-usd1-4-billion-hack-postmortem-is-ready-you-won-t-get-to-see-it",
-      "summary": "",
-      "published": "2026-11-28T14:00:00+00:00",
-      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-      "ai_summary": "Біржа Bybit підготувала детальний звіт щодо кібератаки, внаслідок якої було втрачено 1,4 мільярда доларів. Проте компанія вирішила не оприлюднювати результати цього внутрішнього розслідування для широкого загалу.",
-      "ai_title": "Bybit приховує результати розслідування масштабного хакерського зламу",
-      "video_keywords": "hacker typing on keyboard, dark room, computer screens, cybersecurity code"
-    },
-    {
-      "title": "AI agents can already move money — who is accountable when they get it wrong?",
-      "link": "https://cointelegraph.com/opinion/ai-agents-can-already-move-money-who-is-accountable-when-they-get-it-wrong?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"AI agents can already move money — who is accountable when they get it wrong?\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/11/01M86STMDET0X5JZYXJXFQJM9E/hi-trading-bots-vs-ai-agents-everything-you-need-to-know2.jpg\" /></p><p>As AI agents take on more financial decisions, firms need saf",
-      "published": "2026-11-29T11:30:00+00:00",
-      "source": "Cointelegraph.com News",
-      "ai_summary": "Штучний інтелект усе частіше самостійно здійснює транзакції та керує фінансами. Це створює нові ризики для компаній і потребує чітких правил відповідальності за хибні рішення алгоритмів.",
-      "ai_title": "Хто відповідає за фінансові помилки штучного інтелекту?",
-      "video_keywords": "artificial intelligence, futuristic interface, digital currency, analytics screen"
-    },
     {
       "title": "Pots Money IBS exploit drains $5.71M in USDT on BNB Chain",
       "link": "https://cointelegraph.com/news/pots-money-ibs-exploit-drains-571m-in-usdt-on-bnb-chain?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -373,6 +333,56 @@
       "ai_summary": "Біткоїн-фонди зафіксували п'ятий тиждень масового виведення коштів поспіль. Обсяги листопадових відтоків досягли рекордних позначок на тлі загального охолодження інтересу інвесторів до спотових ETF.",
       "ai_title": "Відтік капіталу з біткоїн-ETF наблизився до 6 мільярдів доларів",
       "video_keywords": "bank vault, counting money, falling coins, financial panic"
+    },
+    {
+      "title": "Cosmos Hub validators halt blockchain to patch security flaw",
+      "link": "https://cointelegraph.com/news/cosmos-hub-validators-halt-blockchain-to-patch-security-flaw?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Cosmos Hub validators halt blockchain to patch security flaw\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8QDMYZ5JBJQ0XTDKV1VN0G6/stop-regulation-cryptocurrency-ban-stablecoin.jpg\" /></p><p>The precautionary halt comes less than three months after it suspended block production in",
+      "published": "2026-11-30T23:54:05+00:00",
+      "source": "Cointelegraph.com News",
+      "ai_summary": "Мережа Cosmos Hub тимчасово зупинила роботу блокчейна задля оперативного усунення критичної проблеми безпеки. Це вже не перша подібна зупинка виробництва блоків за останні місяці.",
+      "ai_title": "Валідатори Cosmos Hub зупинили блокчейн через вразливість",
+      "video_keywords": "server room, flashing lights, computer monitors, warning sign"
+    },
+    {
+      "title": "Mercado Bitcoin restores more trading services after $49M hack",
+      "link": "https://cointelegraph.com/news/mercado-bitcoin-restores-trading-services-49m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Mercado Bitcoin restores more trading services after $49M hack\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8Q60YT8VC80NW9F7R2QT7HN/crypto-trading-crypto-exchange-conveyor.jpg\" /></p><p>The Brazilian exchange reported customer outflows below 2% as fiat withdrawals resumed, while ",
+      "published": "2026-11-30T22:37:43+00:00",
+      "source": "Cointelegraph.com News",
+      "ai_summary": "Бразильська криптовалютна біржа частково відновлює торгові послуги після нещодавньої кібератаки. Попри серйозні збитки, відтік клієнтських коштів виявився нижчим за очікувані 2%.",
+      "ai_title": "Mercado Bitcoin відновлює роботу після масштабного хакерського злому на $49 млн",
+      "video_keywords": "cyber attack, hacker typing on laptop, glowing code, security breach"
+    },
+    {
+      "title": "Galaxy-led investors buy $103M in SKY tokens to ease liquidity crunch",
+      "link": "https://cointelegraph.com/news/galaxy-leads-103m-sky-token-deal-to-repay-sky-co-founders-debt?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Galaxy-led investors buy $103M in SKY tokens to ease liquidity crunch\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8Q58CZW90BJH28CWC6AKTDG/hi-how-to-use-galaxy-for-broad-market-exposure-1.jpg\" /></p><p>The sale of 3.2 billion SKY tokens helped repay nearly 93% of the debt owed by",
+      "published": "2026-11-30T22:16:24+00:00",
+      "source": "Cointelegraph.com News",
+      "ai_summary": "Масштабний продаж 3,2 мільярда токенів SKY дозволив погасити майже 93% накопичених боргів. Це рішення допомогло стабілізувати фінансовий стан та зняти напругу з ліквідністю.",
+      "ai_title": "Інвестори на чолі з Galaxy придбали токени SKY на $103 млн для подолання кризи ліквідності",
+      "video_keywords": "financial charts, stock market, business meeting, hand shake"
+    },
+    {
+      "title": "USD1 recovered its peg, but can Gate’s customers get their tokens back on time?",
+      "link": "https://cointelegraph.com/news/usd1-recovered-peg-can-gates-customers-get-tokens-back-time?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"USD1 recovered its peg, but can Gate’s customers get their tokens back on time?\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/11/01M8P05D633SAM7ZB5VP74PP3V/hi-trump-speak-red-market-wlfi.jpg\" /></p><p>Gate said customers could get their USD1 back the day after requesting it, but the len",
+      "published": "2026-11-30T22:42:35+00:00",
+      "source": "Cointelegraph.com News",
+      "ai_summary": "Стейблкоїн USD1 успішно відновив прив'язку до долара, проте користувачі біржі Gate стикнулися із затримками у виплатах. Біржа обіцяє повернути активи невдовзі після запитів.",
+      "ai_title": "С стейблкоїном USD1 все гаразд, але чи повернуть клієнтам кошти своєчасно?",
+      "video_keywords": "digital currency, smartphone screen, crypto wallet, financial app"
+    },
+    {
+      "title": "Anthropic's AI finds new way to attack encryption but poses no 'real-world' consequences",
+      "link": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-ai-finds-new-way-to-attack-encryption-but-poses-no-real-world-consequences",
+      "summary": "",
+      "published": "2026-11-30T23:29:27+00:00",
+      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+      "ai_summary": "Нова розробка Anthropic виявила незвичний метод атаки на системи шифрування даних. Проте фахівці запевняють, що наразі ця вразливість не становить реальної загрози для користувачів.",
+      "ai_title": "Штучний інтелект від Anthropic знайшов новий спосіб обходу шифрування",
+      "video_keywords": "artificial intelligence, glowing brain, digital data stream, matrix code"
     }
   ]
 }
