@@ -1,16 +1,6 @@
 {
   "IT / AI": [
     {
-      "title": "Amazon released the open AI model Ergo: what it can do",
-      "link": "https://en.ain.ua/2026/12/02/amazon-released-the-open-ai-model-ergo-what-it-can-do/",
-      "summary": "The model has 1.1 trillion parameters and open weights. It can be run on your own hardware or via Amazon Bedrock.",
-      "published": "2026-12-02T14:00:26+00:00",
-      "source": "",
-      "ai_summary": "Компанія представила нову штучну модель Ergo із 1.1 трильйона параметрів та відкритими вагами. Її можна запускати на власних серверних потужностях або використовувати через хмарний сервіс Amazon Bedrock.",
-      "ai_title": "Amazon випустила потужну відкриту AI-модель Ergo",
-      "video_keywords": "server rack, microchip, data center, computer screen"
-    },
-    {
       "title": "Anthropic has released a Claude app for Apple Watch with voice conversation support: how it works",
       "link": "https://en.ain.ua/2026/12/02/anthropic-has-released-a-claude-app-for-apple-watch-with-voice-conversation-support-how-it-works/",
       "summary": "Now users can speak to the chatbot by voice directly through the watch. The feature is also available in the free version.",
@@ -99,6 +89,16 @@
       "ai_summary": "Бренд MakeZen від компанії Xgimi поєднав оптичні технології проєкторів із прецизійними інструментами для творчості. Новий лазерний гравер дозволяє проєктувати дизайн безпосередньо на робочу поверхню перед гравіюванням.",
       "ai_title": "Xgimi презентувала лазерний гравер із проєктором для попереднього перегляду",
       "video_keywords": "laser engraver, workshop, making craft, laser cutting machine"
+    },
+    {
+      "title": "Google launched AI tool Pillowfort for creating 2D and 3D games: how it works",
+      "link": "https://en.ain.ua/2026/12/04/google-launched-ai-tool-pillowfort-for-creating-2d-and-3d-games/",
+      "summary": "Pillowfort lets you create games from text ideas or sketches, edit them during testing, and share finished projects.",
+      "published": "2026-12-04T07:56:17+00:00",
+      "source": "",
+      "ai_summary": "Новий інструмент дозволяє створювати 2D- та 3D-ігри на основі текстових описів або ескізів. Користувачі можуть редагувати проекти прямо під час тестування та легко ділитися готовими результатами.",
+      "ai_title": "Google випустила AI-інструмент Pillowfort для створення ігор",
+      "video_keywords": "video game development, computer screen, developer typing, digital animation"
     }
   ],
   "Бізнес / Стартапи": [
@@ -191,6 +191,16 @@
       "ai_summary": "Автогігант Ford оголосив про розробку нової недороглої системи автономного керування для електричної вантажівки Fathom. Апаратне забезпечення стане стандартним для всіх моделей, які надійдуть у продаж у 2027 році за ціною від $28 350.",
       "ai_title": "Ford готує революційну систему автопілота для свого майбутнього електромобіля",
       "video_keywords": "electric truck, modern vehicle assembly, driving wheel, highway driving"
+    },
+    {
+      "title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
+      "link": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
+      "summary": "Tech Zity Vilnius, a tech campus that has ambitions to become Europe’s largest, officially opened its doors as Lithuania's burgeoning tech scene is scaling up.",
+      "published": "2026-12-04T08:50:43+00:00",
+      "source": "TechCrunch",
+      "ai_summary": "У Вільнюсі офіційно відкрився масштабний технологічний кампус Tech Zity Vilnius. Проєкт покликаний стати найбільшим у Європі та сприяти подальшому розвитку стрімкого ІТ-сектору Литви.",
+      "ai_title": "У Литві колишню текстильну фабрику перетворили на найбільший теххаб Європи",
+      "video_keywords": "modern office building, tech campus, people working on laptops, aerial view of factory"
     }
   ],
   "Крипта": [
@@ -283,6 +293,46 @@
       "ai_summary": "Мережа Polygon розширює свої можливості у сфері платежів, кидаючи виклик блокчейну Base від Coinbase. Цікаво, що нативний токен POL не отримуватиме комісій від цих транзакцій.",
       "ai_title": "Polygon запускає платіжну систему для конкуренції з мережею Base",
       "video_keywords": "mobile payment, contactless scanning, smartphone crypto, digital wallet"
+    },
+    {
+      "title": "Quantum scare makes bitcoin nearly 3 times more risky than gold",
+      "link": "https://www.coindesk.com/markets/2026/12/04/quantum-scare-makes-bitcoin-nearly-3-times-more-risky-than-gold",
+      "summary": "",
+      "published": "2026-12-04T06:48:07+00:00",
+      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+      "ai_summary": "Експерти оцінюють потенційні ризики від розвитку квантових комп'ютерів для криптовалютного ринку. Через це інвестиції в біткоїн стають суттєво більш волатильними та ризикованими порівняно з традиційним золотом.",
+      "ai_title": "Квантова загроза робить біткоїн ризикованішим за золото",
+      "video_keywords": "gold bars, digital currency, glowing cryptocurrency symbol, stock market chart"
+    },
+    {
+      "title": "Nearly 7 million bitcoin face a quantum threat. Here’s what a cryptography break could mean",
+      "link": "https://www.coindesk.com/tech/2026/12/04/could-someone-steal-your-bitcoin-without-your-keys-the-math-behind-the-nsa-warning",
+      "summary": "",
+      "published": "2026-12-04T06:05:43+00:00",
+      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+      "ai_summary": "Значна частина існуючих біткоїнів може опинитися під ударом у разі прориву в галузі криптографії та створення потужних квантових комп'ютерів. Розробники активно обговорюють методи захисту мережі від майбутніх кіберзагроз.",
+      "ai_title": "Мільйони біткоїнів під загрозою через квантові технології",
+      "video_keywords": "futuristic computer server, glowing data streams, matrix code, digital security lock"
+    },
+    {
+      "title": "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings",
+      "link": "https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8ZY4NF4ZF18SYBZB9D5JA4F/hi-how-a-small-crypto-trader-turned-k-into-m-using-a-high-risk-high-precision-strategy-metaplanet.jpg\" /></p><p>Metaplanet still aims to hold ",
+      "published": "2026-12-04T07:52:32+00:00",
+      "source": "Cointelegraph.com News",
+      "ai_summary": "Компанія Metaplanet змінила свою стратегію та відмовилася від плану накопичення 100 тисяч біткоїнів. Більше того, тепер розглядається можливість продажу приблизно 15% своїх криптовалютних резервів.",
+      "ai_title": "Metaplanet відмовляється від амбітної мети щодо біткоїна та готується до продажу активів",
+      "video_keywords": "person looking at trading graphs, laptop screen with cryptocurrency charts, office workspace"
+    },
+    {
+      "title": "Ethereum’s next post-quantum test puts 65,536 validators on the clock",
+      "link": "https://cointelegraph.com/news/ethereums-next-post-quantum-test-validators-clock?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Ethereum’s next post-quantum test puts 65,536 validators on the clock\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M8ZY9TQJFKVCPHNWH668XC8T/doctor-medicine-crypto-eth-1.jpg\" /></p><p>Developers aim to launch the test Tuesday across 182 nodes to see how quickly the network can proc",
+      "published": "2026-12-04T07:17:55+00:00",
+      "source": "Cointelegraph.com News",
+      "ai_summary": "Розробники Ethereum запускають новий важливий тест для перевірки стійкості мережі до майбутніх квантових атак. До випробувань залучено понад 65 тисяч валідаторів по всьому світу для оцінки швидкості та безпеки блокчейну.",
+      "ai_title": "Ethereum готується до масштабного постквантового тестування за участі тисяч валідаторів",
+      "video_keywords": "server room, flashing LED lights, computer processors, technology testing"
     }
   ]
 }
