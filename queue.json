@@ -1,56 +1,6 @@
 {
   "IT / AI": [
     {
-      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-      "link": "https://an.dywa.ng/ecc.html",
-      "summary": "<p>Article URL: <a href=\"https://an.dywa.ng/ecc.html\">https://an.dywa.ng/ecc.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50762585\">https://news.ycombinator.com/item?id=50762585</a></p>\n<p>Points: 254</p>\n<p># Comments: 163</p>",
-      "published": "2026-12-04T16:00:11+00:00",
-      "source": "Hacker News: Front Page",
-      "ai_summary": "Обговорення в спільноті зосередилося навколо питання, чи зміг штучний інтелект самостійно виявити вразливість у криптографії, яка була відома АНБ ще з 2015 року. Цей випадок піднімає важливі питання щодо можливостей сучасних алгоритмів у сфері кібербезпеки. Експерти аналізують наслідки того, як штучний інтелект може знаходити приховані математичні аномалії.",
-      "ai_title": "Чи штучний інтелект розгадав секретну криптографічну атакую спецслужб?",
-      "video_keywords": "cybersecurity, hacker, computer screen, code matrix"
-    },
-    {
-      "title": "The spectrum between coding and vibe coding",
-      "link": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
-      "summary": "<p>Article URL: <a href=\"https://dmitryfrank.com/articles/ai_for_coding_in_2026\">https://dmitryfrank.com/articles/ai_for_coding_in_2026</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50763084\">https://news.ycombinator.com/item?id=50763084</a></p>\n<p>Points: 17</p>\n<p># Comments: 11</p>",
-      "published": "2026-12-04T16:33:53+00:00",
-      "source": "Hacker News: Front Page",
-      "ai_summary": "Нова стаття досліджує сучасний стан розробки програмного забезпечення на тлі масового впровадження штучного інтелекту. Автор аналізує перехід від класичного написання коду до нового підходу, коли розробник діє швидше як режисер чи архітектор. Такий тренд змінює вимоги до інженерів та прискорює створення продуктів.",
-      "ai_title": "Еволюція програмування: від традиційного коду до vibe coding",
-      "video_keywords": "developer typing, dual monitors, programming code, office workspace"
-    },
-    {
-      "title": "Show HN: Weavon, 99.93% Pandoc in 9.3 MB of Rust, 15-50x faster, PDF without TeX",
-      "link": "https://github.com/weavon/weavon",
-      "summary": "<p>Hi HN, I built Weavon, a drop-in Pandoc 3.13 replacement written in safe Rust.<p>Pandoc ships as a 195 MB binary, and producing PDFs usually requires installing gigabytes of TeX Live. Weavon is a single 9.3 MB stripped binary on macOS ARM64 with no runtime dependencies beyond libSystem. It supports all 52 Pandoc 3.13 input formats and 77 output formats, including Lua 5.4.8, LPeg, citeproc, and ",
-      "published": "2026-12-04T16:03:19+00:00",
-      "source": "Hacker News: Front Page",
-      "ai_summary": "Розробник представив Weavon — швидку та легку альтернативу популярному пакету Pandoc, написану на мові Rust. Новий інструмент працює значно швидше за оригінал, має мінімальний розмір файлу та не потребує встановлення гігабайтів додаткового софту для створення PDF. Це значно спрощує роботу з документами та різними текстовими форматами.",
-      "ai_title": "Новий інструмент Weavon обіцяє швидку генерацію PDF без важких залежностей",
-      "video_keywords": "software loading, fast computer, data processing, tech minimalist"
-    },
-    {
-      "title": "Jensen Huang’s testimony does not compute",
-      "link": "https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute",
-      "summary": "Nvidia CEO Jensen Huang spent most of this week in Washington, DC, answering questions from members of Congress. Much of it was in a marathon private session that did not seem to appease lawmakers; the rest of it was a public hearing on Thursday that might have made things even worse. Everyone seems to have [&#8230;]",
-      "published": "2026-12-04T15:03:43+00:00",
-      "source": "The Verge",
-      "ai_summary": "Генеральний директор Nvidia Дженсен Хуанг провів тиждень у Вашингтоні, відповідаючи на складні запитання членів американського Конгресу. Публічні та закриті слухання виявилися непростими для керівника технологічного гіганта та викликали чимало суперечок серед законодавців. Ситуація підкреслює зростаючу увагу регуляторів до впливових компаній у сфері штучного інтелекту та напівпровідників.",
-      "ai_title": "Слухання в Конгресі за участю гендиректора Nvidia Дженсена Хуанга",
-      "video_keywords": "politicians speaking, courtroom, press conference, businessman talking"
-    },
-    {
-      "title": "CleanYourTV: Remove Ads and Bloat from Android TV and Google TV",
-      "link": "https://cleanyour.tv",
-      "summary": "<p>Article URL: <a href=\"https://cleanyour.tv\">https://cleanyour.tv</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50762368\">https://news.ycombinator.com/item?id=50762368</a></p>\n<p>Points: 109</p>\n<p># Comments: 42</p>",
-      "published": "2026-12-04T15:44:29+00:00",
-      "source": "Hacker News: Front Page",
-      "ai_summary": "У мережі набирає популярності новий сервіс CleanYourTV, призначений для очищення телевізорів на базі Android TV та Google TV від нав'язливої реклами та непотрібних вбудованих додатків. Інструмент допомагає користувачам оптимізувати роботу інтерфейсу смарт-телевізорів. Це робить взаємодію з медіацентрами зручнішою та швидшою.",
-      "ai_title": "CleanYourTV: позбудьтеся реклами та зайвого софту на Android TV",
-      "video_keywords": "smart tv screen, remote control, living room, modern interior"
-    },
-    {
       "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
       "link": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
       "summary": "<p>Article URL: <a href=\"https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys\">https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50767789\">https://news.ycombinator.com/item?id=50767789</a></p>\n<p>Points: 56</p>\n<p># Comments: 29</p>",
@@ -234,6 +184,56 @@
       "ai_summary": "Тندенція створювати щорічні підсумки користувацької активності, популяризована Spotify, поширилася на надто велику кількість інших додатків. Тепер користувачі стикаються з інформаційним перевантаженням через однакові звіти наприкінці року від найрізноманітніших сервісів.",
       "ai_title": "Втома від щорічних підсумків у додатках",
       "video_keywords": "smartphone screen, mobile app interface, person scrolling, notification alerts"
+    },
+    {
+      "title": "NSA weighing restrictions on AI-powered cryptography work",
+      "link": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+      "summary": "<p>Article URL: <a href=\"https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/\">https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50787397\">https://news.ycombinator.com/item?id=50787397</a></p>\n<p>Points: 21</p>\n<p># Comments: 7</p>",
+      "published": "2026-12-06T20:29:13+00:00",
+      "source": "Hacker News: Front Page",
+      "ai_summary": "Агентство національної безпеки США обговорює можливі обмеження на дослідження в галузі криптографії, що керуються штучним інтелектом. Це пов'язано з потенційними загрозами національній безпеці та ризиками створення вразливостей у шифруванні нового покоління.",
+      "ai_title": "АБН розглядає обмеження на використання штучного інтелекту в криптографії",
+      "video_keywords": "server room, computer code, cyberspace, cyber security"
+    },
+    {
+      "title": "Lutnick Meddled in Nvidia Probes So Much That His Deputies Went to FBI",
+      "link": "https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi",
+      "summary": "<p>Article URL: <a href=\"https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi\">https://newrepublic.com/post/218584/lutnick-intefered-nvidia-probes-deputies-fbi</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50787332\">https://news.ycombinator.com/item?id=50787332</a></p>\n<p>Points: 89</p>\n<p># Comments: 27</p>",
+      "published": "2026-12-06T20:21:36+00:00",
+      "source": "Hacker News: Front Page",
+      "ai_summary": "Через надмірне втручання Говарда Лутніка в антимонопольні розслідування щодо компанії Nvidia його власні заступники були змушені звернутися до ФБР. Ситуація викликала серйозний резонанс у політичних та бізнес-колах США через можливий тиск на регуляторів.",
+      "ai_title": "Скандал навколо розслідувань Nvidia: заступники звернулися до ФБР",
+      "video_keywords": "fbi building, government office, businessman speaking, courthouse exterior"
+    },
+    {
+      "title": "Learnings from running an LLM honeypot network",
+      "link": "https://vectoral.com/blog/llm-honeypot-network",
+      "summary": "<p>Article URL: <a href=\"https://vectoral.com/blog/llm-honeypot-network\">https://vectoral.com/blog/llm-honeypot-network</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50787125\">https://news.ycombinator.com/item?id=50787125</a></p>\n<p>Points: 18</p>\n<p># Comments: 2</p>",
+      "published": "2026-12-06T20:02:17+00:00",
+      "source": "Hacker News: Front Page",
+      "ai_summary": "Експерти поділилися досвідом створення та експлуатації спеціальної мережі пасток (honeypot) для мовних моделей. Дослідження демонструє, як зловмисники намагаються маніпулювати великими мовними моделями та які методи захисту є найефективнішими.",
+      "ai_title": "Безпека штучного інтелекту: висновки від запуск мережі пасток для LLM",
+      "video_keywords": "hacker typing, computer monitor, matrix code, server lights"
+    },
+    {
+      "title": "Robotic Dog Designed to Scare Off Bears, Research Team in Akita, Japan",
+      "link": "https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/",
+      "summary": "<p>Article URL: <a href=\"https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/\">https://japannews.yomiuri.co.jp/science-nature/technology/20261018-354306/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50786310\">https://news.ycombinator.com/item?id=50786310</a></p>\n<p>Points: 22</p>\n<p># Comments: 30</p>",
+      "published": "2026-12-06T18:38:33+00:00",
+      "source": "Hacker News: Front Page",
+      "ai_summary": "Дослідницька група з префектури Акіта в Японії розробила спеціального робота-собаку, призначеного для захисту житлових районів від диких ведмедів. Інноваційний пристрій використовує датчики руху та звукові сигнали для безпечного відлякування тварин.",
+      "ai_title": "В Японії створили робопса для відлякування ведмедів",
+      "video_keywords": "robotic dog, futuristic technology, forest trees, robotics laboratory"
+    },
+    {
+      "title": "Apple could build an App Store for AI agents",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+      "summary": "We know Apple is racing to turn Siri into a fully agentic AI chatbot and is working to integrate it with third-party services. There had been speculation that those third-party extensions could get their own section of the App Store. But the latest from Bloomberg's Mark Gurman suggests the company might go further, essentially bundling [&#8230;]",
+      "published": "2026-12-06T19:11:59+00:00",
+      "source": "The Verge",
+      "ai_summary": "Компанія Apple розглядає можливість запуску спеціалізованого магазину додатків для штучного інтелекту та автономних агентів. Це дозволить користувачам зручно інтегрувати сторонні сервіси та чат-боти на базі ШІ у свої пристрої.",
+      "ai_title": "Apple планує створити окремий App Store для AI-агентів",
+      "video_keywords": "smartphone screen, typing on phone, app store icon, modern office"
     }
   ],
   "Бізнес / Стартапи": [
@@ -266,49 +266,29 @@
       "ai_summary": "Новий гаджет Index 01 від Pebble дозволяє керувати штучним інтелектом прямо з пальця та робити нотатки на ходу. Пристрій коштує всього 75 доларів і обіцяє зробити ШІ-асистентів доступнішими для повсякденного використання.",
       "ai_title": "Стартап Pebble представив розумне кільце з ШІ за $75",
       "video_keywords": "smart ring, hand wearing ring, futuristic tech, minimalist jewelry"
+    },
+    {
+      "title": "SNL lampoons the ‘bipartisan whoopass’ of Jensen Huang’s Senate hearing",
+      "link": "https://techcrunch.com/2026/12/06/snl-lampoons-the-bipartisan-whoopass-of-jensen-huangs-senate-hearing/",
+      "summary": "This was probably inevitable.",
+      "published": "2026-12-06T21:03:40+00:00",
+      "source": "TechCrunch",
+      "ai_summary": "Популярне американське шоу Saturday Night Live висміяло нещодавні слухання в Сенаті за участю генерального директора Nvidia Дженсена Хуанга. Коміки з гумором обіграли технократичні дискусії та увагу політикинь і політиків до лідера ринку штучного інтелекту.",
+      "ai_title": "Вусатий геній Nvidia став героєм пародії у шоу SNL",
+      "video_keywords": "comedian on stage, tv studio audience, laughing crowd, television broadcast"
+    },
+    {
+      "title": "Attorney General Todd Blanche doesn’t think Nvidia committed any crimes",
+      "link": "https://techcrunch.com/2026/12/06/attorney-general-todd-blanche-doesnt-think-nvidia-committed-any-crimes/",
+      "summary": "The U.S. attorney general appeared on multiple Sunday news shows to defend Nvidia.",
+      "published": "2026-12-06T20:29:22+00:00",
+      "source": "TechCrunch",
+      "ai_summary": "Генеральний директор компанії та представники відомства виступили на телебаченні, захищаючи техногіганта від зрвинувачень. Посадовці публічно заявили, що компанія не порушувала законодавство своєю ринковою діяльністю.",
+      "ai_title": "У Мін'юсті США не бачать складу злочинів у діях Nvidia",
+      "video_keywords": "press conference, government official speaking, microphones, press room"
     }
   ],
   "Крипта": [
-    {
-      "title": "Ethereum puts quantum security first, shelves centerpiece of its 2027 upgrade",
-      "link": "https://www.coindesk.com/tech/2026/12/04/ethereum-puts-quantum-security-first-shelves-centerpiece-of-its-2027-upgrade",
-      "summary": "",
-      "published": "2026-12-04T15:10:31+00:00",
-      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-      "ai_summary": "Розробники Ethereum вирішили відкласти ключовий елемент оновлення 2027 року, щоб зосередитися на захисті мережі від майбутніх квантових загроз. Це стратегічний крок для забезпечення довгострокової безпеки блокчейна. Така зміна демонструє готовність спільноти адаптуватися до технологічних викликів.",
-      "ai_title": "Ethereum змінює пріоритети заради квантової безпеки",
-      "video_keywords": "futuristic technology, glowing server rack, digital security, code on screen"
-    },
-    {
-      "title": "Bitcoin defends $50K as stocks ignore US jobs miss over Nvidia woes",
-      "link": "https://cointelegraph.com/markets/bitcoin-defends-50k-stocks-us-jobs-miss-nvidia-woes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bitcoin defends $50K as stocks ignore US jobs miss over Nvidia woes\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7W5JM0BJ0Z5FQEW9GD5YQE3/article-covers-252484-bitcoin-price-chart-death-cross-back-late-cycle-fears-960x640.webp\" /></p><p>Bitcoin avoided further downside at Friday’s",
-      "published": "2026-12-04T17:02:57+00:00",
-      "source": "Cointelegraph.com News",
-      "ai_summary": "Криптовалюта змогла уникнути подальшого падіння попри слабкі дані щодо зайнятості в США та проблеми акцій Nvidia. Ринки демонструють стійкість, а трейдери продовжують уважно стежити за макроекономічними показниками. Біткоїн залишається ключовим індикатором настроїв інвесторів.",
-      "ai_title": "Біткоїн утримує позначку в 50 000 доларів на тлі проблем на ринку",
-      "video_keywords": "bitcoin chart, stock market ticker, financial trading floor, computer monitor"
-    },
-    {
-      "title": "Espresso clocks 17-second average in quantum-resistant Bitcoin test",
-      "link": "https://cointelegraph.com/news/espresso-clocks-average-quantum-resistant-bitcoin-test?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Espresso clocks 17-second average in quantum-resistant Bitcoin test\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7SM359KWG92A5Y8EAMD2EM8/hi-a-simple-breakdown-bitcoins-post-quantum-migration.jpg\" /></p><p>Across five MacBook Pro tests, Espresso timed only the puzzle-solving step ",
-      "published": "2026-12-04T16:00:00+00:00",
-      "source": "Cointelegraph.com News",
-      "ai_summary": "Під час нещодавніх випробувань на ноутбуках Apple платформа Espresso показала середній час вирішення завдань у 17 секунд. Це важливий крок у напрямку створення захищених від квантових комп'ютерів транзакцій для першої криптовалюти. Експеримент доводить практичну можливість впровадження таких рішень.",
-      "ai_title": "Успішне тестування квантово-стійкого Біткоїна",
-      "video_keywords": "laptop typing, coding on display, cybersecurity analysis, technology testing"
-    },
-    {
-      "title": "Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan",
-      "link": "https://www.coindesk.com/markets/2026/12/04/trump-media-hit-reportedly-hit-by-margin-call-on-bitcoin-backed-usd200-million-loan",
-      "summary": "",
-      "published": "2026-12-04T23:51:40+00:00",
-      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-      "ai_summary": "Компанія Trump Media & Technology Group опинилася під загрозою маржинального колл-оверу через кредит на суму 200 мільйонів доларів, забезпеченням за яким виступає перша криптовалюта. Ситуація загострилася на тлі ринкових коливань та привернула підвищену увагу регуляторів і ЗМІ до фінансових операцій медіахолдингу.",
-      "ai_title": "Trump Media зіткнулася з маржинажним викликом за кредитом під заставу біткоїна",
-      "video_keywords": "financial chart, stock market crash, bitcoin currency, digital trading screen"
-    },
     {
       "title": "Kraken parent Payward clears key hurdle to become U.S. crypto trust bank",
       "link": "https://www.coindesk.com/policy/2026/12/04/kraken-parent-payward-clears-key-hurdle-to-become-u-s-crypto-trust-bank",
@@ -378,6 +358,16 @@
       "ai_summary": "Компанія Meta заблокувала півтора мільйона підліткових облікових записів на своїх платформах після набрання чинності новими законами про соціальні мережі в Австралії. Це рішення стало наслідком жорсткого державного регулювання, спрямованого на захист неповнолітніх у мережі.",
       "ai_title": "Meta видалила 1,5 мільйона акаунтів підлітків через заборону в Австралії",
       "video_keywords": "smartphone screen, social media app, teenager holding phone, digital restriction"
+    },
+    {
+      "title": "Unpacking the way AI threats to cryptography were disclosed: State of Crypto",
+      "link": "https://www.coindesk.com/policy/2026/12/06/unpacking-the-way-ai-threats-to-cryptography-were-disclosed-state-of-crypto",
+      "summary": "",
+      "published": "2026-12-06T19:30:00+00:00",
+      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+      "ai_summary": "Експерти аналізують потенційні ризики, які штучний інтелект несе для безпеки сучасних криптографічних систем. У центрі уваги — способи розкриття таких загроз та можливі методи захисту блокчейн-мереж від майбутніх атак.",
+      "ai_title": "Штучний інтелект створює нові загрози для криптографії",
+      "video_keywords": "cybersecurity, matrix code, digital encryption, futuristic server"
     }
   ]
 }
