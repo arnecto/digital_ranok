@@ -1,26 +1,6 @@
 {
   "IT / AI": [
     {
-      "title": "Pipedream Cybersecurity Incident",
-      "link": "https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE",
-      "summary": "<p>Article URL: <a href=\"https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE\">https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50770684\">https://news.ycombinator.com/item?id=50770684</a></p>\n<p>Points: 16</p>\n<p># Comments: 2</p>",
-      "published": "2026-12-05T05:43:42+00:00",
-      "source": "Hacker News: Front Page",
-      "ai_summary": "Компанія повідомила про проблеми з кібербезпекою у своїй інфраструктурі, що зачепили роботу платформи. Команда розробників оперативно реагує на загрозу та працює над відновленням повної стабільності сервісів. Користувачам рекомендують слідкувати за офіційними оновленнями статусу.",
-      "ai_title": "Інцидент безпеки у сервісі Pipedream",
-      "video_keywords": "server room, flashing red lights, cybersecurity threat, computer monitor"
-    },
-    {
-      "title": "FreeHand",
-      "link": "https://microsoft.github.io/FreeHand/",
-      "summary": "<p>Article URL: <a href=\"https://microsoft.github.io/FreeHand/\">https://microsoft.github.io/FreeHand/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50770612\">https://news.ycombinator.com/item?id=50770612</a></p>\n<p>Points: 8</p>\n<p># Comments: 1</p>",
-      "published": "2026-12-05T05:29:40+00:00",
-      "source": "Hacker News: Front Page",
-      "ai_summary": "Корпорація Microsoft випустила нову технологічну розробку під назвою FreeHand, спрямовану на покращення взаємодії користувачів із цифровим контентом. Проєкт демонструє інноваційні підходи до комп'ютерного зору та жестового керування. Документація та код уже доступні для ознайомлення на GitHub.",
-      "ai_title": "Microsoft представила проєкт FreeHand",
-      "video_keywords": "touch screen, hand gesture, futuristic interface, holographic display"
-    },
-    {
       "title": "Mistral Vibe: The coding agent for chonky codebases",
       "link": "https://mistral.ai/products/vibe/",
       "summary": "<p>Article URL: <a href=\"https://mistral.ai/products/vibe/\">https://mistral.ai/products/vibe/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50774578\">https://news.ycombinator.com/item?id=50774578</a></p>\n<p>Points: 46</p>\n<p># Comments: 11</p>",
@@ -199,19 +179,49 @@
       "ai_summary": "Науковці опублікували формалізоване анонімне доведення у системі Lean. Це значний крок вперед для комп'ютерної математики та перевірки складних теорем за допомогою штучного інтелекту.",
       "ai_title": "Математичний прорив: анонімне доведення у Lean",
       "video_keywords": "computer screen, programming code, mathematics equations, digital interface"
+    },
+    {
+      "title": "Former Yandex COO May Be Investing in Ukrainian Defense Tech Through British Fund Grenadyr, AIN Learns",
+      "link": "https://en.ain.ua/2026/12/07/former-chief-operating-officer-of-yandex-may-be-investing-in-ukrainian-defense-tech-via-british-fund-grenadyr-ain-learned/",
+      "summary": "Since 2025, Grenadyr has invested in five Ukrainian startups, including Firebolt Engineering, a developer of rocket interceptors; Forland Systems, an unmanned ground vehicle (UGV) manufacturer; and Coalas Tech, a communications technology developer. Read more about Vadym Marchuk’s role in the fund below.",
+      "published": "2026-12-07T12:11:00+00:00",
+      "source": "",
+      "ai_summary": "Британський фонд Grenadyr, до якого може бути причетний колишній COO Яндекса, активно інвестує в українські оборонні технології. З початку 2025 року фонд підтримав уже п'ять українських стартапів, включно з розробниками ракет-перехоплювачів та наземних безпілотників.",
+      "ai_title": "Екс-топменеджер Яндекса інвестує в українські оборонні стартапи",
+      "video_keywords": "drone technology, military hardware, venture capital meeting, engineering workspace"
+    },
+    {
+      "title": "RCE Exploit in TeamViewer",
+      "link": "https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/",
+      "summary": "<p>Article URL: <a href=\"https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/\">https://www.teamviewer.com/en/resources/trust-center/security-bulletins/tv-2026-1017/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50793983\">https://news.ycombinator.com/item?id=50793983</a></p>\n<p>Points: 72</p>\n<p># Comments: 11</p>",
+      "published": "2026-12-07T11:35:17+00:00",
+      "source": "Hacker News: Front Page",
+      "ai_summary": "Компанія TeamViewer випустила термінове попередження про безпеку через знайдений експлойт типу RCE. Проблема загрожує користувачам програми та вимагає негайного оновлення програмного забезпечення для запобігання несанкціонованому доступу.",
+      "ai_title": "У TeamViewer виявлено критичну вразливість віддаленого виконання команд",
+      "video_keywords": "hacker typing on keyboard, cybersecurity code, computer screen warning, red alert monitor"
+    },
+    {
+      "title": "No Internet, No Problem: LoRa for an Off-Grid Alpine Hut",
+      "link": "https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/",
+      "summary": "<p>Article URL: <a href=\"https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/\">https://www.jakobmaier.at/posts/off-grid-lora-in-the-alps/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50793627\">https://news.ycombinator.com/item?id=50793627</a></p>\n<p>Points: 65</p>\n<p># Comments: 13</p>",
+      "published": "2026-12-07T10:46:20+00:00",
+      "source": "Hacker News: Front Page",
+      "ai_summary": "Ентузіасти застосували технологію LoRa для створення автономної мережі зв'язку в гірській альпійській хатині. Це дозволяє передавати дані на великі відстані в умовах повної відсутності звичного інтернет-покриття.",
+      "ai_title": "Свято зв'язку в горах: як LoRa забезпечує інтернетом альпійські хатини",
+      "video_keywords": "mountain hut, snowy alps, antenna tower, radio transmitter equipment"
+    },
+    {
+      "title": "The biggest game of the year is made up of the tiniest details",
+      "link": "https://www.theverge.com/entertainment/1037525/gta-6-details-hand-holding-coffee",
+      "summary": "There is a lot you can do in Grand Theft Auto VI, and the game tracks much of it. So far during my time in Vice City I've died 30 times (twice from exploding), sold more than $10,000 worth of illegal drugs, and survived a fall of 193 feet. That's all typical GTA stuff. But [&#8230;]",
+      "published": "2026-12-07T12:00:00+00:00",
+      "source": "The Verge",
+      "ai_summary": "Очікувана Grand Theft Auto VI вражає не лише масштабом Vice City, а й неймовірною деталізацією ігрового процесу. Гра скрупульозно відстежує тисячі дрібних подій, від незаконних операцій до тисяч способів взаємодії з відкритим світом.",
+      "ai_title": "Деталі, що вражають: чому головна гра року приховує неймовірну глибину",
+      "video_keywords": "video game controller, gaming setup, neon city lights, person playing console"
     }
   ],
   "Бізнес / Стартапи": [
-    {
-      "title": "Jensen Huang does not recall",
-      "link": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
-      "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
-      "published": "2026-12-05T16:45:11+00:00",
-      "source": "TechCrunch",
-      "ai_summary": "Під час закритих слухань у Конгресі США генеральний директор Nvidia Дженсен Хуанг сотні разів повторив «не пам'ятаю» та «не знаю». Така поведінка головного техногіганта викликала чимало запитань у медіа та суспільстві щодо можливих антимонопольних розслідувань.",
-      "ai_title": "Голова Nvidia понад 260 разів відмовився від відповіді в Конгресі",
-      "video_keywords": "courtroom, politician speaking, microphone, press conference"
-    },
     {
       "title": "Pebble’s $75 ring puts AI agents at your fingertips",
       "link": "https://techcrunch.com/2026/12/05/pebbles-75-ring-puts-ai-agents-at-your-fingertips/",
@@ -244,16 +254,6 @@
     }
   ],
   "Крипта": [
-    {
-      "title": "Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report",
-      "link": "https://cointelegraph.com/news/trump-media-transfers-25m-to-cover-margin-call-on-bitcoin-backed-loan-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Trump Media transfers $25M to cover margin call on Bitcoin-backed loan: Report\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M92JD7VGYWAM8Z9Y3W8WKT9W/hi-cover-imagereview-of-us-stocks-trump.jpg\" /></p><p>The company borrowed $450 million through two loans to help retire its outstan",
-      "published": "2026-12-05T07:46:00+00:00",
-      "source": "Cointelegraph.com News",
-      "ai_summary": "Компанія Trump Media спрямувала кошти на покриття маржинальної вимоги за кредитом, забезпеченим першою криптовалютою. Це рішення пов'язане з фінансовими зобов'язаннями компанії та коливаннями ринку цифрових активів.",
-      "ai_title": "Trump Media перерахувала 25 мільйонів для покриття кредиту під заставу біткоїна",
-      "video_keywords": "bitcoin coins, financial chart, stock market trading, digital currency"
-    },
     {
       "title": "Iran restricts bank withdrawals at 8 crypto exchanges as rial weakens against dollar",
       "link": "https://www.coindesk.com/business/2026/12/05/iran-restricts-bank-withdrawals-at-8-crypto-exchanges-as-rial-weakens-against-dollar",
@@ -303,6 +303,41 @@
       "ai_summary": "Провідні технологічні компанії, зокрема Google, OpenAI та Anthropic, вже призупинили деякі свої розробки у сфері криптографії. Це відбувається на тлі обговорення можливих державних обмежень на використання штучного інтелекту для створення нових шифрів.",
       "ai_title": "Агентство національної безпеки США хоче обмежити криптографічні дослідження з використанням ШІ",
       "video_keywords": "cybersecurity, matrix code, digital encryption, server room"
+    },
+    {
+      "title": "Tesla ends SpaceX merger talks after failing to agree on valuation; Hyperliquid TSLA perp drops 9%",
+      "link": "https://www.coindesk.com/markets/2026/12/07/tesla-ends-spacex-merger-talks-after-failing-to-agree-on-valuation-hyperliquid-tsla-perp-drops-9",
+      "summary": "",
+      "published": "2026-12-07T12:00:36+00:00",
+      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data"
+    },
+    {
+      "title": "Live news: bitcoin recovers from weekend rout as Tesla slides 8% after Spacex merger talks end",
+      "link": "https://www.coindesk.com/tech/2026/12/07/live-news-bitcoin-recovers-from-weekend-rout-as-tech-futures-slip",
+      "summary": "",
+      "published": "2026-12-07T11:49:40+00:00",
+      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data"
+    },
+    {
+      "title": "Bitcoin bounces after hitting two-year low as AI firms play down encryption threat",
+      "link": "https://www.coindesk.com/markets/2026/12/07/bitcoin-bounces-after-hitting-two-year-low-as-ai-firms-play-down-encryption-threat",
+      "summary": "",
+      "published": "2026-12-07T11:41:50+00:00",
+      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data"
+    },
+    {
+      "title": "UK regulators set mid-2028 target for tokenized securities rules as digital gilt nears",
+      "link": "https://www.coindesk.com/policy/2026/12/07/uk-regulators-set-mid-2028-target-for-tokenized-securities-rules-as-digital-gilt-nears",
+      "summary": "",
+      "published": "2026-12-07T10:09:20+00:00",
+      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data"
+    },
+    {
+      "title": "Fed and Bank of Canada rate decisions, U.S. inflation data: Crypto Week Ahead",
+      "link": "https://www.coindesk.com/markets/2026/12/07/fed-and-bank-of-canada-rate-decisions-u-s-inflation-data-crypto-week-ahead",
+      "summary": "",
+      "published": "2026-12-07T09:53:15+00:00",
+      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data"
     }
   ]
 }
