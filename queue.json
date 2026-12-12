@@ -1,46 +1,6 @@
 {
   "IT / AI": [
     {
-      "title": "Claude helped detect a new dwarf planet that remained unnoticed on telescope images for over a decade",
-      "link": "https://en.ain.ua/2026/12/09/claude-helped-detect-a-new-dwarf-planet-that-remained-unnoticed-on-telescope-images-for-over-a-decade/",
-      "summary": "An object 700–900 km in diameter was hiding against the backdrop of Milky Way stars. A University of Toronto graduate student found it in five hours using a language model.",
-      "published": "2026-12-09T11:00:00+00:00",
-      "source": "",
-      "ai_summary": "Аспірант Університету Торонто зміг виявити великий небесний об'єкт на архівних знімках за допомогою мовної моделі. Планета діаметром до 900 кілометрів понад десять років ховалася на тлі зірок Чумацького Шляху.",
-      "ai_title": "Штучний інтелект допоміг відкрити нову карликову планету",
-      "video_keywords": "telescope, starry night sky, astronomer computer, observatory dome"
-    },
-    {
-      "title": "Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation",
-      "link": "https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW",
-      "summary": "<p>Article URL: <a href=\"https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW\">https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50831338\">https://news.ycombinator.com/item?id=50831338</a></p>\n<p>Points: 43</p>\n<p>",
-      "published": "2026-12-10T00:10:33+00:00",
-      "source": "Hacker News: Front Page",
-      "ai_summary": "Компанія Cisco випустила попередження про небезпечну вразливість у шлюзах безпеки електронної пошти. Цей дефект дозволяє зловмисникам отримати віддалений доступ з правами суперкористувача без проходження автентифікації. Атаки з використанням цієї вразливості вже фіксуються в реальних умовах.",
-      "ai_title": "Критична вразливість у Cisco Secure Email Gateway активно використовується хакерами",
-      "video_keywords": "server rack, cyber security, hacker typing, digital data"
-    },
-    {
-      "title": "OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations",
-      "summary": "OpenAI detailed new safeguards in ChatGPT to intervene in conversations that \"show persistent and concerning interest in violence,\" including automated in-chat warnings, ending conversations, and pausing users' account access. It claims that in testing, accounts with the protections enabled sent 43 percent fewer messages deemed as \"indicating a potential risk of harm to others.\" The [&#8230;]",
-      "published": "2026-12-09T23:19:04+00:00",
-      "source": "The Verge",
-      "ai_summary": "Штучний інтелект відтепер здатен розпізнавати стійкий інтерес користувачів до теми насильства. Система реагує автоматичними попередженнями, припиненням діалогу або навіть блокуванням облікового запису. Тести показали значне зниження кількості потенційно небезпечних повідомлень завдяки новим алгоритмам.",
-      "ai_title": "OpenAI впроваджує нові захисні механізми в ChatGPT для запобігання насильству",
-      "video_keywords": "artificial intelligence, robot hand, typing on laptop, data security"
-    },
-    {
-      "title": "ShinyHunters' FBI hack hit 100k people, including judges, White House staff",
-      "link": "https://www.reuters.com/legal/government/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-2026-12-10/",
-      "summary": "<p>Article URL: <a href=\"https://www.reuters.com/legal/government/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-2026-12-10/\">https://www.reuters.com/legal/government/shinyhunters-fbi-hack-hit-more-than-100000-people-including-judges-white-house-2026-12-10/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50838714\">https://news.ycombinator.com/",
-      "published": "2026-12-10T14:31:13+00:00",
-      "source": "Hacker News: Front Page",
-      "ai_summary": "Група кіберзлочинців ShinyHunters здійснила зламування систем ФБР, що торкнулося понад 100 000 людей, зокрема суддів та співробітників Білого дому. Цей інцидент вважається одним із найсерйозніших проривів державної безпеки за останній час.",
-      "ai_title": "Масштабна хакерська атака на ФБР зачепила понад 100 тисяч осіб",
-      "video_keywords": "hacker typing on keyboard, computer screen with code, digital security breach, FBI building exterior"
-    },
-    {
       "title": "AlphaFold Kinome: Mapping the internal wiring of the cell",
       "link": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/",
       "summary": "<p>Article URL: <a href=\"https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/\">https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50838361\">https://news.ycombinator.com/item?id=50838361</a></p>\n<p>Points: 82</p>\n<p># Comments: 11</p>",
@@ -89,29 +49,39 @@
       "ai_summary": "У статті розповідається про те, як розробники можуть використовувати штучний інтелект для генерації справжніх піксельних ігор. Автор ділиться практичними порадами щодо створення графіки та елементів геймплею у ретро-стилі за допомогою сучасних нейромереж.",
       "ai_title": "Створення піксельних ігор за допомогою штучного інтелекту",
       "video_keywords": "retro video game, pixel art screen, computer monitor, programmer typing"
+    },
+    {
+      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
+      "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including [&#8230;]",
+      "published": "2026-12-11T23:13:05+00:00",
+      "source": "The Verge",
+      "ai_summary": "Інструмент SynthID тепер розпізнає цифрові мітки C2PA для виявлення контенту, створеного чи зміненого за допомогою штучного інтелекту. Це дозволяє ефективніше маркувати медіафайли та надавати детальну інформацію про їхнє походження. Наразі цю технологію водяних знаків підтримує лише обмежена кількість компаній.",
+      "ai_title": "Детектор SynthID від Google почав перевіряти метадані C2PA",
+      "video_keywords": "computer screen, digital interface, software window, data analysis"
+    },
+    {
+      "title": "PostHog got attacked and what we're doing about it",
+      "link": "https://posthog.com/blog/posthog-attack-dec-2026",
+      "summary": "<p>Article URL: <a href=\"https://posthog.com/blog/posthog-attack-dec-2026\">https://posthog.com/blog/posthog-attack-dec-2026</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50860362\">https://news.ycombinator.com/item?id=50860362</a></p>\n<p>Points: 77</p>\n<p># Comments: 45</p>",
+      "published": "2026-12-11T22:46:00+00:00",
+      "source": "Hacker News: Front Page",
+      "ai_summary": "Відома платформа PostHog повідомила про здійснену на неї кібератаку. Команда розробників оперативно відреагувала на інцидент та опублікувала звіт про вжиті заходи безпеки. Подробиці події активно обговорюються у технологічній спільноті.",
+      "ai_title": "Компанія PostHog зазнала кібератаки: деталі інциденту та реакція",
+      "video_keywords": "hacker typing, cyber security, warning screen, red lights"
+    },
+    {
+      "title": "Cosmopolitan v5.0",
+      "link": "https://github.com/jart/cosmopolitan/releases/tag/5.0.0",
+      "summary": "<p>Article URL: <a href=\"https://github.com/jart/cosmopolitan/releases/tag/5.0.0\">https://github.com/jart/cosmopolitan/releases/tag/5.0.0</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50860580\">https://news.ycombinator.com/item?id=50860580</a></p>\n<p>Points: 86</p>\n<p># Comments: 19</p>",
+      "published": "2026-12-11T23:10:41+00:00",
+      "source": "Hacker News: Front Page",
+      "ai_summary": "Вийшла нова версія проєкту Cosmopolitan, відомого своєю здатністю створювати виконувані файли, які працюють на різних операційних системах без модифікації. Оновлення містить численні покращення, виправлення помилок та оптимізацію продуктивності. Це значна подія для розробників, що працюють на низькому рівні.",
+      "ai_title": "Реліз універсальної бібліотеки Cosmopolitan 5.0",
+      "video_keywords": "coding on screen, laptop keyboard, programmer workspace, lines of code"
     }
   ],
   "Бізнес / Стартапи": [
-    {
-      "title": "Fusion startup Realta clears a key heat threshold on the road to a power plant",
-      "link": "https://techcrunch.com/2026/12/09/fusion-startup-realta-clears-a-key-heat-threshold-on-the-road-to-a-power-plant/",
-      "summary": "Heat is everything in fusion power, and Realta Fusion recently hit a milestone that will make hotter temperatures easier to attain.",
-      "published": "2026-12-09T10:00:00+00:00",
-      "source": "TechCrunch",
-      "ai_summary": "Компанія Realta Fusion подолала ключовий температурний рубіж на шляху до комерційної енергетики. Досягнутий результат значно спростить досягнення надвисоких температур, необхідних для роботи майбутніх термоядерних реакторів.",
-      "ai_title": "Ядерний стартап Realta досяг важливого прориву у створенні термоядерної електростанції",
-      "video_keywords": "nuclear reactor, laboratory experiment, glowing plasma, scientists working"
-    },
-    {
-      "title": "Nvidia just issued a slew of new warnings about problems with its business",
-      "link": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/",
-      "summary": "Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.",
-      "published": "2026-12-10T00:38:14+00:00",
-      "source": "TechCrunch",
-      "ai_summary": "У своєму офіційному звіті компанія Nvidia опублікувала низку застережень щодо майбутніх ризиків. Зокрема, йдеться про труднощі з експортним контролем, падіння продажів у Китаї та проблеми з новими хмарними партнерами.",
-      "ai_title": "Nvidia попередила про серйозні проблеми у своєму бізнесі",
-      "video_keywords": "stock market chart, falling graphs, corporate office, stressed businessman"
-    },
     {
       "title": "Meta adds paid plan to Edits with more storage and higher AI limits",
       "link": "https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/",
@@ -160,58 +130,19 @@
       "summary": "Prime Minute, a startup run partly by military veterans, wants to knock out wildfires while they're still small by dropping self-steering canisters of water or foam from high up.",
       "published": "2026-12-11T06:13:00+00:00",
       "source": "TechCrunch"
+    },
+    {
+      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it's committed to a business model that eliminates delivery fees for customers.",
+      "published": "2026-12-12T00:11:21+00:00",
+      "source": "TechCrunch",
+      "ai_summary": "Компанія Hyprlabs представила інноваційного робота для доставки замовлень. Її співзасновник Тім Кентлі-Клей заявляє про намір повністю скасувати плату за доставку для споживачів завдяки новій бізнес-моделі.",
+      "ai_title": "Співзасновник Zoox створив робота-доставника змінної форми",
+      "video_keywords": "delivery robot, autonomous vehicle, sidewalk delivery, futuristic technology"
     }
   ],
   "Крипта": [
-    {
-      "title": "Bitcoin 'implied volatility' cools after a panic spike to 170%",
-      "link": "https://www.coindesk.com/markets/2026/12/09/bitcoin-implied-volatility-retreats-from-a-panic-spike-to-170",
-      "summary": "",
-      "published": "2026-12-09T10:21:15+00:00",
-      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data"
-    },
-    {
-      "title": "Fed is about to make a big mistake, experts say. Bitcoin tops $48,000",
-      "link": "https://www.coindesk.com/markets/2026/12/09/fed-is-about-to-make-a-big-mistake-experts-say-bitcoin-tops-usd48-000",
-      "summary": "",
-      "published": "2026-12-09T10:19:09+00:00",
-      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data"
-    },
-    {
-      "title": "Bitcoin’s realized price fell for a month before crash to $40.8K",
-      "link": "https://cointelegraph.com/markets/bitcoins-realized-price-fell-month-before-crash?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bitcoin’s realized price fell for a month before crash to $40.8K\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9D6CM8NW3EDZXQNVH5YG3HV/article-covers-251323-bitcoin-market-enters-full-capitulation-price-dips-below-63k-1280x853-960x640.webp\" /></p><p>Bitcoin’s realized price began ",
-      "published": "2026-12-09T11:05:16+00:00",
-      "source": "Cointelegraph.com News"
-    },
-    {
-      "title": "Hyperliquid weekly fees hit record $39M as HYPE price falls",
-      "link": "https://cointelegraph.com/news/hyperliquid-fees-record-hype-price-decline?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Hyperliquid weekly fees hit record $39M as HYPE price falls\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7SSXM07R00FXVHJM9C31XXF/wall-warning-hyperliquid-2.jpg\" /></p><p>Hyperliquid generated a record $39 million in weekly fees despite a broader crypto market sell-off that dragge",
-      "published": "2026-12-09T10:51:03+00:00",
-      "source": "Cointelegraph.com News"
-    },
-    {
-      "title": "Some U.S. House Democrats think there’s still a place for next version of Clarity Act",
-      "link": "https://www.coindesk.com/policy/2026/12/09/some-u-s-house-democrats-think-there-s-still-a-place-for-next-version-of-clarity-act",
-      "summary": "",
-      "published": "2026-12-09T23:37:07+00:00",
-      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data"
-    },
-    {
-      "title": "Anthropic’s elliptic curve attack could cost ‘hundreds of millions to billions’",
-      "link": "https://cointelegraph.com/news/anthropics-elliptic-curve-attack-could-cost-hundreds-of-millions-to-billions?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Anthropic’s elliptic curve attack could cost ‘hundreds of millions to billions’\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9EQABQPHS75CG8VQQPEW4CB/hi-ledger-and-monero-1.jpg\" /></p><p>Cryptographer Nadim Kobeissi said the estimated cost would put such an attack beyond the reach",
-      "published": "2026-12-10T01:03:24+00:00",
-      "source": "Cointelegraph.com News"
-    },
-    {
-      "title": "Broadridge pilots stock tokenization for employee shareholders",
-      "link": "https://cointelegraph.com/news/broadridge-pilots-stock-tokenization-employee-shareholders?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Broadridge pilots stock tokenization for employee shareholders\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9DY01QBD4053BWFQYEZNRVJ/hi-how-ondo-finance-plans-to-bring-tokenized-us-stocks-to-solana-4.png\" /></p><p>The fintech company plans to extend the pilot to all registered sha",
-      "published": "2026-12-09T23:10:25+00:00",
-      "source": "Cointelegraph.com News"
-    },
     {
       "title": "NYSE picks Clear Street to handle tokenized stock trades in race with Nasdaq",
       "link": "https://www.coindesk.com/tokenization/2026/12/10/nyse-picks-clear-street-to-handle-tokenized-stock-trades-in-race-with-nasdaq",
@@ -296,6 +227,16 @@
       "ai_summary": "Кількостамільйонні паперові збитки японської фінансової корпорації SBI пов'язані з компанією Evernorth, що спеціалізується на резервах XRP. Це стало неприємним ударом по криптопортфелю інвестора.",
       "ai_title": "Японський гігант SBI зазнав мільйонних збитків через інвестиції в XRP",
       "video_keywords": "financial loss graph, stressed businessman, corporate office, stock market decline"
+    },
+    {
+      "title": "After AI ate the seed funding, crypto venture faces 2027 reckoning",
+      "link": "https://www.coindesk.com/business/2026/12/11/after-ai-ate-the-seed-funding-crypto-venture-faces-2027-reckoning",
+      "summary": "",
+      "published": "2026-12-11T23:38:01+00:00",
+      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+      "ai_summary": "Зростання популярності штучного інтелекту перетягнуло на себе значну частину венчурного капіталу на ранніх стадіях. Через це криптовалютні фонди та стартапи можуть зіткнутися з серйозним дефіцитом фінансування та кризою ліквідності вже до 2027 року.",
+      "ai_title": "Криптофонди чекає криза у 2027 році через бум штучного інтелекту",
+      "video_keywords": "cryptocurrency coins, startup meeting, financial chart, digital technology"
     }
   ]
 }
