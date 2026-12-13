@@ -1,16 +1,6 @@
 {
   "IT / AI": [
     {
-      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
-      "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including [&#8230;]",
-      "published": "2026-12-11T23:13:05+00:00",
-      "source": "The Verge",
-      "ai_summary": "Інструмент SynthID тепер розпізнає цифрові мітки C2PA для виявлення контенту, створеного чи зміненого за допомогою штучного інтелекту. Це дозволяє ефективніше маркувати медіафайли та надавати детальну інформацію про їхнє походження. Наразі цю технологію водяних знаків підтримує лише обмежена кількість компаній.",
-      "ai_title": "Детектор SynthID від Google почав перевіряти метадані C2PA",
-      "video_keywords": "computer screen, digital interface, software window, data analysis"
-    },
-    {
       "title": "PostHog got attacked and what we're doing about it",
       "link": "https://posthog.com/blog/posthog-attack-dec-2026",
       "summary": "<p>Article URL: <a href=\"https://posthog.com/blog/posthog-attack-dec-2026\">https://posthog.com/blog/posthog-attack-dec-2026</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50860362\">https://news.ycombinator.com/item?id=50860362</a></p>\n<p>Points: 77</p>\n<p># Comments: 45</p>",
@@ -89,16 +79,44 @@
       "ai_summary": "Дослідники продемонстрували новий метод витягування прошивки з пристроїв розумного будинку Bosch. Використовуючи електромагнітне впорскування несправностей, фахівці змогли обійти захист обладнання та отримати доступ до системних даних.",
       "ai_title": "Злом прошивки розумного будинку за допомогою електромагнітного впорскування",
       "video_keywords": "circuit board, soldering iron, electronics workbench, oscilloscope"
+    },
+    {
+      "title": "Native macOS on OnePlus Pad 2 Pro",
+      "link": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
+      "summary": "<p>Article URL: <a href=\"https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md\">https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50881180\">https://news.ycombinator.com/item?id=50881180</a></p>\n<p>Points: 33</p>\n<p># Comments: 4</p>",
+      "published": "2026-12-13T21:00:41+00:00",
+      "source": "Hacker News: Front Page"
+    },
+    {
+      "title": "OpenDNS Service Unavailable to Users in Belgium",
+      "link": "https://community.cisco.com/t5/security-knowledge-base/opendns-service-unavailable-to-users-in-belgium/ta-p/5590519",
+      "summary": "<p>Article URL: <a href=\"https://community.cisco.com/t5/security-knowledge-base/opendns-service-unavailable-to-users-in-belgium/ta-p/5590519\">https://community.cisco.com/t5/security-knowledge-base/opendns-service-unavailable-to-users-in-belgium/ta-p/5590519</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50881179\">https://news.ycombinator.com/item?id=50881179</a></p>\n<p>Poin",
+      "published": "2026-12-13T21:00:34+00:00",
+      "source": "Hacker News: Front Page"
+    },
+    {
+      "title": "Bild AI (YC W25) Is a Founding Product Engineer",
+      "link": "https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036",
+      "summary": "<p>Article URL: <a href=\"https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036\">https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50881178\">https://news.ycombinator.com/item?id=50881178</a></p>\n<p>Points: 0</p>\n<p># Comments: 0</p>",
+      "published": "2026-12-13T21:00:31+00:00",
+      "source": "Hacker News: Front Page"
+    },
+    {
+      "title": "Checksums Won: Btrfs, Bcachefs, OpenZFS, XFS, NTFS and ReFS in Late 2026",
+      "link": "https://www.padoka.org/2026/09/25/checksums-won-btrfs-bcachefs-openzfs-xfs-ntfs-and-refs-in-late-2026/",
+      "summary": "<p>Article URL: <a href=\"https://www.padoka.org/2026/09/25/checksums-won-btrfs-bcachefs-openzfs-xfs-ntfs-and-refs-in-late-2026/\">https://www.padoka.org/2026/09/25/checksums-won-btrfs-bcachefs-openzfs-xfs-ntfs-and-refs-in-late-2026/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50880582\">https://news.ycombinator.com/item?id=50880582</a></p>\n<p>Points: 17</p>\n<p># Comments: ",
+      "published": "2026-12-13T20:14:45+00:00",
+      "source": "Hacker News: Front Page"
+    },
+    {
+      "title": "Ask HN: What are you working on? (December 2026)",
+      "link": "https://news.ycombinator.com/item?id=50880426",
+      "summary": "<p>What are you working on? What have you been curious about lately?</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50880426\">https://news.ycombinator.com/item?id=50880426</a></p>\n<p>Points: 75</p>\n<p># Comments: 243</p>",
+      "published": "2026-12-13T19:58:37+00:00",
+      "source": "Hacker News: Front Page"
     }
   ],
   "Бізнес / Стартапи": [
-    {
-      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-      "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-      "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
-      "published": "2026-12-11T07:41:20+00:00",
-      "source": "TechCrunch"
-    },
     {
       "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
       "link": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
@@ -108,6 +126,26 @@
       "ai_summary": "Компанія Hyprlabs представила інноваційного робота для доставки замовлень. Її співзасновник Тім Кентлі-Клей заявляє про намір повністю скасувати плату за доставку для споживачів завдяки новій бізнес-моделі.",
       "ai_title": "Співзасновник Zoox створив робота-доставника змінної форми",
       "video_keywords": "delivery robot, autonomous vehicle, sidewalk delivery, futuristic technology"
+    },
+    {
+      "title": "Next year, Apple could launch smart glasses and so many iPhones",
+      "link": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
+      "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
+      "published": "2026-12-13T21:51:05+00:00",
+      "source": "TechCrunch",
+      "ai_summary": "Компанія Apple планує відзначити 20-річчя iPhone масовим випуском нових пристроїв. Серед очікуваних новинок — інноваційні смарт-окуляри та розширена лінійка смартфонів.",
+      "ai_title": "Apple готує революцію: смарт-окуляри та нові iPhone до ювілею",
+      "video_keywords": "smart glasses, futuristic technology, person holding smartphone, apple store"
+    },
+    {
+      "title": "Claude users’ biggest request is AI safety",
+      "link": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+      "summary": "Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.",
+      "published": "2026-12-13T19:33:17+00:00",
+      "source": "TechCrunch",
+      "ai_summary": "Anthropic провела масштабне опитування майже пів мільйона користувачів щодо впливу ШІ на їхнє життя. Головним запитом аудиторії до компанії виявилася саме безпека та етика штучного інтелекту.",
+      "ai_title": "Безпека штучного інтелекту — головний пріоритет для користувачів Claude",
+      "video_keywords": "person typing on laptop, glowing computer screen, artificial intelligence, futuristic code"
     }
   ],
   "Крипта": [
@@ -140,6 +178,16 @@
       "ai_summary": "Експерти попереджають про наближення жорсткого ринкового відбору у криптосфері. Головною причиною майбутніх потрясінь називають монетарну політику Федеральної резервної системи США.",
       "ai_title": "ФРС готує крипторинку «дарвінівський відбір»",
       "video_keywords": "federal reserve building, stock exchange floor, financial graphs, stressed trader"
+    },
+    {
+      "title": "Kalshi asks SCOTUS not to step in yet: State of Crypto",
+      "link": "https://www.coindesk.com/policy/2026/12/13/kalshi-asks-scotus-not-to-step-in-yet-state-of-crypto",
+      "summary": "",
+      "published": "2026-12-13T19:30:00+00:00",
+      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+      "ai_summary": "Платформа прогнозування Kalshi звернулася до Верховного суду США з проханням поки що не брати участь у їхній судовій тяганині. Це рішення є важливим кроком для розвитку ринку криптовалютних та регуляторних прогнозів у країні.",
+      "ai_title": "Kalshi просить Верховний суд не втручатися у справю",
+      "video_keywords": "supreme court, courtroom, judge gavel, legal documents"
     }
   ]
 }
