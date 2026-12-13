@@ -1,16 +1,6 @@
 {
   "IT / AI": [
     {
-      "title": "How to Make Real Pixel Art Games with AI",
-      "link": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
-      "summary": "<p>Article URL: <a href=\"https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai\">https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50849320\">https://news.ycombinator.com/item?id=50849320</a></p>\n<p>Points: 38</p>\n<p># Comments: 5</p>",
-      "published": "2026-12-11T06:19:26+00:00",
-      "source": "Hacker News: Front Page",
-      "ai_summary": "У статті розповідається про те, як розробники можуть використовувати штучний інтелект для генерації справжніх піксельних ігор. Автор ділиться практичними порадами щодо створення графіки та елементів геймплею у ретро-стилі за допомогою сучасних нейромереж.",
-      "ai_title": "Створення піксельних ігор за допомогою штучного інтелекту",
-      "video_keywords": "retro video game, pixel art screen, computer monitor, programmer typing"
-    },
-    {
       "title": "Google’s SynthID Detector is checking for C2PA metadata now",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
       "summary": "Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking approach that can indicate if an upload was made or edited with AI, but it's only supported by a few companies currently, including [&#8230;]",
@@ -79,28 +69,34 @@
       "ai_summary": "Компанія Teenage Engineering випустила новий аудіопристрій KO-Amp 35, який поєднує в собі фірмовий футуристичний дизайн та суперечливі технічні рішення. Гаджет виділяється своєю естетикою, хоча його функціонал викликає чимало запитань у техноблогерів.",
       "ai_title": "Огляд незвичайного підсилювача KO-Amp від Teenage Engineering",
       "video_keywords": "audio equipment, mixing console, electronic gadget, studio lights"
+    },
+    {
+      "title": "Memory safe C and C++, checked at compile time",
+      "link": "https://safe-c-project.github.io/",
+      "summary": "<p>Article URL: <a href=\"https://safe-c-project.github.io/\">https://safe-c-project.github.io/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50873078\">https://news.ycombinator.com/item?id=50873078</a></p>\n<p>Points: 18</p>\n<p># Comments: 4</p>",
+      "published": "2026-12-13T05:21:47+00:00",
+      "source": "Hacker News: Front Page",
+      "ai_summary": "Розроблено новий проєкт, який покликаний вирішити вічну проблему вразливостей пам'яті у мовах програмування C та C++. Тепер перевірка безпеки виконується безпосередньо на етапі компіляції коду, що значно підвищує надійність програмного забезпечення.",
+      "ai_title": "Безпечна пам'ять у C та C++ з перевіркою під час компіляції",
+      "video_keywords": "computer monitor, programming code, software developer, cyber security"
+    },
+    {
+      "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
+      "link": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
+      "summary": "<p>Article URL: <a href=\"https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md\">https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50872883\">https://news.ycombinator.com/item?id=50872883</a></p>\n<p>Points: 27</p>\n<p># Comments: 2</p>",
+      "published": "2026-12-13T04:34:55+00:00",
+      "source": "Hacker News: Front Page",
+      "ai_summary": "Дослідники продемонстрували новий метод витягування прошивки з пристроїв розумного будинку Bosch. Використовуючи електромагнітне впорскування несправностей, фахівці змогли обійти захист обладнання та отримати доступ до системних даних.",
+      "ai_title": "Злом прошивки розумного будинку за допомогою електромагнітного впорскування",
+      "video_keywords": "circuit board, soldering iron, electronics workbench, oscilloscope"
     }
   ],
   "Бізнес / Стартапи": [
-    {
-      "title": "Muse now integrates with Adobe, HubSpot, and more business platforms",
-      "link": "https://techcrunch.com/2026/12/10/muse-now-integrates-with-adobe-hubspot-and-more-business-platforms/",
-      "summary": "Muse already works with dozens of other popular business apps like Shopify and Slack, and will now also connect to Adobe, Airtable, Gusto, Hootsuite, HubSpot, Xero, and Zendesk.",
-      "published": "2026-12-10T16:00:00+00:00",
-      "source": "TechCrunch"
-    },
     {
       "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
       "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
       "summary": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
       "published": "2026-12-11T07:41:20+00:00",
-      "source": "TechCrunch"
-    },
-    {
-      "title": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
-      "link": "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/",
-      "summary": "Prime Minute, a startup run partly by military veterans, wants to knock out wildfires while they're still small by dropping self-steering canisters of water or foam from high up.",
-      "published": "2026-12-11T06:13:00+00:00",
       "source": "TechCrunch"
     },
     {
@@ -115,56 +111,6 @@
     }
   ],
   "Крипта": [
-    {
-      "title": "Zcash’s quantum-resistant payment upgrade goes live on official testnet",
-      "link": "https://www.coindesk.com/tech/2026/12/11/zcash-s-quantum-resistant-payment-upgrade-goes-live-on-official-testnet",
-      "summary": "",
-      "published": "2026-12-11T06:52:49+00:00",
-      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-      "ai_summary": "Конфіденційна криптовалюта Zcash зробила важливий крок до безпеки майбутнього, запустивши оновлення для захисту від квантових комп'ютерів. Нова функція вже доступна на офіційному тестортесті для випробувань розробниками.",
-      "ai_title": "Zcash запустив квантово-стійке оновлення в тестовій мережі",
-      "video_keywords": "blockchain code, glowing digital network, futuristic computer screen, cryptography"
-    },
-    {
-      "title": "Bitcoin drops nearly 5% to $46,700 as AI fears hammer Asian tech stocks",
-      "link": "https://www.coindesk.com/markets/2026/12/11/bitcoin-drops-nearly-5-to-usd46-700-as-ai-fears-hammer-asian-tech-stocks",
-      "summary": "",
-      "published": "2026-12-11T05:50:37+00:00",
-      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-      "ai_summary": "Курси криптовалют різко пішли вниз на тлі загального падіння азійських технологічних акцій, викликаного страхами щодо розвитку штучного інтелекту. Біткоїн втратив майже 5% своєї вартості за короткий проміжок часу.",
-      "ai_title": "Біткоїн впав нижче 47 тисяч через паніку на азійських ринках",
-      "video_keywords": "stock market crash, red falling charts, financial panic, trading floor screens"
-    },
-    {
-      "title": "Bitcoin users warned to move funds from older Ledger wallets after reports of stolen coins",
-      "link": "https://www.coindesk.com/tech/2026/12/11/bitcoin-users-warned-to-move-funds-from-older-ledger-wallets-after-reports-of-stolen-coins",
-      "summary": "",
-      "published": "2026-12-11T05:08:46+00:00",
-      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-      "ai_summary": "Власників застарілих апаратних гаманців Ledger попередили про серйозну загрозу після низки повідомлень про крадіжки криптовалюти. Експерти радять якомога швидше перевести активи на більш безпечні носії.",
-      "ai_title": "Користувачів старих гаманців Ledger закликали терміново переказати кошти",
-      "video_keywords": "hardware crypto wallet, USB drive on desk, computer security, hacker typing code"
-    },
-    {
-      "title": "Goldman pulls the plug on its Bitcoin income ETF before it ever launches",
-      "link": "https://www.coindesk.com/markets/2026/12/11/goldman-pulls-the-plug-on-its-bitcoin-income-etf-before-it-ever-launches",
-      "summary": "",
-      "published": "2026-12-11T06:06:46+00:00",
-      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-      "ai_summary": "Фінансовий гігант Goldman Sachs вирішив відмовитися від випуску біржового фонду на базі біткоїн-доходів. Проєкт закрили ще до того, як він встиг офіційно вийти на ринок.",
-      "ai_title": "Goldman Sachs скасував запуск свого біткоїн-ETF перед самим стартом",
-      "video_keywords": "Wall Street building, finance skyscraper, stock exchange exterior, business district"
-    },
-    {
-      "title": "Japan's SBI faces $100 million paper loss on XRP treasury firm Evernorth",
-      "link": "https://www.coindesk.com/markets/2026/12/11/japan-s-sbi-faces-usd100-million-paper-loss-on-xrp-treasury-firm-evernorth",
-      "summary": "",
-      "published": "2026-12-11T05:31:40+00:00",
-      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-      "ai_summary": "Кількостамільйонні паперові збитки японської фінансової корпорації SBI пов'язані з компанією Evernorth, що спеціалізується на резервах XRP. Це стало неприємним ударом по криптопортфелю інвестора.",
-      "ai_title": "Японський гігант SBI зазнав мільйонних збитків через інвестиції в XRP",
-      "video_keywords": "financial loss graph, stressed businessman, corporate office, stock market decline"
-    },
     {
       "title": "After AI ate the seed funding, crypto venture faces 2027 reckoning",
       "link": "https://www.coindesk.com/business/2026/12/11/after-ai-ate-the-seed-funding-crypto-venture-faces-2027-reckoning",
