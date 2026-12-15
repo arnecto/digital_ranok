@@ -1,66 +1,6 @@
 {
   "IT / AI": [
     {
-      "title": "Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon",
-      "link": "https://github.com/dadanobel/ptolemy",
-      "summary": "<p>Article URL: <a href=\"https://github.com/dadanobel/ptolemy\">https://github.com/dadanobel/ptolemy</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50866006\">https://news.ycombinator.com/item?id=50866006</a></p>\n<p>Points: 5</p>\n<p># Comments: 4</p>",
-      "published": "2026-12-12T14:46:13+00:00",
-      "source": "Hacker News: Front Page",
-      "ai_summary": "Розроблено новий емулятор Ptolemy, який забезпечує швидку роботу класичних операційних систем Mac OS 9 та X на сучасних чіпах Apple Silicon. Проєкт використовує апаратне прискорення для забезпечення плавної роботи старих програм та інтерфейсу.",
-      "ai_title": "Емулятор Mac OS для Apple Silicon з підтримкою 3D",
-      "video_keywords": "vintage computer, macintosh, modern laptop, typing"
-    },
-    {
-      "title": "Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch",
-      "link": "https://github.com/Azzurriii/egron",
-      "summary": "<p>Article URL: <a href=\"https://github.com/Azzurriii/egron\">https://github.com/Azzurriii/egron</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50865651\">https://news.ycombinator.com/item?id=50865651</a></p>\n<p>Points: 15</p>\n<p># Comments: 5</p>",
-      "published": "2026-12-12T14:06:24+00:00",
-      "source": "Hacker News: Front Page",
-      "ai_summary": "З'явився новий open-source інструмент Egron для операційної системи macOS, створений за концепцією відомого мережевого екрана Little Snitch. Програма дозволяє користувачам ефективно контролювати вхідний та вихідний інтернет-трафік застосунків.",
-      "ai_title": "Egron — новий відкритий фаєрвол для macOS",
-      "video_keywords": "computer screen, cybersecurity, code on monitor, hands typing"
-    },
-    {
-      "title": "Why the SpaceX-Tesla merger fell apart",
-      "link": "https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart",
-      "summary": "Today, I&#8217;m talking with former superstar Verge reporter Sean O&#8217;Kane, who just joined The Wall Street Journal to cover Tesla. He&#8217;s here to talk about one of the biggest surprises in Elon Musk&#8217;s world in a while: the proposed merger between SpaceX and Tesla, which was abruptly called off just as people thought a deal [&#8230;]",
-      "published": "2026-12-12T15:00:00+00:00",
-      "source": "The Verge",
-      "ai_summary": "Колишній репортер видання The Verge Шон О'Кейн розповів деталі про одну з найбільш несподіваних подій в імперії Ілона Маска. Заплановане об'єднання космічної компанії SpaceX та виробника електромобілів Tesla було раптово скасовано на фінальній стадії переговорів.",
-      "ai_title": "Чому скасувалося злиття SpaceX та Tesla",
-      "video_keywords": "electric car, rocket launch, corporate meeting, modern office"
-    },
-    {
-      "title": "Teenage Engineering’s KO-Amp is almost a knockout",
-      "link": "https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review",
-      "summary": "The KO-Amp 35 is your typical Teenage Engineering product. In some ways it's much better than it has any right to be. And in others, it's a head-scratcher the way only a Teenage Engineering product can be. And, of course, it looks cool as hell. The smartest thing TE did, though, was avoid pitching the [&#8230;]",
-      "published": "2026-12-12T14:00:00+00:00",
-      "source": "The Verge",
-      "ai_summary": "Компанія Teenage Engineering випустила новий аудіопристрій KO-Amp 35, який поєднує в собі фірмовий футуристичний дизайн та суперечливі технічні рішення. Гаджет виділяється своєю естетикою, хоча його функціонал викликає чимало запитань у техноблогерів.",
-      "ai_title": "Огляд незвичайного підсилювача KO-Amp від Teenage Engineering",
-      "video_keywords": "audio equipment, mixing console, electronic gadget, studio lights"
-    },
-    {
-      "title": "Memory safe C and C++, checked at compile time",
-      "link": "https://safe-c-project.github.io/",
-      "summary": "<p>Article URL: <a href=\"https://safe-c-project.github.io/\">https://safe-c-project.github.io/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50873078\">https://news.ycombinator.com/item?id=50873078</a></p>\n<p>Points: 18</p>\n<p># Comments: 4</p>",
-      "published": "2026-12-13T05:21:47+00:00",
-      "source": "Hacker News: Front Page",
-      "ai_summary": "Розроблено новий проєкт, який покликаний вирішити вічну проблему вразливостей пам'яті у мовах програмування C та C++. Тепер перевірка безпеки виконується безпосередньо на етапі компіляції коду, що значно підвищує надійність програмного забезпечення.",
-      "ai_title": "Безпечна пам'ять у C та C++ з перевіркою під час компіляції",
-      "video_keywords": "computer monitor, programming code, software developer, cyber security"
-    },
-    {
-      "title": "Extracting Smart Home Device Firmware with Electromagnetic Fault Injection",
-      "link": "https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md",
-      "summary": "<p>Article URL: <a href=\"https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md\">https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50872883\">https://news.ycombinator.com/item?id=50872883</a></p>\n<p>Points: 27</p>\n<p># Comments: 2</p>",
-      "published": "2026-12-13T04:34:55+00:00",
-      "source": "Hacker News: Front Page",
-      "ai_summary": "Дослідники продемонстрували новий метод витягування прошивки з пристроїв розумного будинку Bosch. Використовуючи електромагнітне впорскування несправностей, фахівці змогли обійти захист обладнання та отримати доступ до системних даних.",
-      "ai_title": "Злом прошивки розумного будинку за допомогою електромагнітного впорскування",
-      "video_keywords": "circuit board, soldering iron, electronics workbench, oscilloscope"
-    },
-    {
       "title": "Native macOS on OnePlus Pad 2 Pro",
       "link": "https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md",
       "summary": "<p>Article URL: <a href=\"https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md\">https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50881180\">https://news.ycombinator.com/item?id=50881180</a></p>\n<p>Points: 33</p>\n<p># Comments: 4</p>",
@@ -104,6 +44,16 @@
       "ai_summary": "Компанія Woolworths Group опублікувала офіційне оновлення щодо нещодавнього кіберінциденту у своїй мережі. Фахівці продовжують розслідування та вживають заходів для захисту систем і даних клієнтів.",
       "ai_title": "Кіберінцидент у Woolworths Group: оновлення ситуації",
       "video_keywords": "cybersecurity, hacker typing, computer screen, digital data"
+    },
+    {
+      "title": "Programmable Flow Protection: Filtering custom UDP traffic with verified C",
+      "link": "https://blog.cloudflare.com/programmable-flow-protection-ga/",
+      "summary": "<p>Article URL: <a href=\"https://blog.cloudflare.com/programmable-flow-protection-ga/\">https://blog.cloudflare.com/programmable-flow-protection-ga/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50900996\">https://news.ycombinator.com/item?id=50900996</a></p>\n<p>Points: 15</p>\n<p># Comments: 1</p>",
+      "published": "2026-12-15T04:34:04+00:00",
+      "source": "Hacker News: Front Page",
+      "ai_summary": "Компанія Cloudflare оголосила про загальну доступність інструменту Programmable Flow Protection. Він дозволяє розробникам фільтрувати кастомний UDP-трафік за допомогою перевіреного коду на мові C.",
+      "ai_title": "Cloudflare запускає програмований захист мережевого трафіку",
+      "video_keywords": "server room, network cables, data center, cybersecurity"
     }
   ],
   "Бізнес / Стартапи": [
@@ -119,36 +69,6 @@
     }
   ],
   "Крипта": [
-    {
-      "title": "Bitcoin rebounds toward $48,000 as it closes in on snapping nine-week slide",
-      "link": "https://www.coindesk.com/markets/2026/12/12/bitcoin-rebounds-toward-usd48-000-as-it-closes-in-on-snapping-nine-week-slide",
-      "summary": "",
-      "published": "2026-12-12T13:38:00+00:00",
-      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-      "ai_summary": "Головна криптовалюта демонструє ознаки відновлення, наближаючись до позначки в 48 000 доларів. Це дає інвесторам надію на завершення дев'ятитижневого періоду безперервного зниження курсу.",
-      "ai_title": "Біткоїн відновлюється до $48 000 на тлі спроби перервати затяжне падіння",
-      "video_keywords": "bitcoin chart, cryptocurrency trading, stock market monitor, digital currency"
-    },
-    {
-      "title": "A 'Darwinian market' is coming, and Fed is the reason",
-      "link": "https://www.coindesk.com/opinion/2026/12/12/a-darwinian-market-is-coming-and-fed-is-the-reason",
-      "summary": "",
-      "published": "2026-12-12T15:00:00+00:00",
-      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-      "ai_summary": "Експерти попереджають про наближення жорсткого ринкового відбору у криптосфері. Головною причиною майбутніх потрясінь називають монетарну політику Федеральної резервної системи США.",
-      "ai_title": "ФРС готує крипторинку «дарвінівський відбір»",
-      "video_keywords": "federal reserve building, stock exchange floor, financial graphs, stressed trader"
-    },
-    {
-      "title": "Kalshi asks SCOTUS not to step in yet: State of Crypto",
-      "link": "https://www.coindesk.com/policy/2026/12/13/kalshi-asks-scotus-not-to-step-in-yet-state-of-crypto",
-      "summary": "",
-      "published": "2026-12-13T19:30:00+00:00",
-      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-      "ai_summary": "Платформа прогнозування Kalshi звернулася до Верховного суду США з проханням поки що не брати участь у їхній судовій тяганині. Це рішення є важливим кроком для розвитку ринку криптовалютних та регуляторних прогнозів у країні.",
-      "ai_title": "Kalshi просить Верховний суд не втручатися у справю",
-      "video_keywords": "supreme court, courtroom, judge gavel, legal documents"
-    },
     {
       "title": "Bitcoin block packs 11,423 transactions, most since 2015, yet generates just $80 in fees",
       "link": "https://www.coindesk.com/markets/2026/12/14/bitcoin-block-packs-11-423-transactions-most-since-2015-yet-generates-just-usd80-in-fees",
@@ -178,6 +98,26 @@
       "ai_summary": "Американські спотові біткоин-фонди перервали шеститижневу тенденцію відтоку капіталу. Проте інвестори знову почали виводити кошти після нових заяв Федеральної резервної системи.",
       "ai_title": "Біткоин-ETF залучили понад пів мільярда доларів за тиждень",
       "video_keywords": "financial district, stock exchange, digital trading floor, investment charts"
+    },
+    {
+      "title": "Bitcoin slips below $44,000 as the dollar 'wrecking-ball' rally continues. China adds to bad news",
+      "link": "https://www.coindesk.com/markets/2026/12/15/bitcoin-slips-below-usd45-000-as-the-dollar-wrecking-ball-rally-continues-china-adds-to-bad-news",
+      "summary": "",
+      "published": "2026-12-15T04:42:43+00:00",
+      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+      "ai_summary": "Курс першої криптовалюти різко знизився через глобальне зміцнення долара США, яке тисне на ризикові активи. Додатковий тиск на ринок чинять нові негативні новини з Китаю, що посилюють песимізм інвесторів.",
+      "ai_title": "Біткоїн падає нижче 44 000 доларів на тлі зміцнення долара та негативу з Китаю",
+      "video_keywords": "bitcoin chart, falling graphs, stock market crash, us dollar currency"
+    },
+    {
+      "title": "‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security",
+      "link": "https://cointelegraph.com/news/rip-that-bandaid-off-vitalik-buterin-pitches-160-bit-ethereum-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9W2E36HMTCP0ZWHJ8PK72HW/hi-crypto-needs-to-self-regulate-before-regulators-crack-down.jpg\" /></p><p>Buterin says Ethereum should strive for at least 160 bits of ",
+      "published": "2026-12-15T05:38:11+00:00",
+      "source": "Cointelegraph.com News",
+      "ai_summary": "Співзасновник Ethereum Віталік Бутерін виступив з ініціативою значно посилити криптографічний захист мережі. На його думку, такий крок необхідний для довгострокової стійкості блокчейна до майбутніх загроз.",
+      "ai_title": "Віталік Бутерін запропонував оновити безпеку Ethereum до 160 біт",
+      "video_keywords": "computer code, programmer typing, digital screen, futuristic technology"
     }
   ]
 }
