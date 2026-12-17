@@ -84,6 +84,26 @@
       "summary": "Austin, Texas-based autonomous vehicle startup Avride, which traces its roots to Russian tech giant Yandex, has expanded its delivery robot fleet to cover the entirety of Jersey City, New Jersey - the first citywide deployment of its kind in the US. For several years, delivery robots have been confined to isolated, geofenced neighborhood zones and [&#8230;]",
       "published": "2026-12-16T14:00:00+00:00",
       "source": "The Verge"
+    },
+    {
+      "title": "Linux privilege escalation on every kernel from v4.20",
+      "link": "https://seclists.org/oss-sec/2026/q4/1214",
+      "summary": "<p>Article URL: <a href=\"https://seclists.org/oss-sec/2026/q4/1214\">https://seclists.org/oss-sec/2026/q4/1214</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50928210\">https://news.ycombinator.com/item?id=50928210</a></p>\n<p>Points: 107</p>\n<p># Comments: 25</p>",
+      "published": "2026-12-17T00:04:32+00:00",
+      "source": "Hacker News: Front Page",
+      "ai_summary": "Дослідники безпеки виявили серйозну вразливість, яка дозволяє підвищити привілеї в усіх версіях ядра Linux, починаючи з v4.20. Цей масовий збій створює загрозу для мільйонів серверів, пристроїв та робочих станцій по всьому світу. Розробникам рекомендується якнайшвидше звернути увагу на патчі безпеки.",
+      "ai_title": "Знайдено вразливість підвищення привілеїв у всіх ядрах Linux з версії 4.20",
+      "video_keywords": "server room, computer hacker, cyber security, glowing code"
+    },
+    {
+      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+      "link": "https://news.ycombinator.com/item?id=50927980",
+      "summary": "<p>According to the Canadian Civil Liberties Association, the bill lets the government order any digital service–your messaging apps, smart home devices, your laptop or your phone–to build surveillance tools into their products without judicial authorization, and companies could be forced to track every single person’s location, who they interacted with, and what apps they use, and keep it all for",
+      "published": "2026-12-16T23:44:46+00:00",
+      "source": "Hacker News: Front Page",
+      "ai_summary": "У Канаді ухвалили скандальний законопроєкт C-22, який дозволяє уряду вимагати від технологічних компаній вбудовувати інструменти стеження в їхні продукти без судового дозволу. Через загрозу масового стеження за месенджерами та розумними пристроями чимало фірм почали виводити свій бізнес з країни.",
+      "ai_title": "Канада ухвалила суперечливий законопроєкт про конфіденційність, що змушує компанії залишати ринок",
+      "video_keywords": "smartphone screen, digital surveillance, worried businessman, empty office"
     }
   ],
   "Бізнес / Стартапи": [
@@ -103,19 +123,39 @@
       "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
       "published": "2026-12-16T14:00:00+00:00",
       "source": "TechCrunch"
+    },
+    {
+      "title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
+      "link": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
+      "summary": "Only 3 of Apple's 269 stores still bother stocking the Vision Pro.",
+      "published": "2026-12-17T01:25:21+00:00",
+      "source": "TechCrunch",
+      "ai_summary": "Продавці у фірмових магазинах Apple зазначають, що Vision Pro майже не купують, а інтерес покупців до пристрою повністю згас. Величезна ціна та брак якісного контенту перетворили дорогий шоломофон на марний товар.",
+      "ai_title": "Співробітники розкритикували Apple Vision Pro через низький попит",
+      "video_keywords": "retail store, apple headset, customer browsing, tech gadget"
+    },
+    {
+      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+      "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+      "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+      "published": "2026-12-17T01:09:22+00:00",
+      "source": "TechCrunch",
+      "ai_summary": "Користувачі штучного інтелекту Muse від Meta тепер можуть створювати фото та відео безпосередньо для публікації на платформах компанії. Це відкриває нові можливості для креативу, але водночас загрожує появою величезної кількості низькоякісного спаму.",
+      "ai_title": "Meta інтегрувала генератор медіаконтенту Muse у свої соцмережі",
+      "video_keywords": "person typing smartphone, social media feed, digital art generation, typing on laptop"
+    },
+    {
+      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+      "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
+      "published": "2026-12-17T00:21:58+00:00",
+      "source": "TechCrunch",
+      "ai_summary": "Колишні дослідники штучного інтелекту заявили під присягою, що топові компанії жертвують етикою та правилами безпеки задля перемоги в гонці технологій. Комерційний тиск і величезні фінансові стимули змушують розробників заплющувати очі на потенційні загрози.",
+      "ai_title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+      "video_keywords": "server room, data center, cybersecurity, programmer working"
     }
   ],
   "Крипта": [
-    {
-      "title": "Bitcoin slips below $44,000 as the dollar 'wrecking-ball' rally continues. China adds to bad news",
-      "link": "https://www.coindesk.com/markets/2026/12/15/bitcoin-slips-below-usd45-000-as-the-dollar-wrecking-ball-rally-continues-china-adds-to-bad-news",
-      "summary": "",
-      "published": "2026-12-15T04:42:43+00:00",
-      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-      "ai_summary": "Курс першої криптовалюти різко знизився через глобальне зміцнення долара США, яке тисне на ризикові активи. Додатковий тиск на ринок чинять нові негативні новини з Китаю, що посилюють песимізм інвесторів.",
-      "ai_title": "Біткоїн падає нижче 44 000 доларів на тлі зміцнення долара та негативу з Китаю",
-      "video_keywords": "bitcoin chart, falling graphs, stock market crash, us dollar currency"
-    },
     {
       "title": "‘Rip that bandaid off’: Vitalik Buterin pitches 160-bit Ethereum security",
       "link": "https://cointelegraph.com/news/rip-that-bandaid-off-vitalik-buterin-pitches-160-bit-ethereum-security?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -170,6 +210,26 @@
       "summary": "",
       "published": "2026-12-16T12:01:03+00:00",
       "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data"
+    },
+    {
+      "title": "SEC staff says certain DeFi lending activities don’t require registration",
+      "link": "https://cointelegraph.com/news/sec-staff-says-certain-defi-lending-activities-dont-require-registration?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"SEC staff says certain DeFi lending activities don’t require registration\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0NW911Z13TXYVSZJ2H96BG/sec-paul-atkins.jpg\" /></p><p>Decentralized lending protocols hold nearly $37 billion in total value locked, with Aave and Morpho account",
+      "published": "2026-12-17T00:44:15+00:00",
+      "source": "Cointelegraph.com News",
+      "ai_summary": "Співробітники Комісії з цінних паперів і бірж США дійшли висновку, що певні види діяльності децентралізованого кредитування не вимагають суворої реєстрації. Це рішення може суттєво спростити роботу протоколів, загальний обсяг заблокованих коштів у яких наблизився до 37 мільярдів доларів.",
+      "ai_title": "SEC звільнила частину DeFi-платформ від обов'язкової реєстрації",
+      "video_keywords": "cryptocurrency trading, computer screen, financial charts, blockchain network"
+    },
+    {
+      "title": "Robinhood joins crypto firms seeking US national bank charters",
+      "link": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Robinhood joins crypto firms seeking US national bank charters\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0JH4RHNWTV3KWDVZSD2DKD/robinhood-3.jpg\" /></p><p>Robinhood follows crypto exchange OKX and payments firm MoonPay in seeking a national trust bank charter in recent weeks.<",
+      "published": "2026-12-16T23:54:23+00:00",
+      "source": "Cointelegraph.com News",
+      "ai_summary": "Популярна торгова платформа приєдналася до хвилі криптовалютних компаній, які намагаються отримати ліцензію національного трастового банку. Раніше подібні заявки подали біржа OKX та платіжний сервіс MoonPay, що свідчить про тіснішу інтеграцію криптобізнесу з традиційною банківською системою.",
+      "ai_title": "Robinhood прагне отримати статус національного банку США",
+      "video_keywords": "mobile banking app, smartphone screen, corporate office, person tapping screen"
     }
   ]
 }
