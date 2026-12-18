@@ -1,26 +1,6 @@
 {
   "IT / AI": [
     {
-      "title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
-      "link": "https://www.youtube.com/watch?v=1Lka-hNXP74",
-      "summary": "<p>Article URL: <a href=\"https://www.youtube.com/watch?v=1Lka-hNXP74\">https://www.youtube.com/watch?v=1Lka-hNXP74</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50912948\">https://news.ycombinator.com/item?id=50912948</a></p>\n<p>Points: 216</p>\n<p># Comments: 41</p>",
-      "published": "2026-12-16T00:26:59+00:00",
-      "source": "Hacker News: Front Page",
-      "ai_summary": "Експерти порталу Rtings виявили спеціальний код у прошивці телевізорів, який активується саме під час тестування. Такий маніпулятивний підхід дозволяє штучно завищувати результати перевірок якості зображення. Розслідування вже викликало хвилю обурення серед споживачів.",
-      "ai_title": "Скандал з телевізорами: як виробники обманюють тести",
-      "video_keywords": "television screen, electronics laboratory, engineer repairing device, oscilloscope"
-    },
-    {
-      "title": "Sky blue is the future of LG’s RGB LED TVs",
-      "link": "https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027",
-      "summary": "LG will show the next evolution of its RGB LED TVs at CES 2027, and it's sky blue. The 116-inch Quad Color Micro RGB AI MRGB99 TV (that's a mouthful) will include a cyan light source as part of its backlight, expanding on the red, green, and blue LEDs used on last year's model. Paired [&#8230;]",
-      "published": "2026-12-16T01:00:00+00:00",
-      "source": "The Verge",
-      "ai_summary": "Компанія LG готується представити на виставці CES 2027 нове покоління телевізорів із додатковим блакитним джерелом світла. Гігантський 116-дюймовий екран поєднує новітні RGB та штучний інтелект для покращення передачі кольору. Це нововведення має суттєво підвищити якість зображення.",
-      "ai_title": "Блакитне небо як майбутнє OLED-телевізорів від LG",
-      "video_keywords": "modern living room, large television screen, glowing colorful display, futuristic tech"
-    },
-    {
       "title": "Russians used Claude to recruit foreigners for war against Ukraine: How the scheme worked",
       "link": "https://en.ain.ua/2026/12/16/russians-used-claude-to-recruit-foreigners-for-war-against-ukraine/",
       "summary": "Anthropic, OpenAI and Meta uncovered a scheme to recruit foreigners into the Russian army. AI helped create apps, find candidates and plan travel.",
@@ -219,16 +199,29 @@
       "ai_summary": "Розробник представив проєкт Kitten Red, який забезпечує коефіцієнти стиснення, близькі до zlib -9. При цьому інструмент зберігає швидкість декомпресії на рівні алгоритму LZ4.",
       "ai_title": "Новий алгоритм стиснення Kitten Red демонструє вражаючу швидкість",
       "video_keywords": "data processing, loading bar, computer monitor, digital abstract"
+    },
+    {
+      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+      "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's [&#8230;]",
+      "published": "2026-12-18T02:01:55+00:00",
+      "source": "The Verge",
+      "ai_summary": "Планування масштабного дата-центру Meta в Луїзіані вимагає будівництва семи нових газових електростанцій для забезпечення енергією. Це може призвести до значного зростання комунальних платежів для місцевих жителів через витрати на нову інфраструктуру.",
+      "ai_title": "Штучний інтелект Meta створює загрозу для тарифів на електроенергію",
+      "video_keywords": "data center, power plant, industrial servers, electricity wires"
+    },
+    {
+      "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
+      "link": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
+      "summary": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other companies. Amazon has been opposing the bill for weeks, with shipping labels, website banners, and push notifications claiming it will [&#8230;]",
+      "published": "2026-12-17T23:52:44+00:00",
+      "source": "The Verge",
+      "ai_summary": "Міська рада Нью-Йорка схвалила закон про захист доставок, ставши першим містом у США, що регулює послуги 'останньої милі' від Amazon та інших компаній. Корпорація активно виступала проти нововведень через побоювання щодо обмеження свого бізнесу.",
+      "ai_title": "У Нью-Йорку ухвалили закон для обмеження доставок Amazon",
+      "video_keywords": "delivery truck, city street, courier walking, packages sorting"
     }
   ],
   "Бізнес / Стартапи": [
-    {
-      "title": "Adobe will let Photoshop and Lightroom users turn off generative AI",
-      "link": "https://techcrunch.com/2026/12/16/adobe-will-let-photoshop-and-lightroom-users-turn-off-generative-ai/",
-      "summary": "Adobe's new setting will turn off features like Generative Fill. The move follows complaints from photographers over AI editing tools and concerns about the authenticity of their images.",
-      "published": "2026-12-16T14:00:00+00:00",
-      "source": "TechCrunch"
-    },
     {
       "title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
       "link": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
@@ -408,6 +401,26 @@
       "ai_summary": "Глава Міністерства торгівлі США публічно виступив на захист керівника Nvidia Дженсена Хуанга. Посадовець заявив, що не бачить жодних ознак загрози національній безпеці з боку компанії.",
       "ai_title": "У США підтримали гендиректора Nvidia на тлі звинувачень",
       "video_keywords": "press conference, politician speaking, modern boardroom, businessman portrait"
+    },
+    {
+      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+      "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win --  the real-time AI model it said was coming.",
+      "published": "2026-12-18T01:32:25+00:00",
+      "source": "TechCrunch",
+      "ai_summary": "Компанія Міри Мураті досягла першого серйозного успіху після складного року, нарешті представивши довгоочікувану AI-модель реального часу в режимі обмеженого перегляду. Це важливий крок для розвитку їхніх технологій та зміцнення позицій на ринку.",
+      "ai_title": "Стартап Thinking Machines випустив у обмежений доступ свою штучноінтелектуальну модель реального часу",
+      "video_keywords": "artificial intelligence, computer screen, futuristic technology, software developer"
+    },
+    {
+      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
+      "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
+      "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
+      "published": "2026-12-18T01:02:00+00:00",
+      "source": "TechCrunch",
+      "ai_summary": "Амбітні плани Інді у сфері глибоких технологій гальмуються через зниження апетиту до ризику в місцевих венчурних інвесторів. Статистика показує різке падіння кількості перших інвестицій у такі проєкти, що створює загрозу для інноваційного сектору.",
+      "ai_title": "Індійські deep tech стартапи зіткнулися з кризою фінансування через обережність венчурних фондів",
+      "video_keywords": "business meeting, handshake, financial chart, office presentation"
     }
   ],
   "Крипта": [
@@ -590,6 +603,26 @@
       "ai_summary": "Три найбільші японські банки близькі до отримання офіційного дозволу на торгівлю стейблкоїнами. Це стане історичним прецедентом для банківського сектору Японії, який готується до запуску повноцінних комерційних операцій.",
       "ai_title": "Провідні банки Японії на крок ближче до торгівлі стейблкоїнами",
       "video_keywords": "Tokyo skyline, modern bank interior, smartphone crypto trading, businessman in suit"
+    },
+    {
+      "title": "Coinbase joins OKX in offering retail perpetual futures in Australia",
+      "link": "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Coinbase joins OKX in offering retail perpetual futures in Australia\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA3BQY9GN0C6GSX7YM3BVFM9/hi-an-overview-of-the-cryptocurrency-regulations-in-australia.jpg\" /></p><p>The launch adds to competition among crypto exchanges racing to be",
+      "published": "2026-12-18T01:45:14+00:00",
+      "source": "Cointelegraph.com News",
+      "ai_summary": "Криптобіржа Coinbase виходить на ринок деривативів Австралії, приєднавшись до OKX у наданні послуг роздрібної торгівлі безстроковими ф'ючерсами. Це посилює конкурентну боротьбу між провідними торговими платформами за місце під сонцем у регіоні.",
+      "ai_title": "Coinbase запускає безстрокові ф'ючерси для роздрібних трейдерів в Австралії",
+      "video_keywords": "cryptocurrency trading, stock market charts, digital tablet, financial data"
+    },
+    {
+      "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
+      "link": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Block agrees to $964M penalty over Cash App anti-money laundering failures\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/09/01M22T4WSTAGZ7E6YW1EWZGJDW/dollar-fiat-money-bitcoin-1.jpg\" /></p><p>Prosecutors said Block failed to adequately address the money laundering risks associated with",
+      "published": "2026-12-18T00:18:02+00:00",
+      "source": "Cointelegraph.com News",
+      "ai_summary": "Фінтех-гігант Block погодився на штраф у розмірі 964 мільйонів доларів США через недоліки в системі боротьби з відмиванням грошей у додатку Cash App. Прокурори наголосили, що компанія не вжила належних заходів для мінімізації фінансових ризиків.",
+      "ai_title": "Компанія Block погодилася виплатити майже мільярд доларів через порушення у Cash App",
+      "video_keywords": "counting cash, US dollars, bank notes, financial documents, courtroom"
     }
   ]
 }
