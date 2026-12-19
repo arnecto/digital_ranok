@@ -1,26 +1,6 @@
 {
   "IT / AI": [
     {
-      "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
-      "link": "https://news.ycombinator.com/item?id=50927980",
-      "summary": "<p>According to the Canadian Civil Liberties Association, the bill lets the government order any digital service–your messaging apps, smart home devices, your laptop or your phone–to build surveillance tools into their products without judicial authorization, and companies could be forced to track every single person’s location, who they interacted with, and what apps they use, and keep it all for",
-      "published": "2026-12-16T23:44:46+00:00",
-      "source": "Hacker News: Front Page",
-      "ai_summary": "У Канаді ухвалили скандальний законопроєкт C-22, який дозволяє уряду вимагати від технологічних компаній вбудовувати інструменти стеження в їхні продукти без судового дозволу. Через загрозу масового стеження за месенджерами та розумними пристроями чимало фірм почали виводити свій бізнес з країни.",
-      "ai_title": "Канада ухвалила суперечливий законопроєкт про конфіденційність, що змушує компанії залишати ринок",
-      "video_keywords": "smartphone screen, digital surveillance, worried businessman, empty office"
-    },
-    {
-      "title": "Reflections on xkcd's “Internet Friends”",
-      "link": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/",
-      "summary": "<p>Article URL: <a href=\"https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/\">https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50931374\">https://news.ycombinator.com/item?id=50931374</a></p>\n<p>Points: 85</p>\n<p># Comments: 29</p>",
-      "published": "2026-12-17T05:55:27+00:00",
-      "source": "Hacker News: Front Page",
-      "ai_summary": "Автор аналізує феномен віртуальної дружби та те, як змінилося сприйняття соціальних зв'язків в інтернеті за останні роки. Стаття викликала жваве обговорення серед користувачів щодо природи цифрових знайомств та самотності.",
-      "ai_title": "Еволюція онлайн-спілкування: роздуми про комікс xkcd «Інтернет-друзі»",
-      "video_keywords": "person typing computer, social media, network connection, glowing screen"
-    },
-    {
       "title": "OpenCode ditches Electron for native Rust: up to 100x faster, 40 MB RAM",
       "link": "https://opencode.ai/changelog/v2.6.0",
       "summary": "<p>Article URL: <a href=\"https://opencode.ai/changelog/v2.6.0\">https://opencode.ai/changelog/v2.6.0</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50936753\">https://news.ycombinator.com/item?id=50936753</a></p>\n<p>Points: 10</p>\n<p># Comments: 4</p>",
@@ -304,29 +284,37 @@
       "ai_summary": "Федеральна торгова комісія та Міністерство юстиції США випустили нову політичну заяву щодо так званих зворотних поглинань. Тепер угоди, де технологічні гіганти купують таланти та технології стартапів в обхід стандартних процедур, підлягатимуть ретельній антимонопольній перевірці. Особливо актуальним це стало в епоху стрімкого розвитку штучного інтелекту.",
       "ai_title": "Антимонопольні органи США взялися за приховані поглинання стартапів",
       "video_keywords": "business handshake, corporate boardroom, legal documents, modern office building"
+    },
+    {
+      "title": "Expanding our safeguards on AI research",
+      "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "summary": "<p>Article URL: <a href=\"https://www.anthropic.com/news/expanding-safeguards-ai-research\">https://www.anthropic.com/news/expanding-safeguards-ai-research</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50960304\">https://news.ycombinator.com/item?id=50960304</a></p>\n<p>Points: 20</p>\n<p># Comments: 7</p>",
+      "published": "2026-12-19T01:45:19+00:00",
+      "source": "Hacker News: Front Page"
+    },
+    {
+      "title": "Cyberpunk 2077 playable at 70fps on Linux on M5 Max MacBook",
+      "link": "https://weirdware.io/aurora/cyberpunk-performance.html",
+      "summary": "<p>Article URL: <a href=\"https://weirdware.io/aurora/cyberpunk-performance.html\">https://weirdware.io/aurora/cyberpunk-performance.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50960211\">https://news.ycombinator.com/item?id=50960211</a></p>\n<p>Points: 33</p>\n<p># Comments: 13</p>",
+      "published": "2026-12-19T01:31:44+00:00",
+      "source": "Hacker News: Front Page"
+    },
+    {
+      "title": "Muse Video 2",
+      "link": "https://dev.meta.ai/models/muse-video",
+      "summary": "<p>Article URL: <a href=\"https://dev.meta.ai/models/muse-video\">https://dev.meta.ai/models/muse-video</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50960160\">https://news.ycombinator.com/item?id=50960160</a></p>\n<p>Points: 35</p>\n<p># Comments: 18</p>",
+      "published": "2026-12-19T01:23:13+00:00",
+      "source": "Hacker News: Front Page"
+    },
+    {
+      "title": "Linux app support fixes one of the Googlebooks’ biggest problems",
+      "link": "https://www.theverge.com/gadgets/1059753/googlebooks-linux-chrome-apps-lab",
+      "summary": "Googlebooks finally have something they should have launched with: a full desktop version of Chrome. When we tested the first handful of Googlebooks earlier this year, they were limited to mobile browsers. The version of Chrome for Android that they shipped with had support for extensions, but lacked other important desktop features, like the option [&#8230;]",
+      "published": "2026-12-18T23:47:42+00:00",
+      "source": "The Verge"
     }
   ],
   "Бізнес / Стартапи": [
-    {
-      "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
-      "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
-      "summary": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
-      "published": "2026-12-17T01:09:22+00:00",
-      "source": "TechCrunch",
-      "ai_summary": "Користувачі штучного інтелекту Muse від Meta тепер можуть створювати фото та відео безпосередньо для публікації на платформах компанії. Це відкриває нові можливості для креативу, але водночас загрожує появою величезної кількості низькоякісного спаму.",
-      "ai_title": "Meta інтегрувала генератор медіаконтенту Muse у свої соцмережі",
-      "video_keywords": "person typing smartphone, social media feed, digital art generation, typing on laptop"
-    },
-    {
-      "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-      "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
-      "summary": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their own AI safety practices.",
-      "published": "2026-12-17T00:21:58+00:00",
-      "source": "TechCrunch",
-      "ai_summary": "Колишні дослідники штучного інтелекту заявили під присягою, що топові компанії жертвують етикою та правилами безпеки задля перемоги в гонці технологій. Комерційний тиск і величезні фінансові стимули змушують розробників заплющувати очі на потенційні загрози.",
-      "ai_title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
-      "video_keywords": "server room, data center, cybersecurity, programmer working"
-    },
     {
       "title": "TikTok fined $2B by EU over harmful impact of its ‘addictive design’",
       "link": "https://techcrunch.com/2026/12/17/tiktok-fined-2b-by-eu-over-harmful-impact-of-its-addictive-design/",
@@ -526,19 +514,29 @@
       "ai_summary": "Волл-стріт прогнозує компанії Anthropic трильйонні прибутки в майбутньому. Водночас сама компанія разом із дослідниками безпеки та законодавцями наполягає на стримуванні темпів створення нових, надпотужних моделей штучного інтелекту.",
       "ai_title": "Anthropic гальмує розвиток ШІ, тоді як Волл-стріт ставить на шалені темпи",
       "video_keywords": "stock market chart, trading floor, business meeting, skyscraper city"
+    },
+    {
+      "title": "What Colossal didn’t say about its dire wolves",
+      "link": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
+      "summary": "The dire wolf story is coming apart.",
+      "published": "2026-12-19T01:10:18+00:00",
+      "source": "TechCrunch",
+      "ai_summary": "Гучний бізнес-проєкт із відродження вимерлих тварин зіткнувся з критикою та розбіжностями у фактах. Експерти викривають гучні заяви засновників та сумнівність наукових результатів.",
+      "ai_title": "Справжня історія зі стартапом Colossal та жахливими вовками почала розпадатися",
+      "video_keywords": "wolf in nature, laboratory science, scientific research, wildlife"
+    },
+    {
+      "title": "a16z star Martin Casado on why we shouldn’t fear an AI security apocalypse",
+      "link": "https://techcrunch.com/2026/12/18/a16z-star-martin-casado-on-why-we-shouldnt-fear-an-ai-security-apocalypse/",
+      "summary": "Andreessen Horowitz's star AI investor Martin Casado says of all the things that bother him about AI (and he has his list), cybersecurity doesn't scare him.",
+      "published": "2026-12-18T23:43:27+00:00",
+      "source": "TechCrunch",
+      "ai_summary": "Відомий венчурний інвестор запевняє, що попри численні ризики від ШІ, загроза кібербезпеці є однією з найменш страшних. На його думку, реальність виглядає зовсім інакше, ніж постапокаптичні сценарії у фільмах.",
+      "ai_title": "Інвестор a16z Мартін Касадо вважає, що кіберапокалипсису від штучного інтелекту боятися не варто",
+      "video_keywords": "server room, modern office, businessman speaking, digital cybersecurity"
     }
   ],
   "Крипта": [
-    {
-      "title": "Robinhood joins crypto firms seeking US national bank charters",
-      "link": "https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Robinhood joins crypto firms seeking US national bank charters\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0JH4RHNWTV3KWDVZSD2DKD/robinhood-3.jpg\" /></p><p>Robinhood follows crypto exchange OKX and payments firm MoonPay in seeking a national trust bank charter in recent weeks.<",
-      "published": "2026-12-16T23:54:23+00:00",
-      "source": "Cointelegraph.com News",
-      "ai_summary": "Популярна торгова платформа приєдналася до хвилі криптовалютних компаній, які намагаються отримати ліцензію національного трастового банку. Раніше подібні заявки подали біржа OKX та платіжний сервіс MoonPay, що свідчить про тіснішу інтеграцію криптобізнесу з традиційною банківською системою.",
-      "ai_title": "Robinhood прагне отримати статус національного банку США",
-      "video_keywords": "mobile banking app, smartphone screen, corporate office, person tapping screen"
-    },
     {
       "title": "Bitcoin reclaims $45K as tech stocks rally on US-China chip optimism",
       "link": "https://cointelegraph.com/markets/bitcoin-45k-tech-stocks-rally-us-china-chips?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -773,6 +771,16 @@
       "ai_summary": "Співробітники Комісії з цінних паперів і бірж США надали регуляторний дозвіл на токенізацію цінних паперів для платформ Bullish та Equiniti. Це вже другий подібний виняток для токенізованих активів за останній тиждень. Подібні кроки свідчать про поступову легалізацію та інтеграцію блокчейн-технологій у традиційну фінансову систему США.",
       "ai_title": "SEC схвалила токенізацію акцій для компаній Bullish та Equiniti",
       "video_keywords": "financial district, stock exchange building, city skyline, handshake business"
+    },
+    {
+      "title": "Army sergeant who won $400,000 on Polymarket Maduro trade convicted of wire fraud",
+      "link": "https://www.coindesk.com/policy/2026/12/18/army-sergeant-who-won-usd400-000-on-polymarket-maduro-trade-convicted-of-wire-fraud",
+      "summary": "",
+      "published": "2026-12-18T23:42:28+00:00",
+      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+      "ai_summary": "Сержанта армії США визнали винним у шахрайстві з використанням електронних засобів зв'язку після того, як він виграв 400 000 доларів на платформі Polymarket. Ставки стосувалися політичної ситуації та долі президента Венесуели Ніколаса Мадуро. Ця справа привернула увагу до правових ризиків та легітимності прогнозних ринків.",
+      "ai_title": "Американського військового засудили за шахрайство через ставки на Polymarket щодо Мадуро",
+      "video_keywords": "courtroom, handcuffs, smartphone, police officer"
     }
   ]
 }
