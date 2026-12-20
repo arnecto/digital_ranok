@@ -1,56 +1,6 @@
 {
   "IT / AI": [
     {
-      "title": "Muse Glimmer 1.5",
-      "link": "https://dev.meta.ai/models/muse-glimmer",
-      "summary": "<p><a href=\"https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B\" rel=\"nofollow\">https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B</a></p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50957517\">https://news.ycombinator.com/item?id=50957517</a></p>\n<p>Points: 177</p>\n<p># Comments: 54</p>",
-      "published": "2026-12-18T21:24:54+00:00",
-      "source": "Hacker News: Front Page",
-      "ai_summary": "Розгорнуто нову потужну штучну модель Muse Glimmer 1.5 на платформі Hugging Face. Вона привертає увагу розробників своєю продуктивністю та новими можливостями генерації тексту. Це черговий крок у розвитку відкритих штучних інтелектів.",
-      "ai_title": "Вийшла нова мовна модель Muse Glimmer 1.5",
-      "video_keywords": "server racks, glowing data center, computer monitor, artificial intelligence code"
-    },
-    {
-      "title": "ChatGPT’s Skydive voice control is now on Windows",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control",
-      "summary": "OpenAI just launched its Skydive voice control mode for computers on macOS earlier this week, but it's now available on the ChatGPT desktop app for Windows, OpenAI announced today. The company is also opening up Skydive access to more affordable ChatGPT plans, at least temporarily; the feature initially launched for Pro plans (which start at [&#8230;]",
-      "published": "2026-12-18T23:04:08+00:00",
-      "source": "The Verge",
-      "ai_summary": "Компанія OpenAI випустила оновлення для десктопного додатку ChatGPT на Windows, додавши режим голосового керування Skydive. Раніше ця функція була доступна лише на macOS та для користувачів найдорожчих тарифних планів. Тепер компанія тимчасово відкриває доступ до неї і для ширшої аудиторії.",
-      "ai_title": "Голосове керування Skydive від ChatGPT тепер доступне на Windows",
-      "video_keywords": "person typing on keyboard, computer screen, headphones, smiling user"
-    },
-    {
-      "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
-      "link": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
-      "summary": "<p>Article URL: <a href=\"https://knoxcall.com/blog/article/redis-github-breach-package-signing-key\">https://knoxcall.com/blog/article/redis-github-breach-package-signing-key</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50957204\">https://news.ycombinator.com/item?id=50957204</a></p>\n<p>Points: 121</p>\n<p># Comments: 35</p>",
-      "published": "2026-12-18T20:56:56+00:00",
-      "source": "Hacker News: Front Page",
-      "ai_summary": "Компанія Redis повідомила про несанкціонований доступ до їхнього репозиторію на GitHub. Зловмисникам вдалося скомпрометувати ключі підписання пакетів через зламані акаунти співробітників. Це викликало занепокоєння щодо безпеки ланцюжка постачання програмного забезпечення.",
-      "ai_title": "Redis підтвердила витік даних на GitHub через зламані акаунти",
-      "video_keywords": "hacker typing on laptop, code on screen, red warning lights, cybersecurity digital lock"
-    },
-    {
-      "title": "New versions of CockroachDB are going to be closed source",
-      "link": "https://www.cockroachlabs.com/blog/source-code-protection/",
-      "summary": "<p>Article URL: <a href=\"https://www.cockroachlabs.com/blog/source-code-protection/\">https://www.cockroachlabs.com/blog/source-code-protection/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50957123\">https://news.ycombinator.com/item?id=50957123</a></p>\n<p>Points: 143</p>\n<p># Comments: 96</p>",
-      "published": "2026-12-18T20:50:26+00:00",
-      "source": "Hacker News: Front Page",
-      "ai_summary": "Розробники бази даних CockroachDB оголосили, що майбутні релізи платформи матимуть закритий вихідний код. Такий крок спрямований на захист інтелектуальної власності та бізнес-моделі компанії. Це рішення викликало бурхливу дискусію в середовищі прихильників відкритих технологій.",
-      "ai_title": "Нові версії CockroachDB стануть закритими",
-      "video_keywords": "database servers, server room flashing lights, IT engineer working, business meeting"
-    },
-    {
-      "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
-      "link": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
-      "summary": "Deals where one company acquires both talent and technology from another have become common for tech giants swallowing up startups, particularly in the age of AI. Now the Federal Trade Commission (FTC) and the Department of Justice (DOJ) issued a policy statement about these \"reverse acquihires\" saying that the deals still need to be reported [&#8230;]",
-      "published": "2026-12-18T22:37:33+00:00",
-      "source": "The Verge",
-      "ai_summary": "Федеральна торгова комісія та Міністерство юстиції США випустили нову політичну заяву щодо так званих зворотних поглинань. Тепер угоди, де технологічні гіганти купують таланти та технології стартапів в обхід стандартних процедур, підлягатимуть ретельній антимонопольній перевірці. Особливо актуальним це стало в епоху стрімкого розвитку штучного інтелекту.",
-      "ai_title": "Антимонопольні органи США взялися за приховані поглинання стартапів",
-      "video_keywords": "business handshake, corporate boardroom, legal documents, modern office building"
-    },
-    {
       "title": "Expanding our safeguards on AI research",
       "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
       "summary": "<p>Article URL: <a href=\"https://www.anthropic.com/news/expanding-safeguards-ai-research\">https://www.anthropic.com/news/expanding-safeguards-ai-research</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50960304\">https://news.ycombinator.com/item?id=50960304</a></p>\n<p>Points: 20</p>\n<p># Comments: 7</p>",
@@ -287,29 +237,19 @@
       "ai_summary": "Науковці з'ясували, що регулярне споживання чорниці сприяє посиленню кровотоку в ділянках головного мозку, які пов'язані з когнітивними функціями. Це підтверджує користь ягоди для підтримки розумової активності та здоров'я мозку.",
       "ai_title": "Вживання чорниці покращує кровообіг у зонах мозку, відповідальних за мислення",
       "video_keywords": "eating blueberries, fresh fruit, healthy food, human brain scan"
+    },
+    {
+      "title": "Iskierka – programming language for synthetic data generation",
+      "link": "https://github.com/wojfil/iskierka",
+      "summary": "<p>Article URL: <a href=\"https://github.com/wojfil/iskierka\">https://github.com/wojfil/iskierka</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50981562\">https://news.ycombinator.com/item?id=50981562</a></p>\n<p>Points: 25</p>\n<p># Comments: 0</p>",
+      "published": "2026-12-20T20:53:11+00:00",
+      "source": "Hacker News: Front Page",
+      "ai_summary": "Розроблено спеціалізовану мову програмування Iskierka, призначену для генерації синтетичних даних. Це рішення допомагає розробникам ефективно створювати штучні набори даних для тренування та тестування систем штучного інтелекту.",
+      "ai_title": "Iskierka: нова мова програмування для створення синтетичних даних",
+      "video_keywords": "programming code, computer screen, typing keyboard, developer workspace"
     }
   ],
   "Бізнес / Стартапи": [
-    {
-      "title": "EFF calls on Google to let everyone turn off AI in Search, launches an AI-removing extension",
-      "link": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
-      "summary": "The digital rights group also introduced a free browser extension that removes AI-generated summaries from Google and Bing.",
-      "published": "2026-12-18T22:19:44+00:00",
-      "source": "TechCrunch",
-      "ai_summary": "Правозахисна організація закликала Google дати користувачам можливість повністю відключати штучний інтелект у пошуковій видачі. Крім того, вони випустили безплатне розширення для браузера, яке автоматично прибирає згенеровані ШІ резюме з пошуку Google та Bing.",
-      "ai_title": "EFF вимагає від Google дозволити вимкнення ШІ у пошуку та випускає спеціальне розширення",
-      "video_keywords": "web browser, computer screen, typing keyboard, internet search"
-    },
-    {
-      "title": "Anthropic wants to pace AI development. Wall Street is betting on acceleration.",
-      "link": "https://techcrunch.com/2026/12/18/anthropic-wants-to-pace-ai-development-wall-street-is-betting-on-acceleration/",
-      "summary": "Wall Street projects trillion-dollar revenues for Anthropic, even as the AI company, safety researchers, and lawmakers push for restrictions on the pace of development of increasingly powerful AI models.",
-      "published": "2026-12-18T20:48:26+00:00",
-      "source": "TechCrunch",
-      "ai_summary": "Волл-стріт прогнозує компанії Anthropic трильйонні прибутки в майбутньому. Водночас сама компанія разом із дослідниками безпеки та законодавцями наполягає на стримуванні темпів створення нових, надпотужних моделей штучного інтелекту.",
-      "ai_title": "Anthropic гальмує розвиток ШІ, тоді як Волл-стріт ставить на шалені темпи",
-      "video_keywords": "stock market chart, trading floor, business meeting, skyscraper city"
-    },
     {
       "title": "What Colossal didn’t say about its dire wolves",
       "link": "https://techcrunch.com/2026/12/18/what-colossal-didnt-say-about-its-dire-wolves/",
@@ -400,49 +340,29 @@
       "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
       "published": "2026-12-20T17:05:00+00:00",
       "source": "TechCrunch"
+    },
+    {
+      "title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "summary": "\"If it replaces human creativity, then there's a problem.\"",
+      "published": "2026-12-20T21:48:42+00:00",
+      "source": "TechCrunch",
+      "ai_summary": "Дені Вільнев запевнив фанатів, що у його фільмах немає штучного інтелекту. На його думку, якщо технології почнуть повністю замінювати людську творчість, це створить серйозні проблеми для мистецтва.",
+      "ai_title": "Режисер «Дюни» виступив проти використання штучного інтелекту в кіно",
+      "video_keywords": "film set, movie camera, director working, editing room"
+    },
+    {
+      "title": "US Senate passes new chip export controls",
+      "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "summary": "The House could take up the bill on Monday.",
+      "published": "2026-12-20T21:05:06+00:00",
+      "source": "TechCrunch",
+      "ai_summary": "Американський Сенат ухвалив законопроєкт про посилення експортного контролю на сучасні напівпровідники. Найближчими днями документ може розглянути Палата представників.",
+      "ai_title": "Сенат США схвалив нові обмеження на експорт мікрочипів",
+      "video_keywords": "microchip factory, computer processor, circuit board, manufacturing facility"
     }
   ],
   "Крипта": [
-    {
-      "title": "Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’",
-      "link": "https://cointelegraph.com/news/bittensor-upgrades-to-quantum-resistant-signatures-with-emergency-kill-switch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bittensor upgrades to quantum-resistant signatures with emergency ‘kill switch’\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA5DQSMEFAS76705S58ABTR5/hi-what-are-quantum-resistant-tokens-and-why-do-they-matter-for-crypto-1.png\" /></p><p>The decentralized AI network says it has sec",
-      "published": "2026-12-18T21:31:21+00:00",
-      "source": "Cointelegraph.com News",
-      "ai_summary": "Децентралізована мережа штучного інтелекту інтегрувала нові криптографічні підписи, стійкі до атак майбутніх квантових комп'ютерів. Оновлення також включає спеціальну аварійну кнопку вимкнення на випадок критичних системних загроз. Це значний крок до підвищення безпеки та довгострокової стійкості блокчейн-мереж.",
-      "ai_title": "Bittensor оновлюється до захищених від квантових комп'ютерів підписів",
-      "video_keywords": "futuristic technology, matrix code, digital security, computer server room"
-    },
-    {
-      "title": "Texas adopts new power grid fees for Bitcoin miners, AI data centers",
-      "link": "https://cointelegraph.com/news/texas-adopts-new-power-grid-fees-bitcoin-miners-ai-data-centers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Texas adopts new power grid fees for Bitcoin miners, AI data centers\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/11/01M7JEWHRV64CGR31PRV4XXWS7/hi-the-power-in-energy-and-how-new-technologies-can-shift-bitcoin-ai.jpg\" /></p><p>The rules could drive up electricity costs for large power ",
-      "published": "2026-12-18T21:09:22+00:00",
-      "source": "Cointelegraph.com News",
-      "ai_summary": "Влада Техасу затвердила додаткові збори за користування електромережею для великих споживачів енергії, таких як біткоїн-майнери та центри обробки даних штучного інтелекту. Нові правила спрямовані на стабілізацію енергосистеми штату у періоди пікових навантажень. Проте це може суттєво збільшити витрати на електроенергію для криптодобувачів.",
-      "ai_title": "У Техасі запровадили нові тарифи на електроенергію для майнерів і дата-центрів ШІ",
-      "video_keywords": "power plant, electrical substation, high voltage wires, industrial transformers"
-    },
-    {
-      "title": "French Parliament passes 2027 budget without stablecoin swap tax",
-      "link": "https://cointelegraph.com/news/france-adopts-2027-budget-stablecoin-tax-crypto-wallet-obligations?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"French Parliament passes 2027 budget without stablecoin swap tax\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/10/01M4FT35RCS7WXQT4HAHHT14GK/regulations-france-crypto.jpg\" /></p><p>A separate bill would tax gains on swaps into certain stablecoins and require wallet reporting if self-cus",
-      "published": "2026-12-18T20:49:01+00:00",
-      "source": "Cointelegraph.com News",
-      "ai_summary": "Французький парламент остаточно затвердив державний бюджет на 2027 рік, виключивши з нього суперечливий податок на операції зі взаємного обміну стейблкоїнів. Водночас питання оподаткування прибутків від певних криптоактивів та звітність некастодіальних гаманців розглядаються в окремих законопроєктах. Криптоспільнота позитивно оцінила це рішення як крок до збереження конкурентоспроможності ринку.",
-      "ai_title": "Парламент Франції ухвалив бюджет на 2027 рік без податку на обмін стейблкоїнів",
-      "video_keywords": "parliament building, government meeting, voting buttons, politicians in suits"
-    },
-    {
-      "title": "SEC staff grants relief for Bullish, Equiniti stock tokenization",
-      "link": "https://cointelegraph.com/news/sec-staff-grants-relief-bullish-equiniti-stock-tokenization?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"SEC staff grants relief for Bullish, Equiniti stock tokenization\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA5CFC48GJZJS625EFR583Z1/hi-10k-report-sec.png\" /></p><p>The decision marks the second instance of regulatory relief involving tokenized securities this week, following a ",
-      "published": "2026-12-18T20:42:03+00:00",
-      "source": "Cointelegraph.com News",
-      "ai_summary": "Співробітники Комісії з цінних паперів і бірж США надали регуляторний дозвіл на токенізацію цінних паперів для платформ Bullish та Equiniti. Це вже другий подібний виняток для токенізованих активів за останній тиждень. Подібні кроки свідчать про поступову легалізацію та інтеграцію блокчейн-технологій у традиційну фінансову систему США.",
-      "ai_title": "SEC схвалила токенізацію акцій для компаній Bullish та Equiniti",
-      "video_keywords": "financial district, stock exchange building, city skyline, handshake business"
-    },
     {
       "title": "Army sergeant who won $400,000 on Polymarket Maduro trade convicted of wire fraud",
       "link": "https://www.coindesk.com/policy/2026/12/18/army-sergeant-who-won-usd400-000-on-polymarket-maduro-trade-convicted-of-wire-fraud",
@@ -479,6 +399,16 @@
       "ai_summary": "Рік у криптоіндустрії запам'ятався великими очікуваннями та несподіваними поворотними моментом. Головними драйверами стали розвиток штучного інтелекту, підтвердження класичних ринкових циклів Біткоїна та політичний вплив Дональда Трампа.",
       "ai_title": "Підсумки криптороку: поєднання штучного інтелекту, циклів Біткоїна та політики Трампа",
       "video_keywords": "bitcoin coins, digital charts, abstract technology, stock market screen"
+    },
+    {
+      "title": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules",
+      "link": "https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules",
+      "summary": "",
+      "published": "2026-12-20T22:21:27+00:00",
+      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+      "ai_summary": "Сенат США підтвердив призначення нових ключових посадовців у Комісію з цінних паперів і бірж (SEC) та Комісію з торгівлі товарними ф'ючерсами (CFTC). Вони відіграватимуть вирішальну роль у формуванні майбутніх правил та нагляду за криптоіндустрією в країні. Це рішення може суттєво вплинути на правове поле для цифрових активів.",
+      "ai_title": "Сенат США затвердив нових очільників SEC та CFTC для регулювання крипторинку",
+      "video_keywords": "us capitol building, politicians meeting, voting ballot, government flags"
     }
   ]
 }
