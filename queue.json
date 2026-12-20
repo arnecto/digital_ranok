@@ -1,23 +1,6 @@
 {
   "IT / AI": [
     {
-      "title": "Anthropic launches new voice features in Claude: What’s changed",
-      "link": "https://en.ain.ua/2026/12/18/anthropic-launches-new-voice-features-in-claude/",
-      "summary": "The company updated the chatbot’s voice mode, adding dictation in 60 languages and live conversation translation on smartphones.",
-      "published": "2026-12-18T08:07:00+00:00",
-      "source": "",
-      "ai_summary": "Компанія оновила голосовий режим чат-бота, додали диктування 60 мовами та переклад розмов у реальному часі на смартфонах. Нові можливості роблять взаємодію з штучним інтелектом більш зручною та доступною для користувачів по всьому світу.",
-      "ai_title": "Anthropic додали голосові функції в Claude",
-      "video_keywords": "smartphone, person talking, mobile app, voice recording"
-    },
-    {
-      "title": "The Future of Libjpeg-Turbo",
-      "link": "https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959",
-      "summary": "<p>Article URL: <a href=\"https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959\">https://github.com/libjpeg-turbo/libjpeg-turbo/discussions/959</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50951802\">https://news.ycombinator.com/item?id=50951802</a></p>\n<p>Points: 3</p>\n<p># Comments: 1</p>",
-      "published": "2026-12-18T14:18:32+00:00",
-      "source": "Hacker News: Front Page"
-    },
-    {
       "title": "Contabo got pwned. How bad is it? They'd like to know too",
       "link": "https://chalmovsky.com/posts/contabo",
       "summary": "<p>Article URL: <a href=\"https://chalmovsky.com/posts/contabo\">https://chalmovsky.com/posts/contabo</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50951711\">https://news.ycombinator.com/item?id=50951711</a></p>\n<p>Points: 31</p>\n<p># Comments: 5</p>",
@@ -277,6 +260,16 @@
       "ai_summary": "Аналітики опублікували детальний розбір архітектури майбутнього процесора AMD Venice SoC. Особливу увагу приділено тому, як чип справляється з оптимізацією та маршрутизацією потоків інформації.",
       "ai_title": "Архітектура AMD Venice SoC: як влаштовані нові канали передачі даних",
       "video_keywords": "microprocessor, cpu chip, macro lens, electronic components"
+    },
+    {
+      "title": "TypeScript's new Content Mapper API is a big deal",
+      "link": "https://colinhacks.com/essays/typescript-content-mappers",
+      "summary": "<p>Article URL: <a href=\"https://colinhacks.com/essays/typescript-content-mappers\">https://colinhacks.com/essays/typescript-content-mappers</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50974454\">https://news.ycombinator.com/item?id=50974454</a></p>\n<p>Points: 137</p>\n<p># Comments: 28</p>",
+      "published": "2026-12-20T07:48:49+00:00",
+      "source": "Hacker News: Front Page",
+      "ai_summary": "TypeScript отримав новий потужний інструмент Content Mapper API, який суттєво спрощує роботу зі структурованими даними. Це нововведення викликало жваве обговорення в середовищі програмістів завдяки покращенню продуктивності та зручності коду.",
+      "ai_title": "Новий Content Mapper API у TypeScript: чому це важливо для розробників",
+      "video_keywords": "computer screen, programming code, typing on keyboard, developer desk"
     }
   ],
   "Бізнес / Стартапи": [
@@ -471,6 +464,16 @@
       "ai_summary": "Сержанта армії США визнали винним у шахрайстві з використанням електронних засобів зв'язку після того, як він виграв 400 000 доларів на платформі Polymarket. Ставки стосувалися політичної ситуації та долі президента Венесуели Ніколаса Мадуро. Ця справа привернула увагу до правових ризиків та легітимності прогнозних ринків.",
       "ai_title": "Американського військового засудили за шахрайство через ставки на Polymarket щодо Мадуро",
       "video_keywords": "courtroom, handcuffs, smartphone, police officer"
+    },
+    {
+      "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
+      "link": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Ethereum wallets should be quantum-safe without moving funds in 2027\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA9AYBHNMCQM2DNRH5R69MCS/gym-up-eth-1.jpg\" /></p><p>Developers have scheduled two upgrades for the Hegótá fork next year</p>",
+      "published": "2026-12-20T09:05:00+00:00",
+      "source": "Cointelegraph.com News",
+      "ai_summary": "Розробники Ethereum запланували два оновлення в межах хардфорку Hegótá на наступний рік. Ці зміни дозволять захистити гаманці користувачів від квантових загроз без необхідності переносити кошти на нові адреси.",
+      "ai_title": "Гаманці Ethereum стануть стійкими до квантових комп'ютерів у 2027 році",
+      "video_keywords": "ethereum logo, digital wallet, cryptocurrency screen, futuristic technology"
     }
   ]
 }
