@@ -1,16 +1,6 @@
 {
   "IT / AI": [
     {
-      "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
-      "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's [&#8230;]",
-      "published": "2026-12-18T02:01:55+00:00",
-      "source": "The Verge",
-      "ai_summary": "Планування масштабного дата-центру Meta в Луїзіані вимагає будівництва семи нових газових електростанцій для забезпечення енергією. Це може призвести до значного зростання комунальних платежів для місцевих жителів через витрати на нову інфраструктуру.",
-      "ai_title": "Штучний інтелект Meta створює загрозу для тарифів на електроенергію",
-      "video_keywords": "data center, power plant, industrial servers, electricity wires"
-    },
-    {
       "title": "Anthropic launches new voice features in Claude: What’s changed",
       "link": "https://en.ain.ua/2026/12/18/anthropic-launches-new-voice-features-in-claude/",
       "summary": "The company updated the chatbot’s voice mode, adding dictation in 60 languages and live conversation translation on smartphones.",
@@ -247,19 +237,49 @@
       "ai_summary": "Представлено інструмент SSHush, який дозволяє гнучко керувати правами доступу та політиками безпеки при підключенні через протокол SSH. Це рішення підвищує рівень захисту інфраструктури для адміністраторів та розробників.",
       "ai_title": "SSHush — новий агент SSH із підтримкою політик безпеки",
       "video_keywords": "cyber security, terminal screen, typing code, server room"
+    },
+    {
+      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+      "link": "https://compute.cheap/models/deepseek-v4-1-flash",
+      "summary": "<p>Article URL: <a href=\"https://compute.cheap/models/deepseek-v4-1-flash\">https://compute.cheap/models/deepseek-v4-1-flash</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50972876\">https://news.ycombinator.com/item?id=50972876</a></p>\n<p>Points: 101</p>\n<p># Comments: 39</p>",
+      "published": "2026-12-20T02:44:21+00:00",
+      "source": "Hacker News: Front Page",
+      "ai_summary": "З'явилася нова версія штучного інтелекту DeepSeek v4.1 Flash, яка демонструє вражаючу швидкість у 812 токенів за секунду. Ця модель пропонує розширені можливості без цензури за дуже низькою ціною для користувачів.",
+      "ai_title": "DeepSeek v4.1 Flash: надзвичайно швидка та дешева нецензурована модель",
+      "video_keywords": "server racks, flashing lights, data center, computer monitor"
+    },
+    {
+      "title": "Claudnt: A chatbot that refuses every request",
+      "link": "https://www.daniellitt.com/research-preview/",
+      "summary": "<p>Article URL: <a href=\"https://www.daniellitt.com/research-preview/\">https://www.daniellitt.com/research-preview/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50972693\">https://news.ycombinator.com/item?id=50972693</a></p>\n<p>Points: 180</p>\n<p># Comments: 33</p>",
+      "published": "2026-12-20T02:16:33+00:00",
+      "source": "Hacker News: Front Page",
+      "ai_summary": "Розробники представили жартівливий проєкт чат-бота під назвою Claudnt. Цей штучний інтелект запрограмований так, щоб категорично відхиляти абсолютно кожне прохання чи запитання користувача.",
+      "ai_title": "Claudnt — унікальний чат-бот, який відмовляється виконувати будь-які запити",
+      "video_keywords": "person typing keyboard, frustrated, computer screen, office desk"
+    },
+    {
+      "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+      "link": "https://github.com/gianklug/esp-dect",
+      "summary": "<p>Article URL: <a href=\"https://github.com/gianklug/esp-dect\">https://github.com/gianklug/esp-dect</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50972864\">https://news.ycombinator.com/item?id=50972864</a></p>\n<p>Points: 19</p>\n<p># Comments: 1</p>",
+      "published": "2026-12-20T02:43:03+00:00",
+      "source": "Hacker News: Front Page",
+      "ai_summary": "Інженер створив унікальне рішення, яке перетворює дешевий мікроконтролер ESP32-S3 вартістю п'ять доларів на повноцінну базову станцію DECT. Проєкт реалізовано без використання спеціалізованих DECT-чипів.",
+      "ai_title": "ESP-DECT: бюджетна базота станція на базі чипа ESP32 за 5 доларів",
+      "video_keywords": "microchip, soldering iron, circuit board, electronics workbench"
+    },
+    {
+      "title": "AMD's Venice SoC: Navigating the Data Canals",
+      "link": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
+      "summary": "<p>Article URL: <a href=\"https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data\">https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50973175\">https://news.ycombinator.com/item?id=50973175</a></p>\n<p>Points: 17</p>\n<p># Comments: 0</p>",
+      "published": "2026-12-20T03:36:13+00:00",
+      "source": "Hacker News: Front Page",
+      "ai_summary": "Аналітики опублікували детальний розбір архітектури майбутнього процесора AMD Venice SoC. Особливу увагу приділено тому, як чип справляється з оптимізацією та маршрутизацією потоків інформації.",
+      "ai_title": "Архітектура AMD Venice SoC: як влаштовані нові канали передачі даних",
+      "video_keywords": "microprocessor, cpu chip, macro lens, electronic components"
     }
   ],
   "Бізнес / Стартапи": [
-    {
-      "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
-      "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
-      "summary": "Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.",
-      "published": "2026-12-18T01:02:00+00:00",
-      "source": "TechCrunch",
-      "ai_summary": "Амбітні плани Інді у сфері глибоких технологій гальмуються через зниження апетиту до ризику в місцевих венчурних інвесторів. Статистика показує різке падіння кількості перших інвестицій у такі проєкти, що створює загрозу для інноваційного сектору.",
-      "ai_title": "Індійські deep tech стартапи зіткнулися з кризою фінансування через обережність венчурних фондів",
-      "video_keywords": "business meeting, handshake, financial chart, office presentation"
-    },
     {
       "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
       "link": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
@@ -362,36 +382,6 @@
     }
   ],
   "Крипта": [
-    {
-      "title": "Coinbase joins OKX in offering retail perpetual futures in Australia",
-      "link": "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Coinbase joins OKX in offering retail perpetual futures in Australia\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA3BQY9GN0C6GSX7YM3BVFM9/hi-an-overview-of-the-cryptocurrency-regulations-in-australia.jpg\" /></p><p>The launch adds to competition among crypto exchanges racing to be",
-      "published": "2026-12-18T01:45:14+00:00",
-      "source": "Cointelegraph.com News",
-      "ai_summary": "Криптобіржа Coinbase виходить на ринок деривативів Австралії, приєднавшись до OKX у наданні послуг роздрібної торгівлі безстроковими ф'ючерсами. Це посилює конкурентну боротьбу між провідними торговими платформами за місце під сонцем у регіоні.",
-      "ai_title": "Coinbase запускає безстрокові ф'ючерси для роздрібних трейдерів в Австралії",
-      "video_keywords": "cryptocurrency trading, stock market charts, digital tablet, financial data"
-    },
-    {
-      "title": "Block agrees to $964M penalty over Cash App anti-money laundering failures",
-      "link": "https://cointelegraph.com/news/block-agrees-to-964m-penalty-over-cash-app-anti-money-laundering-failures?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Block agrees to $964M penalty over Cash App anti-money laundering failures\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/09/01M22T4WSTAGZ7E6YW1EWZGJDW/dollar-fiat-money-bitcoin-1.jpg\" /></p><p>Prosecutors said Block failed to adequately address the money laundering risks associated with",
-      "published": "2026-12-18T00:18:02+00:00",
-      "source": "Cointelegraph.com News",
-      "ai_summary": "Фінтех-гігант Block погодився на штраф у розмірі 964 мільйонів доларів США через недоліки в системі боротьби з відмиванням грошей у додатку Cash App. Прокурори наголосили, що компанія не вжила належних заходів для мінімізації фінансових ризиків.",
-      "ai_title": "Компанія Block погодилася виплатити майже мільярд доларів через порушення у Cash App",
-      "video_keywords": "counting cash, US dollars, bank notes, financial documents, courtroom"
-    },
-    {
-      "title": "Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K",
-      "link": "https://cointelegraph.com/markets/ether-reclaims-usdt-largest-bitcoin-below?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Ether reclaims No. 2 spot from USDT as Bitcoin slips below $45K\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA3X4WBRWQRN3CP6RYNVS6XJ/hi-ethereum-eth-vs-tether.jpg\" /></p><p>Ether regained its position as the second-largest cryptocurrency as social media optimism reached a five-mo",
-      "published": "2026-12-18T07:24:15+00:00",
-      "source": "Cointelegraph.com News",
-      "ai_summary": "Криптовалюта Ether знову стала другою за капіталізацією цифровою монетою, витіснивши стейблкоїн USDT. Це сталося на тлі того, як курс біткоїна знизився нижче позначки у 45 000 доларів, хоча настрої в соцмережах залишалися оптимістичними.",
-      "ai_title": "Ethereum обійшов Tether і повернув собі другу позицію на тлі падіння біткоїна",
-      "video_keywords": "ethereum coin, digital currency, crypto trading charts, financial market"
-    },
     {
       "title": "Bitget secures Dubai license for spot and margin crypto trading",
       "link": "https://cointelegraph.com/news/bitget-receives-full-vasp-license-dubais-vara?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
