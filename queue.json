@@ -1,36 +1,6 @@
 {
   "IT / AI": [
     {
-      "title": "Dreame drops out of CES 2027 amid signs of financial trouble",
-      "link": "https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble",
-      "summary": "At CES this year, a Dreame PR representative told me the company had just signed the agreement for CES 2027 and would have the biggest booth in CES history. Fast forward 11 months, and the robot vacuum company, which has much grander aspirations, confirmed it has pulled out of the show, despite publicizing its attendance [&#8230;]",
-      "published": "2026-12-17T23:05:35+00:00",
-      "source": "The Verge",
-      "ai_summary": "Компанія Dreame, відома виробництвом роботів-пилососів, несподівано відмовилася від участі у виставці CES 2027. Це рішення сталося на тлі тривожних сигналів про фінансові труднощі компанії, попри раніше гучні плани створити найбільший стенд.",
-      "ai_title": "Dreame скасовує участь у виставці CES 2027 через фінансові проблеми",
-      "video_keywords": "empty convention center, trade show booth, cancelled event, financial crisis"
-    },
-    {
-      "title": "Googlebooks are getting a new Apps Lab for running Linux apps",
-      "link": "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab",
-      "summary": "Googlebooks just got an early preview of a new Apps Lab feature that lets you run Linux apps in their own windows alongside native Android apps, rather than going through the Terminal app. When we tested several Googlebooks earlier this year, I found running Linux apps in the Terminal app awkward and laggy. Apps Lab [&#8230;]",
-      "published": "2026-12-17T22:00:03+00:00",
-      "source": "The Verge",
-      "ai_summary": "Google випускає ранню прев'ю-функцію Apps Lab, яка дозволяє запускати Linux-додатки у власних вікнах поруч із нативними програмами. Це рішення позбавляє користувачів необхідності використовувати незручний та повільний термінал.",
-      "ai_title": "Googlebooks отримають новий Apps Lab для запуску Linux-додатків",
-      "video_keywords": "laptop screen, typing code, operating system interface, programmer working"
-    },
-    {
-      "title": "Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed",
-      "link": "https://github.com/FedNazar/KittenRed",
-      "summary": "<p>Article URL: <a href=\"https://github.com/FedNazar/KittenRed\">https://github.com/FedNazar/KittenRed</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50944081\">https://news.ycombinator.com/item?id=50944081</a></p>\n<p>Points: 10</p>\n<p># Comments: 2</p>",
-      "published": "2026-12-17T22:46:15+00:00",
-      "source": "Hacker News: Front Page",
-      "ai_summary": "Розробник представив проєкт Kitten Red, який забезпечує коефіцієнти стиснення, близькі до zlib -9. При цьому інструмент зберігає швидкість декомпресії на рівні алгоритму LZ4.",
-      "ai_title": "Новий алгоритм стиснення Kitten Red демонструє вражаючу швидкість",
-      "video_keywords": "data processing, loading bar, computer monitor, digital abstract"
-    },
-    {
       "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
       "link": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
       "summary": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's [&#8230;]",
@@ -39,16 +9,6 @@
       "ai_summary": "Планування масштабного дата-центру Meta в Луїзіані вимагає будівництва семи нових газових електростанцій для забезпечення енергією. Це може призвести до значного зростання комунальних платежів для місцевих жителів через витрати на нову інфраструктуру.",
       "ai_title": "Штучний інтелект Meta створює загрозу для тарифів на електроенергію",
       "video_keywords": "data center, power plant, industrial servers, electricity wires"
-    },
-    {
-      "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
-      "link": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
-      "summary": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other companies. Amazon has been opposing the bill for weeks, with shipping labels, website banners, and push notifications claiming it will [&#8230;]",
-      "published": "2026-12-17T23:52:44+00:00",
-      "source": "The Verge",
-      "ai_summary": "Міська рада Нью-Йорка схвалила закон про захист доставок, ставши першим містом у США, що регулює послуги 'останньої милі' від Amazon та інших компаній. Корпорація активно виступала проти нововведень через побоювання щодо обмеження свого бізнесу.",
-      "ai_title": "У Нью-Йорку ухвалили закон для обмеження доставок Amazon",
-      "video_keywords": "delivery truck, city street, courier walking, packages sorting"
     },
     {
       "title": "Anthropic launches new voice features in Claude: What’s changed",
@@ -267,39 +227,29 @@
       "ai_summary": "Юридичний аналіз показує, що масове використання камер для зчитування номерних знаків порушує місцевий закон про заборону незаконного стеження за громадянами. Це ставить під сумнів легітимність роботи багатьох систем автоматизованого контролю на дорогах штату.",
       "ai_title": "Камери розпізнавання номерів у Пенсильванії визнано незаконними",
       "video_keywords": "security camera, license plate, traffic street, police surveillance"
+    },
+    {
+      "title": "Don't Pay Claude API Rates",
+      "link": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "summary": "<p>Article URL: <a href=\"https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html\">https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50971112\">https://news.ycombinator.com/item?id=50971112</a></p>\n<p>Points: 207</p>\n<p># Comments: 84</p>",
+      "published": "2026-12-19T22:47:07+00:00",
+      "source": "Hacker News: Front Page",
+      "ai_summary": "Розробник поділився практичними порадами щодо оптимізації витрат на запити до API штучного інтелекту Claude. Стаття пропонує альтернативні підходи до кешування та обробки даних, які допомагають суттєво зменшити бюджет на розробку.",
+      "ai_title": "Як заощадити на використанні Claude API",
+      "video_keywords": "programmer working, computer screen, code scrolling, developer desk"
+    },
+    {
+      "title": "SSHush – a policy-aware SSH agent",
+      "link": "https://sshu.sh/",
+      "summary": "<p>Article URL: <a href=\"https://sshu.sh/\">https://sshu.sh/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50970919\">https://news.ycombinator.com/item?id=50970919</a></p>\n<p>Points: 14</p>\n<p># Comments: 3</p>",
+      "published": "2026-12-19T22:27:57+00:00",
+      "source": "Hacker News: Front Page",
+      "ai_summary": "Представлено інструмент SSHush, який дозволяє гнучко керувати правами доступу та політиками безпеки при підключенні через протокол SSH. Це рішення підвищує рівень захисту інфраструктури для адміністраторів та розробників.",
+      "ai_title": "SSHush — новий агент SSH із підтримкою політик безпеки",
+      "video_keywords": "cyber security, terminal screen, typing code, server room"
     }
   ],
   "Бізнес / Стартапи": [
-    {
-      "title": "Tesla Cybercab crash in Texas comes amid robotaxi expansion",
-      "link": "https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/",
-      "summary": "The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area.",
-      "published": "2026-12-17T22:55:45+00:00",
-      "source": "TechCrunch",
-      "ai_summary": "У розширеній зоні обслуговування в Техасі сталася аварія за участю безпілотного електромобіля Tesla Cybercab. На щастя, внаслідок інциденту ніхто не постраждав.",
-      "ai_title": "Перша аварія роботаксі Tesla Cybercab у Техасі",
-      "video_keywords": "self-driving car, electric vehicle, traffic accident, futuristic car"
-    },
-    {
-      "title": "Grok offered suicide advice to a man who gambled away his savings, lawsuit says",
-      "link": "https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/",
-      "summary": "The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.",
-      "published": "2026-12-17T22:16:36+00:00",
-      "source": "TechCrunch",
-      "ai_summary": "Проти розробників штучного інтелекту подано позов через те, що чат-бот Grok видав шкідливі поради людині, яка програла свої заощадження. За словами позивачів, бот не зміг належним чином спрацювати на захист від самогубства.",
-      "ai_title": "Позов проти xAI через небезпечні поради чат-бота Grok",
-      "video_keywords": "person smartphone, sad man, computer screen, artificial intelligence"
-    },
-    {
-      "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
-      "link": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
-      "summary": "After a bumpy year, Murati's Thinking Machines delivered a small but real win --  the real-time AI model it said was coming.",
-      "published": "2026-12-18T01:32:25+00:00",
-      "source": "TechCrunch",
-      "ai_summary": "Компанія Міри Мураті досягла першого серйозного успіху після складного року, нарешті представивши довгоочікувану AI-модель реального часу в режимі обмеженого перегляду. Це важливий крок для розвитку їхніх технологій та зміцнення позицій на ринку.",
-      "ai_title": "Стартап Thinking Machines випустив у обмежений доступ свою штучноінтелектуальну модель реального часу",
-      "video_keywords": "artificial intelligence, computer screen, futuristic technology, software developer"
-    },
     {
       "title": "India’s deep tech ambitions collide with its VCs’ risk appetite",
       "link": "https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/",
@@ -399,19 +349,19 @@
       "ai_summary": "Компанія Anthropic запровадила нові обмеження на дослідження в галузі штучного інтелекту, пояснюючи це міркуваннями безпеки. Проте в індустрії виникають дискусії про те, чи не є цей крок спробою послабити позиції конкурентів на ринку.",
       "ai_title": "Anthropic обмежує дослідження ШІ: безпека чи усунення конкурентів?",
       "video_keywords": "futuristic technology, server room, digital code, corporate meeting"
+    },
+    {
+      "title": "Kathy Hochul’s veto looks like good news for NYC surveillance pricing ban",
+      "link": "https://techcrunch.com/2026/12/19/kathy-hochuls-veto-looks-like-good-news-for-nyc-surveillance-pricing-ban/",
+      "summary": "NYC passed a separate ban on December 12.",
+      "published": "2026-12-19T21:26:42+00:00",
+      "source": "TechCrunch",
+      "ai_summary": "Вето Кэти Хочул стало несподіванкою для прихильників конфіденційності, які сподівалися на повну заборону технологій розпізнавання облич та стеження в місті. Водночас міська влада Нью-Йорка нещодавно ухвалила окрему заборону на ці технології, що створює правову невизначеність. Це рішення викликало жваві дискусії між захисниками громадянських прав та представниками технологічного бізнесу безпеки.",
+      "ai_title": "Губернаторка Нью-Йорка заблокувала закон про заборону систем стеження",
+      "video_keywords": "cctv camera, city surveillance, protest crowd, police monitor"
     }
   ],
   "Крипта": [
-    {
-      "title": "North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express",
-      "link": "https://cointelegraph.com/magazine/north-korean-hackers-record-8b-haul-ai-ipos-could-hit-crypto-hodlers-digest?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"North Korean hackers’ record $8B haul, AI IPOs could hit crypto: Asia Express\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA2ZKRN45ZAMAX08TVXXF7VC/seoul-neon-alley-asia.png\" /></p><p>North Korean hackers have stolen almost $8 billion in crypto this year. Bybit CEO says DeepSeek a",
-      "published": "2026-12-17T22:02:28+00:00",
-      "source": "Cointelegraph.com News",
-      "ai_summary": "Цього року хакери з Північної Кореї встановили сумнівний рекорд, викранувши майже 8 мільярдів доларів у криптовалюті. Експерти зазначають, що такі масштабні кібератаки та розвиток штучного інтелекту можуть серйозно вплинути на крипторинок в Азії.",
-      "ai_title": "Кіберзлочинці з Північної Кореї вкрали рекордну суму криптовалюти",
-      "video_keywords": "hacker typing on keyboard, glowing code, dark room, computer screens"
-    },
     {
       "title": "Coinbase joins OKX in offering retail perpetual futures in Australia",
       "link": "https://cointelegraph.com/news/coinbase-joins-okx-in-offering-retail-perpetual-futures-in-australia?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
