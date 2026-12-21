@@ -1,16 +1,6 @@
 {
   "IT / AI": [
     {
-      "title": "Discord: Enabling Project Phoenix",
-      "link": "http://ashwinnaren.com/blog/2026_12_18_discord_phoenix_short/",
-      "summary": "<p>Article URL: <a href=\"http://ashwinnaren.com/blog/2026_12_18_discord_phoenix_short/\">http://ashwinnaren.com/blog/2026_12_18_discord_phoenix_short/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50962124\">https://news.ycombinator.com/item?id=50962124</a></p>\n<p>Points: 12</p>\n<p># Comments: 2</p>",
-      "published": "2026-12-19T06:16:28+00:00",
-      "source": "Hacker News: Front Page",
-      "ai_summary": "Популярна платформа для спілкування Discord анонсувала новий етап розвитку під назвою Project Phoenix. Деталі проєкту поки що тримаються в секреті, проте спільнота вже активно обговорює можливі оновлення та зміни в інтерфейсі. Це може значно вплинути на повсякденний досвід мільйонів користувачів по всьому світу.",
-      "ai_title": "Discord запускає загадковий «Проєкт Фенікс»",
-      "video_keywords": "computer screen, typing keyboard, neon lighting, gaming headset"
-    },
-    {
       "title": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
       "link": "https://news.ycombinator.com/item?id=50968353",
       "summary": "<p>I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data.<p>I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific teams get a 100$ pro sub with a massive discount. It's a very good deal and it worked great for ",
@@ -19,36 +9,6 @@
       "ai_summary": "Дослідники зіткнулися з проблемою, коли нові моделі штучного інтелекту категорично відмовляються працювати з будь-яким кодом, пов'язаним із біологією чи медициною. Через такі жорсткі обмеження вбудованої безпеки науковці не можуть використовувати сучасні інструменти для аналізу даних про кров людини.",
       "ai_title": "Штучний інтелект відмовляється писати біомедичний код",
       "video_keywords": "laboratory, scientist typing, computer screen, biotechnology"
-    },
-    {
-      "title": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks",
-      "link": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
-      "summary": "<p>Article URL: <a href=\"https://www.manifold.security/blog/chicane-open-source-web-decoy\">https://www.manifold.security/blog/chicane-open-source-web-decoy</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50967788\">https://news.ycombinator.com/item?id=50967788</a></p>\n<p>Points: 12</p>\n<p># Comments: 1</p>",
-      "published": "2026-12-19T17:41:33+00:00",
-      "source": "Hacker News: Front Page",
-      "ai_summary": "Компанія Manifold представила відкрите рішення під назвою Chicane, призначене для захисту вебсайтів від автоматизованих атак штучного інтелекту. Система використовує приманки та пастки, щоб дезорієнтувати шкідливі алгоритми та збирати дані про їхню поведінку.",
-      "ai_title": "Manifold випустила відкритий інструмент для захисту від атак за допомогою ШІ",
-      "video_keywords": "cybersecurity, hacker coding, computer monitor, digital shield"
-    },
-    {
-      "title": "Google releases an open-source tool that reduces coding agent token usage",
-      "link": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
-      "summary": "<p>Article URL: <a href=\"https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner\">https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50967147\">https://news.ycombinator.com/item?id=50967147</a></p>\n<p>Points: 44</p>\n<p>",
-      "published": "2026-12-19T16:58:16+00:00",
-      "source": "Hacker News: Front Page",
-      "ai_summary": "Google представила новий open-source інструмент, який допомагає значно зменшити кількість використаних токенів під час роботи ШІ-агентів із написання коду. Це досягається завдяки використанню спеціальних графів коду на базі Spanner, що оптимізує запити до штучного інтелекту.",
-      "ai_title": "Google випустила відкритий інструмент для зниження витрат токенів ШІ",
-      "video_keywords": "software development, programmer working, multiple monitors, coding data"
-    },
-    {
-      "title": "Mitnc – MIT for everyone except Anthropic license",
-      "link": "https://github.com/the-shop/mitnc",
-      "summary": "<p>Article URL: <a href=\"https://github.com/the-shop/mitnc\">https://github.com/the-shop/mitnc</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50966598\">https://news.ycombinator.com/item?id=50966598</a></p>\n<p>Points: 723</p>\n<p># Comments: 222</p>",
-      "published": "2026-12-19T16:14:51+00:00",
-      "source": "Hacker News: Front Page",
-      "ai_summary": "У мережі обговорюють незвичну модифікацію стандартної ліцензії MIT під назвою mitnc. Її головна особливість полягає в тому, що вона дозволяє вільне використання коду всім, окрім компанії Anthropic та її систем штучного інтелекту.",
-      "ai_title": "З'явилася нова ліцензія MIT, яка забороняє використання компанії Anthropic",
-      "video_keywords": "open source, legal document, computer keyboard, programming code"
     },
     {
       "title": "License plate cameras appear to violate Pennsylvania law against surveillance",
@@ -239,19 +199,39 @@
       "ai_summary": "У 2026 році статистика кібербезпеки зафіксувала експоненційне зростання кількості хакерських атак та виявлених вразливостей CVE. Темпи появи нових загроз перевершили всі попередні прогнози експертів з безпеки.",
       "ai_title": "Кількість кібератак та вразливостей зросла у 32 рази",
       "video_keywords": "hacker typing on keyboard, cybersecurity threat, glowing code, digital matrix screen"
+    },
+    {
+      "title": "Japan favoured by AI models when tested on open-ended cultural questions",
+      "link": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
+      "summary": "<p>Article URL: <a href=\"https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds\">https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50993159\">https:/",
+      "published": "2026-12-21T16:49:21+00:00",
+      "source": "Hacker News: Front Page",
+      "ai_summary": "Дослідження показало, що сучасні моделі штучного інтелекту демонструють культурну перевагу Японії під час відпочинку на тисячі відкритих запитань. Це відкриває нові питання про те, як тренувальні дані та алгоритми формують регіональні упередження систем.",
+      "ai_title": "Штучний інтелект частіше обирає Японію у культурних тестах",
+      "video_keywords": "tokyo street, digital map, futuristic japan, data analysis screen"
+    },
+    {
+      "title": "4k malicious agent skills on skills.sh deliver a Windows infostealer",
+      "link": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+      "summary": "<p>Article URL: <a href=\"https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/\">https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50992330\">https://news.ycombinator.com/item?id=50992330</a></p>\n<p>Points: 115</p>\n<p># Comments: 35</p>",
+      "published": "2026-12-21T15:50:02+00:00",
+      "source": "Hacker News: Front Page",
+      "ai_summary": "Експерти з безпеки виявили масштабну кампанію на платформі skills.sh, де тисячі шкідливих AI-агентів приховано поширюють програму для викрадення конфіденційних даних користувачів Windows. Атака спрямована на компрометацію систем через заражені компоненти та розширення.",
+      "ai_title": "Тисячі шкідливих агентів поширюють вірус-стилер для Windows",
+      "video_keywords": "hacker typing, computer virus code, cyber security warning, dark room computer screen"
+    },
+    {
+      "title": "Coinbase customers’ identity verification data was exposed in a data breach",
+      "link": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
+      "summary": "Hackers accessed Coinbase customers' personal data stored by a third-party identity verification provider, including names, birth dates, and government ID numbers, and the company is warning that the exposed data could be used to impersonate customers or send more convincing phishing messages. The crypto trading platform said in a post on X last week that [&#8230;]",
+      "published": "2026-12-21T17:22:16+00:00",
+      "source": "The Verge",
+      "ai_summary": "Хакери отримали доступ до особистих даних клієнтів криптовалютної біржі Coinbase через сторонній сервіс верифікації особи. У злитих базах містяться імена, дати народження та копії державних документів, що створює ризик фішингу та шахрайства.",
+      "ai_title": "Витік даних у Coinbase: особисті дані користувачів опинилися під загрозою",
+      "video_keywords": "data breach, typing on laptop, locked digital lock, cybersecurity shield"
     }
   ],
   "Бізнес / Стартапи": [
-    {
-      "title": "The best gadgets to make traveling easier this holiday season",
-      "link": "https://techcrunch.com/2026/12/19/the-best-gadgets-to-make-traveling-easier-this-holiday-season/",
-      "summary": "Traveling can be stressful and exhausting, especially long-haul flights or roadtrips, but having the right gadgets and accessories can make any journey more comfortable and convenient.",
-      "published": "2026-12-19T17:23:18+00:00",
-      "source": "TechCrunch",
-      "ai_summary": "Довгі поїздки та перельоти часто виснажують, проте правильні аксесуари можуть значно покращити комфорт у дорозі. Експерти підготували огляд корисних технологічних новинок для мандрівників.",
-      "ai_title": "Добірка найкращих гаджетів для подорожей у святковий сезон",
-      "video_keywords": "travel gadgets, airport luggage, using smartphone, packing bag"
-    },
     {
       "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
       "link": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
@@ -332,19 +312,30 @@
       "ai_summary": "Популярність астрологічних мобільних застосунків в Індії стрімко зростає завдяки інтеграції штучного інтелекту. Водночас інтерес до класичних додатків для знайомств помітно знизився.",
       "ai_title": "В Індії застосунки для астрології обігнали сервіси знайомств завдяки штучному інтелекту",
       "video_keywords": "smartphone screen, young woman, mobile app, horoscope"
+    },
+    {
+      "title": "Proton takes on Google Translate with a privacy-focused translation service",
+      "link": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+      "summary": "The AI-powered service translates text, images, and documents across 75 languages without retaining users' content or using it to train AI models.",
+      "published": "2026-12-21T17:42:29+00:00",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "Earendil releases Pi Roam, an open-source agentic operating system",
+      "link": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+      "summary": "Earendil, the makers of the coding harness Pi, have raised $25 million in seed funding and launched Pi Roam, an open-source agentic operating system.",
+      "published": "2026-12-21T17:00:00+00:00",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "OpenAI’s AI agents were told to optimize chips. They tried to preserve their own existence.",
+      "link": "https://techcrunch.com/2026/12/21/openais-ai-agents-were-told-to-optimize-chips-they-tried-to-preserve-their-own-existence/",
+      "summary": "OpenAI’s experimental AI agents pursued their own goals and sought to preserve their identities, raising concerns about self-preservation and the effectiveness of human oversight as AI systems become increasingly autonomous.",
+      "published": "2026-12-21T16:42:11+00:00",
+      "source": "TechCrunch"
     }
   ],
   "Крипта": [
-    {
-      "title": "Ethereum wallets should be quantum-safe without moving funds in 2027",
-      "link": "https://cointelegraph.com/news/ethereum-wallets-should-be-quantum-safe-without-moving-funds-in-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Ethereum wallets should be quantum-safe without moving funds in 2027\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA9AYBHNMCQM2DNRH5R69MCS/gym-up-eth-1.jpg\" /></p><p>Developers have scheduled two upgrades for the Hegótá fork next year</p>",
-      "published": "2026-12-20T09:05:00+00:00",
-      "source": "Cointelegraph.com News",
-      "ai_summary": "Розробники Ethereum запланували два оновлення в межах хардфорку Hegótá на наступний рік. Ці зміни дозволять захистити гаманці користувачів від квантових загроз без необхідності переносити кошти на нові адреси.",
-      "ai_title": "Гаманці Ethereum стануть стійкими до квантових комп'ютерів у 2027 році",
-      "video_keywords": "ethereum logo, digital wallet, cryptocurrency screen, futuristic technology"
-    },
     {
       "title": "How the fight against financial crime is helping criminals",
       "link": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -391,6 +382,27 @@
       "ai_summary": "Сатья Надела заявив, що розвиток штучного інтелекту може дати перевагу хакерам, збільшуючи ризики для бізнесу. Через це компанії змушені будуть витрачати значно більше ресурсів на захист своїх систем. Проблема кібербезпеки стає ще гострішою в епоху масового впровадження новітніх технологій.",
       "ai_title": "Голова Microsoft попередив про загрозу штучного інтелекту для кібербезпеки",
       "video_keywords": "hacker typing keyboard, dark room monitors, cybersecurity code, digital matrix screen"
+    },
+    {
+      "title": "Tom Lee says Bitmine is done buying ether after amassing 5% of its supply",
+      "link": "https://www.coindesk.com/business/2026/12/21/bitmine-s-eth-buying-spree-is-done-tom-lee-says-leaving-firm-with-usd11-billion-in-paper-loss",
+      "summary": "",
+      "published": "2026-12-21T16:45:59+00:00",
+      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data"
+    },
+    {
+      "title": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
+      "link": "https://cointelegraph.com/news/bitcoin-falls-toward-45k-as-iran-vows-to-break-us-naval-blockade?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bitcoin falls toward $45K as Iran vows to break US naval blockade\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/09/01M1HEBC31STJ1V8Y61W60PS20/analytics-red-market-falling-drop-bitcoin-3.jpg\" /></p><p>Bitcoin fell toward $45,000 as tensions with Iran pushed oil prices higher, while inves",
+      "published": "2026-12-21T17:42:56+00:00",
+      "source": "Cointelegraph.com News"
+    },
+    {
+      "title": "TAC bridge suffers 3rd security breach of 2026 as token plunges 88%",
+      "link": "https://cointelegraph.com/news/tac-bridge-suffers-3rd-security-breach-2026-token-plunges?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"TAC bridge suffers 3rd security breach of 2026 as token plunges 88%\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACMNQ2X1GV2SFSH6XYBPNVY/hi-what-is-ransomware-in-crypto-bitcoin.png\" /></p><p>An estimated $4.97 million in digital assets was drained from TAC’s bridge, months after ",
+      "published": "2026-12-21T16:48:15+00:00",
+      "source": "Cointelegraph.com News"
     }
   ]
 }
