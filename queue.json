@@ -1,46 +1,6 @@
 {
   "IT / AI": [
     {
-      "title": "TypeScript's new Content Mapper API is a big deal",
-      "link": "https://colinhacks.com/essays/typescript-content-mappers",
-      "summary": "<p>Article URL: <a href=\"https://colinhacks.com/essays/typescript-content-mappers\">https://colinhacks.com/essays/typescript-content-mappers</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50974454\">https://news.ycombinator.com/item?id=50974454</a></p>\n<p>Points: 137</p>\n<p># Comments: 28</p>",
-      "published": "2026-12-20T07:48:49+00:00",
-      "source": "Hacker News: Front Page",
-      "ai_summary": "TypeScript отримав новий потужний інструмент Content Mapper API, який суттєво спрощує роботу зі структурованими даними. Це нововведення викликало жваве обговорення в середовищі програмістів завдяки покращенню продуктивності та зручності коду.",
-      "ai_title": "Новий Content Mapper API у TypeScript: чому це важливо для розробників",
-      "video_keywords": "computer screen, programming code, typing on keyboard, developer desk"
-    },
-    {
-      "title": "Future of AI",
-      "link": "https://news.ycombinator.com/item?id=50977135",
-      "summary": "<p>Considering that AI is currently doing every software job very well and is even eating up many startups, does anyone have a realistic idea of the future? Or an idea about what the competitive advantage might be or what new world and dynamics we are entering?</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50977135\">https://news.ycombinator.com/item?id=50977135</a></p>\n",
-      "published": "2026-12-20T14:12:38+00:00",
-      "source": "Hacker News: Front Page",
-      "ai_summary": "Експерти обговорюють сучасний етап розвитку штучного інтелекту, який успішно виконує завдання у сфері програмування та витісняє нові стартапи. Учасники дискусії намагаються зрозуміти, якими будуть нові правила конкуренції та динаміка технологічного світу в майбутньому.",
-      "ai_title": "Майбутнє штучного інтелекту: виклики для стартапів та ринку праці",
-      "video_keywords": "futuristic data center, server rack, digital brain, glowing network"
-    },
-    {
-      "title": "What RLHF and human in the loop mean",
-      "link": "https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean",
-      "summary": "<p>Article URL: <a href=\"https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean\">https://skillfrog.io/articles/what-rlhf-and-human-in-the-loop-mean</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50976694\">https://news.ycombinator.com/item?id=50976694</a></p>\n<p>Points: 16</p>\n<p># Comments: 1</p>",
-      "published": "2026-12-20T13:27:42+00:00",
-      "source": "Hacker News: Front Page",
-      "ai_summary": "Стаття пояснює базові концепції навчання штучного інтелекту з підкріпленням на основі людського зворотного зв'язку (RLHF). Розглядається роль людини у налаштуванні та контролюванні поведінки сучасних мовних моделей для підвищення їхньої безпеки та точності.",
-      "ai_title": "Що насправді означають RLHF та людина в контурі управління ШІ",
-      "video_keywords": "person working at computer, typing on keyboard, dual monitor setup, programmer hands"
-    },
-    {
-      "title": "Sonos’ original Ace headphones are a great buy at $120 off",
-      "link": "https://www.theverge.com/gadgets/1059387/sonos-ace-noise-canceling-headphones-holiday-2026-deal-sale",
-      "summary": "The best Sonos headphones you can buy are the $449 Ace Ultra. They feature stellar sound and improved noise cancellation, but their standout feature is Wi-Fi audio streaming. Their ability to pull audio over Wi-Fi from most Sonos speakers is their biggest draw over the original Ace, which are limited to being an optional source [&#8230;]",
-      "published": "2026-12-20T14:00:00+00:00",
-      "source": "The Verge",
-      "ai_summary": "Популярні навушники Sonos Ace отримали знижку у 120 доларів, що робить їх чудовою покупкою для поціновувачів якісного звуку. Хоча новіші моделі підтримують потокове аудіо через Wi-Fi, оригінальні навушники все ще пропонують відмінне звучання та активне шумозаглушення.",
-      "ai_title": "Навушники Sonos Ace продаються з великою знижкою",
-      "video_keywords": "wireless headphones, modern headset, music listening, studio headphones"
-    },
-    {
       "title": "3FS: High Performance Distributed Filesystem",
       "link": "https://github.com/deepseek-ai/3fs",
       "summary": "<p>Article URL: <a href=\"https://github.com/deepseek-ai/3fs\">https://github.com/deepseek-ai/3fs</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50979897\">https://news.ycombinator.com/item?id=50979897</a></p>\n<p>Points: 95</p>\n<p># Comments: 27</p>",
@@ -219,6 +179,46 @@
       "ai_summary": "Розроблено новий алгоритм Radiance Sweeping, який оптимізує рендеринг тривимірної графіки та глобального освітлення в реальному часі. Технологія дозволяє досягти високої реалістичності візуальних ефектів зі значно меншими витратами обчислювальних ресурсів.",
       "ai_title": "Новий метод Radiance Sweeping для розрахунку глобального освітлення в реальному часі",
       "video_keywords": "3d computer graphics rendering, ray tracing light simulation, modern video game engine"
+    },
+    {
+      "title": "Linux on Apple Silicon M1-M6",
+      "link": "https://aurorasilicon.org/",
+      "summary": "<p>Article URL: <a href=\"https://aurorasilicon.org/\">https://aurorasilicon.org/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51006486\">https://news.ycombinator.com/item?id=51006486</a></p>\n<p>Points: 68</p>\n<p># Comments: 40</p>",
+      "published": "2026-12-22T13:38:26+00:00",
+      "source": "Hacker News: Front Page",
+      "ai_summary": "Розробники досягли значного прогресу у запуску операційної системи Linux на процесорах серії Apple Silicon. Це відкриває нові можливості для користувачів, які хочуть використовувати альтернативні ОС на «яблучних» комп'ютерах. Проєкт демонструє успішну адаптацію архітектури під нові покоління чіпів.",
+      "ai_title": "Linux тепер працює на чіпах Apple Silicon від M1 до M6",
+      "video_keywords": "laptop, coding, keyboard, monitor"
+    },
+    {
+      "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+      "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+      "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and Mike Hansen said that \"far fewer people\" are clicking through to the sources [&#8230;]",
+      "published": "2026-12-22T13:27:18+00:00",
+      "source": "The Verge",
+      "ai_summary": "Компанія Google підтвердила, що нові функції штучного інтелекту в пошуку суттєво зменшують кількість переходів на вебсайти видавців. Через те, що користувачі отримують готові відповіді всередині самого пошуку, сайти-джерела втрачають дорогоцінний трафік. Це викликає занепокоєння серед медіа та власників контенту в інтернеті.",
+      "ai_title": "Google визнала, що AI-пошук скорочує трафік на сторонні сайти",
+      "video_keywords": "smartphone, typing, screen, search engine"
+    },
+    {
+      "title": "The Arc browser is dead. It’s also everywhere",
+      "link": "https://www.theverge.com/tech/1060746/arc-browser-shutdown-alternatives-legacy",
+      "summary": "There are two important things to understand about Arc, the web browser that is officially going out of service this week after more than five years in development. First, it was a beloved browser with a dedicated group of fans who cared deeply about the product and the folks at The Browser Company who made [&#8230;]",
+      "published": "2026-12-22T13:00:00+00:00",
+      "source": "The Verge",
+      "ai_summary": "Популярний веббраузер Arc закривається після більш ніж п'яти років активної розробки. Попри віддану спільноту фанатів та унікальні функції, проєкт так і не зміг закріпитися на ринку. Водночас багато його технологій та ідей продовжують жити в інших продуктах компанії.",
+      "ai_title": "Інноваційний браузер Arc офіційно припиняє роботу",
+      "video_keywords": "computer screen, web browsing, office desk, typing"
+    },
+    {
+      "title": "The smart home in 2026 was all talk",
+      "link": "https://www.theverge.com/tech/1059427/the-smart-home-in-2026-was-all-talk",
+      "summary": "Most mornings, when I say \"Alexa, make me a coffee grande,\" my smart Bosch espresso machine brews the Americano-style beverage without a problem. But once in a while, Alexa responds, \"I'd love to, but I'm fresh out of arms and a coffee maker,\" or shows me an AI-generated image of a coffee grinder. That's the [&#8230;]",
+      "published": "2026-12-22T12:00:00+00:00",
+      "source": "The Verge",
+      "ai_summary": "Технології розумного дому продовжують стикатися з кумедними та дратівливими збоями у спілкуванні з асистентами на базі штучного інтелекту. Попри розвиток голосового управління, побутові прилади іноді видають хибні відповіді або збоять через генеративний ШІ. Це показує, що галузь ще далека від ідеальної автономності.",
+      "ai_title": "Чому розумний дім у 2026 році досі залежить від голосових помічників",
+      "video_keywords": "smart home, coffee machine, kitchen, person speaking"
     }
   ],
   "Бізнес / Стартапи": [
@@ -326,26 +326,19 @@
       "ai_summary": "Компанія Slate Auto пішла проти ринкових трендів і запустила серійне виробництво простенького електричного пікапа без зайвих технологічних надмодулів. Автомобіль має нефарбований сірий кузов і фокусується на практичності та доступній ціні.",
       "ai_title": "Slate Auto розпочала виробництво бюджетного та мінімалістичного електропікапа",
       "video_keywords": "electric vehicle manufacturing, car assembly line, industrial robotics, pickup truck"
+    },
+    {
+      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+      "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+      "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
+      "published": "2026-12-22T13:33:18+00:00",
+      "source": "TechCrunch",
+      "ai_summary": "Індійська некомерційна організація звернулася до антимонопольного регулятора з вимогою заблокувати новий інструмент Meta Muse у WhatsApp. Причиною стало те, що компанія не дозволяє користувачам обирати альтернативні штучні інтелекти-асистенти. Це створює неконкурентні умови на ринку та обмежує вибір споживачів одразу після дебюту сервісу.",
+      "ai_title": "У Індії вимагають заблокувати штучний інтелект Muse у WhatsApp через монополію",
+      "video_keywords": "smartphone screen, typing message, mobile application, business handshake"
     }
   ],
   "Крипта": [
-    {
-      "title": "How the fight against financial crime is helping criminals",
-      "link": "https://cointelegraph.com/opinion/how-the-fight-against-financial-crime-is-helping-criminals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"How the fight against financial crime is helping criminals\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/09/01M2EP9WWPA3TQ0VSDG71BW9GG/data-leak.jpg\" /></p><p>A leaked address and a Bitcoin balance can make someone a target for violent crime, and UK tax officials should explain how they",
-      "published": "2026-12-20T14:00:00+00:00",
-      "source": "Cointelegraph.com News"
-    },
-    {
-      "title": "Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything",
-      "link": "https://cointelegraph.com/magazine/hodlers-digest-2026-ai-apocalypse-bitcoin-cycle-vindicated-trump-trumps-everything?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Hodler’s Digest 2026: AI apocalypse, Bitcoin cycle vindicated, Trump trumps everything\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MA0M82T6GJT83ZQSGFCH1S1H/2026-year-in-review.png\" /></p><p>It was a year of high expectations and broken dreams, with the Bitcoin and crypto industry",
-      "published": "2026-12-20T19:00:00+00:00",
-      "source": "Cointelegraph.com News",
-      "ai_summary": "Рік у криптоіндустрії запам'ятався великими очікуваннями та несподіваними поворотними моментом. Головними драйверами стали розвиток штучного інтелекту, підтвердження класичних ринкових циклів Біткоїна та політичний вплив Дональда Трампа.",
-      "ai_title": "Підсумки криптороку: поєднання штучного інтелекту, циклів Біткоїна та політики Трампа",
-      "video_keywords": "bitcoin coins, digital charts, abstract technology, stock market screen"
-    },
     {
       "title": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules",
       "link": "https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules",
@@ -446,6 +439,56 @@
       "ai_summary": "Керівники криптокомпаній обговорили з головою Coinbase Браяном Армстронгом еволюцію ринку. На їхню думку, спекулятивна складова не зникає, а поступово трансформується та дорослішає.",
       "ai_title": "Спекуляції на крипторинку стають зрілішими, запевняють експерти",
       "video_keywords": "business meeting, corporate office, modern boardroom, handshake"
+    },
+    {
+      "title": "VanEck targets fintechs, stablecoin firms with new tokenized money market fund",
+      "link": "https://www.coindesk.com/tokenization/2026/12/22/vaneck-targets-fintechs-stablecoin-firms-with-new-tokenized-money-market-fund",
+      "summary": "",
+      "published": "2026-12-22T12:23:21+00:00",
+      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+      "ai_summary": "Компанія VanEck розширює свою присутність у секторі цифрових активів, орієнтуючись на фінтех-компанії та емітентів стейблкоїнів. Новий інструмент дозволить інвесторам ефективніше управляти капіталом за допомогою блокчейн-технологій.",
+      "ai_title": "VanEck запускає токенізований фонд грошового ринку",
+      "video_keywords": "financial charts, digital currency, stock market, computer screen"
+    },
+    {
+      "title": "BitGo wins $100 million in lawsuit against Galaxy Digital",
+      "link": "https://www.coindesk.com/policy/2026/12/22/bitgo-wins-usd100-million-in-lawsuit-against-galaxy-digital",
+      "summary": "",
+      "published": "2026-12-22T11:55:12+00:00",
+      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+      "ai_summary": "Компанія BitGo здобула важливу юридичну перемогу у масштабній суперечці проти Galaxy Digital. Суд зобов'язав виплатити компенсацію у розмірі 100 мільйонів доларів за результатами тривалого розгляду.",
+      "ai_title": "BitGo виграла судовий позов проти Galaxy Digital на $100 мільйонів",
+      "video_keywords": "courtroom, judge gavel, legal documents, signing contract"
+    },
+    {
+      "title": "USDC issuer Circle commits $300M to Arc derivatives deal with Variational",
+      "link": "https://cointelegraph.com/news/circle-300-million-variational-arc-derivatives-deal?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"USDC issuer Circle commits $300M to Arc derivatives deal with Variational\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAF06ENG74A87RQCVV1VVSTE/12313123123123123121.png\" /></p><p>Circle’s derivatives partnership with Variational includes a $100 million Series B investment and plan",
+      "published": "2026-12-22T14:04:58+00:00",
+      "source": "Cointelegraph.com News",
+      "ai_summary": "Компанія Circle уклала масштабну угоду щодо розвитку деривативів у партнерстві з Variational. Угода передбачає стратегічні інвестиції та розширення екосистеми стейблкоїнів.",
+      "ai_title": "Емітент USDC компанія Circle інвестує $300 мільйонів у проєкт Arc",
+      "video_keywords": "digital wallet, smartphone screen, cryptocurrency exchange, modern office"
+    },
+    {
+      "title": "Bitcoin’s quantum dilemma could split the network in two, Shaulov says",
+      "link": "https://cointelegraph.com/magazine/bitcoin-split-freezing-coins-risk-quantum-theft-shaulov?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bitcoin’s quantum dilemma could split the network in two, Shaulov says\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MACBK3F7ZWPJDR2NN6MFN02A/fireblocks-shaulov-magazine.png\" /></p><p>Fireblocks CEO Michael Shaulov says Bitcoin investors have a financial incentive to support a chai",
+      "published": "2026-12-22T13:00:00+00:00",
+      "source": "Cointelegraph.com News",
+      "ai_summary": "Генеральний директор Fireblocks Майкл Шаулов попередив про серйозні виклики для першої криптовалюти через розвиток квантових технологій. На його думку, інвестори можуть зіткнутися з необхідністю підтримки розколу блокчейну.",
+      "ai_title": "Квантова загроза може розколоти мережу Bitcoin на дві частини",
+      "video_keywords": "futuristic technology, server rack, glowing data, digital matrix"
+    },
+    {
+      "title": "Russia passes bill with up to 5 years in prison for illegal crypto mining",
+      "link": "https://cointelegraph.com/news/russia-pass-bill-prison-illegal-crypto-mining?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Russia passes bill with up to 5 years in prison for illegal crypto mining\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAERTQ0ZMD1FWRMQTAWJK8B7/hi-crypto-mining-offers-russia-no-way-out-from-western-sanctions.jpg\" /></p><p>Russian lawmakers have approved criminal penalties for ill",
+      "published": "2026-12-22T12:21:50+00:00",
+      "source": "Cointelegraph.com News",
+      "ai_summary": "Російські законодавці схвалили законопроєкт, що передбачає жорстку кримінальну відповідальність за незаконний видобуток криптовалют. Порушникам загрожують тривалі терміни ув'язнення за роботу майнінг-ферм поза законом.",
+      "ai_title": "У Росії запровадили до 5 років тюрми за нелегальний майнінг",
+      "video_keywords": "server room, cooling fans, electronics hardware, industrial warehouse"
     }
   ]
 }
