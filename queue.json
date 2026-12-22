@@ -1,66 +1,6 @@
 {
   "IT / AI": [
     {
-      "title": "3FS: High Performance Distributed Filesystem",
-      "link": "https://github.com/deepseek-ai/3fs",
-      "summary": "<p>Article URL: <a href=\"https://github.com/deepseek-ai/3fs\">https://github.com/deepseek-ai/3fs</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50979897\">https://news.ycombinator.com/item?id=50979897</a></p>\n<p>Points: 95</p>\n<p># Comments: 27</p>",
-      "published": "2026-12-20T18:22:56+00:00",
-      "source": "Hacker News: Front Page",
-      "ai_summary": "Розробники DeepSeek випустили нову розподілену файлову систему 3FS, створену для забезпечення надзвичайної швидкості та ефективності роботи з даними. Це рішення оптимізоване під сучасні потреби штучного інтелекту та масивних обчислювальних навантажень.",
-      "ai_title": "DeepSeek презентує високопродуктивну розподілену файлову систему 3FS",
-      "video_keywords": "server racks, data center, blinking lights, hard drives"
-    },
-    {
-      "title": "A 17 year old macOS bug",
-      "link": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
-      "summary": "<p>Article URL: <a href=\"https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug\">https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50979750\">https://news.ycombinator.com/item?id=50979750</a></p>\n<p>Points: 36</p>\n<p># Comments: 2</p>",
-      "published": "2026-12-20T18:11:16+00:00",
-      "source": "Hacker News: Front Page",
-      "ai_summary": "Дослідники безпеки знайшли помилку в операційній системі macOS, яка залишалася непоміченою протягом майже двох десятиліть. Ця знахідка вкотре підкреслює складність пошуку глибоких програмних дефектів у застарілому коді.",
-      "ai_title": "У macOS виявили давній вразливий код, що існував 17 років",
-      "video_keywords": "programmer typing, computer screen, code scrolling, cybersecurity"
-    },
-    {
-      "title": "Luxir: Open-source, Full-text, vector and faceted search with analytics engine",
-      "link": "https://luxir.org/",
-      "summary": "<p>Article URL: <a href=\"https://luxir.org/\">https://luxir.org/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50979538\">https://news.ycombinator.com/item?id=50979538</a></p>\n<p>Points: 21</p>\n<p># Comments: 1</p>",
-      "published": "2026-12-20T17:54:24+00:00",
-      "source": "Hacker News: Front Page",
-      "ai_summary": "Представлено Luxir — потужний інструмент з відкритим вихідним кодом для аналітики, повнотекстового, векторного та фасетного пошуку. Система розроблена для полегшення обробки складних запитів та великих масивів даних у сучасних додатках.",
-      "ai_title": "Luxir: новий відкритий рушій для повнотекстового та векторного пошуку",
-      "video_keywords": "data visualization, analytics dashboard, graphs on screen, typing code"
-    },
-    {
-      "title": "Lode Runner 2099 (now with online vs/coop play)",
-      "link": "https://loderunner2099.techpique.com",
-      "summary": "<p>Article URL: <a href=\"https://loderunner2099.techpique.com\">https://loderunner2099.techpique.com</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50979374\">https://news.ycombinator.com/item?id=50979374</a></p>\n<p>Points: 11</p>\n<p># Comments: 2</p>",
-      "published": "2026-12-20T17:41:43+00:00",
-      "source": "Hacker News: Front Page",
-      "ai_summary": "Класична гра Lode Runner отримала нове життя у вигляді проєкту Lode Runner 2099, який тепер підтримує мережеву гру та кооперативний режим. Фанати ретро-ігор можуть насолодитися знайомим геймплеєм у сучасному онлайн-форматі.",
-      "ai_title": "Культова гра Lode Runner повернулася у версії 2099 з онлайн-режимом",
-      "video_keywords": "retro gaming, computer screen, playing video games, arcade joystick"
-    },
-    {
-      "title": "Eating blueberries increases blood flow to brain regions linked to cognition",
-      "link": "https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html",
-      "summary": "<p>Article URL: <a href=\"https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html\">https://www.kumc.edu/about/news/news-archive/blueberries-brain-health.html</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50978800\">https://news.ycombinator.com/item?id=50978800</a></p>\n<p>Points: 87</p>\n<p># Comments: 41</p>",
-      "published": "2026-12-20T16:57:50+00:00",
-      "source": "Hacker News: Front Page",
-      "ai_summary": "Науковці з'ясували, що регулярне споживання чорниці сприяє посиленню кровотоку в ділянках головного мозку, які пов'язані з когнітивними функціями. Це підтверджує користь ягоди для підтримки розумової активності та здоров'я мозку.",
-      "ai_title": "Вживання чорниці покращує кровообіг у зонах мозку, відповідальних за мислення",
-      "video_keywords": "eating blueberries, fresh fruit, healthy food, human brain scan"
-    },
-    {
-      "title": "Iskierka – programming language for synthetic data generation",
-      "link": "https://github.com/wojfil/iskierka",
-      "summary": "<p>Article URL: <a href=\"https://github.com/wojfil/iskierka\">https://github.com/wojfil/iskierka</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50981562\">https://news.ycombinator.com/item?id=50981562</a></p>\n<p>Points: 25</p>\n<p># Comments: 0</p>",
-      "published": "2026-12-20T20:53:11+00:00",
-      "source": "Hacker News: Front Page",
-      "ai_summary": "Розроблено спеціалізовану мову програмування Iskierka, призначену для генерації синтетичних даних. Це рішення допомагає розробникам ефективно створювати штучні набори даних для тренування та тестування систем штучного інтелекту.",
-      "ai_title": "Iskierka: нова мова програмування для створення синтетичних даних",
-      "video_keywords": "programming code, computer screen, typing keyboard, developer workspace"
-    },
-    {
       "title": "Anthropic's developer backlash has officially broken a GitHub record",
       "link": "https://twitter.com/hanoverr56/status/2134663585133412667",
       "summary": "<p>Article URL: <a href=\"https://twitter.com/hanoverr56/status/2134663585133412667\">https://twitter.com/hanoverr56/status/2134663585133412667</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50983734\">https://news.ycombinator.com/item?id=50983734</a></p>\n<p>Points: 55</p>\n<p># Comments: 19</p>",
@@ -219,23 +159,49 @@
       "ai_summary": "Технології розумного дому продовжують стикатися з кумедними та дратівливими збоями у спілкуванні з асистентами на базі штучного інтелекту. Попри розвиток голосового управління, побутові прилади іноді видають хибні відповіді або збоять через генеративний ШІ. Це показує, що галузь ще далека від ідеальної автономності.",
       "ai_title": "Чому розумний дім у 2026 році досі залежить від голосових помічників",
       "video_keywords": "smart home, coffee machine, kitchen, person speaking"
+    },
+    {
+      "title": "Starship Caught",
+      "link": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
+      "summary": "<p><a href=\"https://www.bbc.com/news/live/c6y9948vyq7xt\" rel=\"nofollow\">https://www.bbc.com/news/live/c6y9948vyq7xt</a><p><a href=\"https://www.cnn.com/2026/12/21/science/live-news/spacex-starship-flight-16-double-catch-attempt\" rel=\"nofollow\">https://www.cnn.com/2026/12/21/science/live-news/spacex-star...</a><p><i>Starship Flight 16</i> - <a href=\"https://news.ycombinator.com/item?id=50997451\">htt",
+      "published": "2026-12-22T19:46:26+00:00",
+      "source": "Hacker News: Front Page",
+      "ai_summary": "Під час чергового випробувального польоту компанія SpaceX успішно виконала складний маневр захоплення важкої ракети-носія спеціальними маніпуляторами стартової вежі. Це значний крок вперед для багаторазових космічних систем та майбутніх польотів на Місяць і Марс.",
+      "ai_title": "SpaceX успішно зловила ракету Starship на вежу",
+      "video_keywords": "rocket launch, space tower, metal arms, smoke and fire"
+    },
+    {
+      "title": "Cyberattack forces Japan's Suntory to halt alcohol, food shipments",
+      "link": "https://japannews.yomiuri.co.jp/business/companies/20261211-363556/",
+      "summary": "<p>Article URL: <a href=\"https://japannews.yomiuri.co.jp/business/companies/20261211-363556/\">https://japannews.yomiuri.co.jp/business/companies/20261211-363556/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51010736\">https://news.ycombinator.com/item?id=51010736</a></p>\n<p>Points: 115</p>\n<p># Comments: 39</p>",
+      "published": "2026-12-22T18:13:00+00:00",
+      "source": "Hacker News: Front Page",
+      "ai_summary": "Масштабна хакерська атака змусила японську компанію Suntory тимчасово призупинити відвантаження продуктів харчування та алкогольних напоїв. Інцидент підкреслює вразливість великих виробничих підприємств до сучасних кіберзагроз.",
+      "ai_title": "Кібератака зупинила постачання японського гіганта Suntory",
+      "video_keywords": "warehouse interior, forklift moving, computer screens, factory control room"
+    },
+    {
+      "title": "Anthropic is speedrunning the \"trust\" problem",
+      "link": "https://news.ycombinator.com/item?id=51010557",
+      "summary": "<p>Anthropic was once the golden child; the antithesis to OpenAI. I’ve read Empire of AI and the various literature that covered the infamous formation of OpenAI and split by the founders.<p>“Claude” has become both a household and professional term, and for most of the modern era with their custom harness in Claude Code and combination of powerful models (Opus in particular, also Fable/Mythos) th",
+      "published": "2026-12-22T18:00:00+00:00",
+      "source": "Hacker News: Front Page",
+      "ai_summary": "Компанія Anthropic, яку раніше вважали етичним та відкритим лідером у сфері штучного інтелекту, стикається з кризою довіри через останні зміни в політиці щодо розробників. Користувачі масово скасовують персональні підписки на Claude на тлі ескалації суперечок навколо поведінки компанії.",
+      "ai_title": "Anthropic втрачає довіру спільноти розробників",
+      "video_keywords": "person typing on laptop, frustrated expressions, modern office, computer monitor"
+    },
+    {
+      "title": "Mathematicians challenge OpenAI to show its receipts",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+      "summary": "OpenAI and Anthropic claim to have solved some of the biggest mathematics problems in the world. But they seem reluctant to follow the field's cardinal rule - \"show your work,\" a basic step that any serious practitioner should know - and seem to have even given up on even properly announcing their discoveries (the latest [&#8230;]",
+      "published": "2026-12-22T19:43:10+00:00",
+      "source": "The Verge",
+      "ai_summary": "Провідні математики звинувачують компанії OpenAI та Anthropic у небажанні демонструвати детальні розрахунки та докази своїх гучних заяв про вирішення складних математичних задач. Наукова спільнота наполягає на дотриманні головного правила математики — наданні повної методології для перевірки.",
+      "ai_title": "Математики вимагають від OpenAI доказів їхніх відкриттів",
+      "video_keywords": "math formulas on chalkboard, scientific research, university lecture hall, focused mathematician"
     }
   ],
   "Бізнес / Стартапи": [
-    {
-      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-      "link": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
-      "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
-      "published": "2026-12-20T17:26:34+00:00",
-      "source": "TechCrunch"
-    },
-    {
-      "title": "TechCrunch Mobility: From a beer run to a driverless truck business",
-      "link": "https://techcrunch.com/2026/12/20/techcrunch-mobility-from-a-beer-run-to-a-driverless-truck-business/",
-      "summary": "Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.",
-      "published": "2026-12-20T17:05:00+00:00",
-      "source": "TechCrunch"
-    },
     {
       "title": "‘Dune’ director says ‘there’s no AI in the film’",
       "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
@@ -336,6 +302,16 @@
       "ai_summary": "Індійська некомерційна організація звернулася до антимонопольного регулятора з вимогою заблокувати новий інструмент Meta Muse у WhatsApp. Причиною стало те, що компанія не дозволяє користувачам обирати альтернативні штучні інтелекти-асистенти. Це створює неконкурентні умови на ринку та обмежує вибір споживачів одразу після дебюту сервісу.",
       "ai_title": "У Індії вимагають заблокувати штучний інтелект Muse у WhatsApp через монополію",
       "video_keywords": "smartphone screen, typing message, mobile application, business handshake"
+    },
+    {
+      "title": "SpaceX recovered Starship and its booster together for the first time",
+      "link": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
+      "summary": "SpaceX's 16th flight test of the Starship rocket saw the company recover both the heavy booster and the spacecraft itself for the first time.",
+      "published": "2026-12-22T20:30:12+00:00",
+      "source": "TechCrunch",
+      "ai_summary": "Під час 16-го випробувального польоту компанія SpaceX вперше змогла одночасно повернути на Землю надважкий прискорювач та сам космічний корабель Starship. Це досягнення є важливим кроком до створення повністю багаторазової транспортної системи для польотів на Місяць і Марс.",
+      "ai_title": "SpaceX вперше успішно повернула і ракету-носій, і корабель Starship",
+      "video_keywords": "rocket launch, spacecraft landing, space agency, aerospace engineering"
     }
   ],
   "Крипта": [
@@ -489,6 +465,46 @@
       "ai_summary": "Російські законодавці схвалили законопроєкт, що передбачає жорстку кримінальну відповідальність за незаконний видобуток криптовалют. Порушникам загрожують тривалі терміни ув'язнення за роботу майнінг-ферм поза законом.",
       "ai_title": "У Росії запровадили до 5 років тюрми за нелегальний майнінг",
       "video_keywords": "server room, cooling fans, electronics hardware, industrial warehouse"
+    },
+    {
+      "title": "Gemini expands prediction market business as crypto trading slows",
+      "link": "https://cointelegraph.com/news/gemini-expands-prediction-market-business-crypto-trading-slows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Gemini expands prediction market business as crypto trading slows\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFFVM5EF557KSRQT36933J2/winklevoss-twins-with-football.png\" /></p><p>Gemini’s derivatives clearinghouse will serve its first external exchange in January, replacing a Po",
+      "published": "2026-12-22T20:29:20+00:00",
+      "source": "Cointelegraph.com News",
+      "ai_summary": "Криптобіржа Gemini готується запустити кліринг похідних інструментів для сторонніх біткоїн-бірж. Такий крок допоможе диверсифікувати бізнес в умовах загального зниження обсягів торгівлі цифровими активами.",
+      "ai_title": "Gemini розширює ринок прогнозів на тлі спаду криптоторгівлі",
+      "video_keywords": "trading floor, stock market, cryptocurrency graphs, financial charts"
+    },
+    {
+      "title": "Nomura’s crypto trading freeze sends staff to padel courts: Report",
+      "link": "https://cointelegraph.com/news/nomuras-crypto-trading-freeze-sends-staff-padel-courts-report?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Nomura’s crypto trading freeze sends staff to padel courts: Report\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFBMWZVCCDM2Q76MAPH7M5C/hi-blockchain-in-sport-is-seeing-use-cases-now-not-just-talk-about-the-tech.png\" /></p><p>Nomura has scaled back crypto trading at Laser Digital",
+      "published": "2026-12-22T19:45:13+00:00",
+      "source": "Cointelegraph.com News",
+      "ai_summary": "Фінансовий гігант Nomura через своє підрозділ Laser Digital згортає операції з торгівлі криптоактивами. Через це частина співробітників змушена шукати нові заняття, зокрема переключитися на спорт.",
+      "ai_title": "Nomura заморожує криптовалютну торгівлю та скорочує персонал",
+      "video_keywords": "empty office, corporate building, businessman walking, stressed worker"
+    },
+    {
+      "title": "CoinDesk sale talk surfaces 3 years after Bullish takeover",
+      "link": "https://cointelegraph.com/news/coindesk-sale-talk-surfaces-3-years-after-bullish-takeover?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"CoinDesk sale talk surfaces 3 years after Bullish takeover\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFHSNYAZDH09QP8E2C3QH2H/bullish-cup-v2.png\" /></p><p>The crypto news outlet has cut jobs and is eyeing paid subscriptions as Bullish moves ahead with its $4.2 billion Equiniti ",
+      "published": "2026-12-22T19:22:24+00:00",
+      "source": "Cointelegraph.com News",
+      "ai_summary": "Відоме криптовидання CoinDesk розглядає варіанти продажу або переходу на платну передплату після скорочення штату. Це відбувається на тлі масштабних фінансових маневрів їхнього власника Bullish.",
+      "ai_title": "З'явилися чутки про можливий продаж CoinDesk",
+      "video_keywords": "reading newspaper, digital tablet, office desk, financial news"
+    },
+    {
+      "title": "VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout",
+      "link": "https://cointelegraph.com/news/vaneck-tokenized-money-market-fund-stablecoin-genius-act?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"VanEck joins race for stablecoin reserves ahead of GENIUS Act rollout\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAF61XXSSB80Y3PCJ272MCNP/hi-public-key-encryption-vs-digital-signatures-genius-act.png\" /></p><p>The money market fund targets stablecoin issuers and limits its holdi",
+      "published": "2026-12-22T19:09:44+00:00",
+      "source": "Cointelegraph.com News",
+      "ai_summary": "Інвестиційна компанія VanEck націлилася на ринок емітентів стейблкоїнів у рамках підготовки до прийняття закону GENIUS Act. Фонд планує запропонувати нові інструменти управління грошовими ринками.",
+      "ai_title": "VanEck долучається до боротьби за резерви стейблкоїнів",
+      "video_keywords": "banking vault, stacks of money, financial district, business handshake"
     }
   ]
 }
