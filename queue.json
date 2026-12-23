@@ -11,16 +11,6 @@
       "video_keywords": "developer typing code, frustrated programmer, computer monitor, github interface"
     },
     {
-      "title": "Hacks went exponential in 2026 – CVEs hit a 32x pace",
-      "link": "https://www.petervijeh.com/projects/hacks-and-outages",
-      "summary": "<p>Article URL: <a href=\"https://www.petervijeh.com/projects/hacks-and-outages\">https://www.petervijeh.com/projects/hacks-and-outages</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50982994\">https://news.ycombinator.com/item?id=50982994</a></p>\n<p>Points: 115</p>\n<p># Comments: 69</p>",
-      "published": "2026-12-20T23:18:37+00:00",
-      "source": "Hacker News: Front Page",
-      "ai_summary": "У 2026 році статистика кібербезпеки зафіксувала експоненційне зростання кількості хакерських атак та виявлених вразливостей CVE. Темпи появи нових загроз перевершили всі попередні прогнози експертів з безпеки.",
-      "ai_title": "Кількість кібератак та вразливостей зросла у 32 рази",
-      "video_keywords": "hacker typing on keyboard, cybersecurity threat, glowing code, digital matrix screen"
-    },
-    {
       "title": "Japan favoured by AI models when tested on open-ended cultural questions",
       "link": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
       "summary": "<p>Article URL: <a href=\"https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds\">https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50993159\">https:/",
@@ -199,39 +189,59 @@
       "ai_summary": "Провідні математики звинувачують компанії OpenAI та Anthropic у небажанні демонструвати детальні розрахунки та докази своїх гучних заяв про вирішення складних математичних задач. Наукова спільнота наполягає на дотриманні головного правила математики — наданні повної методології для перевірки.",
       "ai_title": "Математики вимагають від OpenAI доказів їхніх відкриттів",
       "video_keywords": "math formulas on chalkboard, scientific research, university lecture hall, focused mathematician"
+    },
+    {
+      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+      "link": "https://news.ycombinator.com/item?id=51016411",
+      "summary": "<p>On December 8, the page said:<p>> What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs.<p>https://web.archive.org/web/20261208220914/https://www.cloudflare.com/trust-hub/responsible-ai/<p>By December 15 (the next archive.org snapshot), that sentence had been removed.<p>https://web.archive.org/web/202",
+      "published": "2026-12-23T00:28:03+00:00",
+      "source": "Hacker News: Front Page",
+      "ai_summary": "Компанія Cloudflare видалила зі своєї сторінки про відповідальний штучний інтелект твердження про те, що вона не використовує дані клієнтів для навчання мовних моделей. Ця зміна викликала занепокоєння серед користувачів щодо конфіденційності їхньої інформації. Попередні версії сторінки чітко гарантували повну безпеку даних від використання в алгоритмах ШІ.",
+      "ai_title": "Cloudflare прибрала обіцянку не тренувати ШІ на даних користувачів",
+      "video_keywords": "server room, data center, computer screen, typing code"
+    },
+    {
+      "title": "VioletOS: Smartphone operating system built on the seL4 microkernel",
+      "link": "https://tellviolet.com/",
+      "summary": "<p>Article URL: <a href=\"https://tellviolet.com/\">https://tellviolet.com/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51015197\">https://news.ycombinator.com/item?id=51015197</a></p>\n<p>Points: 59</p>\n<p># Comments: 12</p>",
+      "published": "2026-12-22T22:48:24+00:00",
+      "source": "Hacker News: Front Page",
+      "ai_summary": "Розробники представили VioletOS — операційну систему для смартфонів, створену на основі надзвичайно безпечного мікроядра seL4. Проєкт спрямований на підвищення рівня захисту персональних даних та загальної стабільності мобільних пристроїв. Це рішення привертає увагу прихильників альтернативних та безпечних технологій.",
+      "ai_title": "VioletOS: нова мобільна ОС на базі мікроядра seL4",
+      "video_keywords": "smartphone screen, mobile interface, tapping screen, modern phone"
+    },
+    {
+      "title": "An update on OpenAI's approach to safety cases",
+      "link": "https://openai.com/index/openai-safety-cases-update/",
+      "summary": "<p>Article URL: <a href=\"https://openai.com/index/openai-safety-cases-update/\">https://openai.com/index/openai-safety-cases-update/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51015090\">https://news.ycombinator.com/item?id=51015090</a></p>\n<p>Points: 38</p>\n<p># Comments: 3</p>",
+      "published": "2026-12-22T22:40:46+00:00",
+      "source": "Hacker News: Front Page",
+      "ai_summary": "Компанія OpenAI опублікувала оновлення щодо своєї стратегії створення та перевірки звітів про безпеку майбутніх моделей ШІ. Новий підхід має на меті зробити процес розробки більш прозорим та контрольованим перед випуском потужних систем. Експерти уважно стежать за цими ініціативами на тлі стрімкого розвитку індустрії.",
+      "ai_title": "OpenAI оновила підхід до оцінки безпеки штучного інтелекту",
+      "video_keywords": "artificial intelligence, futuristic interface, coder working, office desk"
+    },
+    {
+      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
+      "link": "https://mistral.ai/pricing/",
+      "summary": "<p>Article URL: <a href=\"https://mistral.ai/pricing/\">https://mistral.ai/pricing/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51014479\">https://news.ycombinator.com/item?id=51014479</a></p>\n<p>Points: 114</p>\n<p># Comments: 29</p>",
+      "published": "2026-12-22T22:02:33+00:00",
+      "source": "Hacker News: Front Page",
+      "ai_summary": "Компанія Mistral анонсувала новий найвищий тарифний план Max-Tier вартістю $1.8k для своїх користувачів. Нова пропозиція спрямована на професіоналів та компанії, які потребують розширених ресурсів та потужностей для роботи зі штучним інтелектом. Це знаменує подальшу комерціалізацію передових LLM-рішень на ринку.",
+      "ai_title": "Mistral запускає новий тарифний план Max-Tier",
+      "video_keywords": "business graphs, financial charts, corporate office, analytics dashboard"
+    },
+    {
+      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+      "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+      "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated the privacy and publicity rights of [&#8230;]",
+      "published": "2026-12-22T22:54:35+00:00",
+      "source": "The Verge",
+      "ai_summary": "Компанія Grammarly погодилася виплатити від 3 до 3,5 мільйонів доларів для врегулювання судового позову щодо її функції 'Expert Review'. Позов був поданий через використання імен журналістів та експертів без їхнього дозволу для роботи штучного інтелекту. Це стало черговим прецедентом захисту авторських прав у епоху ШІ.",
+      "ai_title": "Grammarly виплатить мільйони через скандал з функцією ШІ",
+      "video_keywords": "courtroom, legal document, signing paper, lawyer desk"
     }
   ],
   "Бізнес / Стартапи": [
-    {
-      "title": "‘Dune’ director says ‘there’s no AI in the film’",
-      "link": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
-      "summary": "\"If it replaces human creativity, then there's a problem.\"",
-      "published": "2026-12-20T21:48:42+00:00",
-      "source": "TechCrunch",
-      "ai_summary": "Дені Вільнев запевнив фанатів, що у його фільмах немає штучного інтелекту. На його думку, якщо технології почнуть повністю замінювати людську творчість, це створить серйозні проблеми для мистецтва.",
-      "ai_title": "Режисер «Дюни» виступив проти використання штучного інтелекту в кіно",
-      "video_keywords": "film set, movie camera, director working, editing room"
-    },
-    {
-      "title": "US Senate passes new chip export controls",
-      "link": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-      "summary": "The House could take up the bill on Monday.",
-      "published": "2026-12-20T21:05:06+00:00",
-      "source": "TechCrunch",
-      "ai_summary": "Американський Сенат ухвалив законопроєкт про посилення експортного контролю на сучасні напівпровідники. Найближчими днями документ може розглянути Палата представників.",
-      "ai_title": "Сенат США схвалив нові обмеження на експорт мікрочипів",
-      "video_keywords": "microchip factory, computer processor, circuit board, manufacturing facility"
-    },
-    {
-      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-      "link": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
-      "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
-      "published": "2026-12-21T01:00:00+00:00",
-      "source": "TechCrunch",
-      "ai_summary": "Популярність астрологічних мобільних застосунків в Індії стрімко зростає завдяки інтеграції штучного інтелекту. Водночас інтерес до класичних додатків для знайомств помітно знизився.",
-      "ai_title": "В Індії застосунки для астрології обігнали сервіси знайомств завдяки штучному інтелекту",
-      "video_keywords": "smartphone screen, young woman, mobile app, horoscope"
-    },
     {
       "title": "Proton takes on Google Translate with a privacy-focused translation service",
       "link": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
@@ -315,26 +325,6 @@
     }
   ],
   "Крипта": [
-    {
-      "title": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules",
-      "link": "https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules",
-      "summary": "",
-      "published": "2026-12-20T22:21:27+00:00",
-      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-      "ai_summary": "Сенат США підтвердив призначення нових ключових посадовців у Комісію з цінних паперів і бірж (SEC) та Комісію з торгівлі товарними ф'ючерсами (CFTC). Вони відіграватимуть вирішальну роль у формуванні майбутніх правил та нагляду за криптоіндустрією в країні. Це рішення може суттєво вплинути на правове поле для цифрових активів.",
-      "ai_title": "Сенат США затвердив нових очільників SEC та CFTC для регулювання крипторинку",
-      "video_keywords": "us capitol building, politicians meeting, voting ballot, government flags"
-    },
-    {
-      "title": "Adam Back sparks speculation with comment about Satoshi moving bitcoin",
-      "link": "https://www.coindesk.com/markets/2026/12/20/adam-back-tweet-about-satoshi-moving-his-bitcoin-sparks-sunday-speculations",
-      "summary": "",
-      "published": "2026-12-21T00:22:02+00:00",
-      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-      "ai_summary": "Відома у криптоспільноті фігура Адам Бек зробив коментар, який знову викликав обговорення можливого переведення монет творцем біткоїна Сатоші Накамото. Такі заяви традиційно привертають велику увагу інвесторів та аналітиків до старих гаманців. Подібні спекуляції часто викликають хвилю обговорень на ринку щодо безпеки та майбутнього першої криптовалюти.",
-      "ai_title": "Адам Бек підігрів чутки про переміщення біткоїнів Сатоші",
-      "video_keywords": "bitcoin coin, digital currency, crypto trading screen, person typing laptop"
-    },
     {
       "title": "Microsoft CEO warns AI risks tipping the scales in favor of hackers",
       "link": "https://cointelegraph.com/news/microsoft-ceo-warns-ai-risks-tipping-the-scales-in-favor-of-hackers?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -505,6 +495,26 @@
       "ai_summary": "Інвестиційна компанія VanEck націлилася на ринок емітентів стейблкоїнів у рамках підготовки до прийняття закону GENIUS Act. Фонд планує запропонувати нові інструменти управління грошовими ринками.",
       "ai_title": "VanEck долучається до боротьби за резерви стейблкоїнів",
       "video_keywords": "banking vault, stacks of money, financial district, business handshake"
+    },
+    {
+      "title": "Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades",
+      "link": "https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades",
+      "summary": "",
+      "published": "2026-12-22T22:04:29+00:00",
+      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+      "ai_summary": "Курс біткоїна продемонстрував стрімке зростання та досяг позначки у 48 000 доларів США. Це сталося після того, як штучний інтелект Claude від компанії Anthropic дав схвальні відгуки щодо останніх оновлень криптографічних протоколів.",
+      "ai_title": "Біткоїн підскочив до $48 000 на тлі позитивних оцінок криптографії від ШІ Claude",
+      "video_keywords": "cryptocurrency chart, glowing bitcoin, trading screen, financial growth"
+    },
+    {
+      "title": "Crypto exchange Paribu halts withdrawals after hot wallet incident",
+      "link": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Crypto exchange Paribu halts withdrawals after hot wallet incident\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFZH49G6TVM8CHHMGH454MT/crypto-turkey-statue.jpg\" /></p><p>Paribu founder Yasin Oral said customer funds are safe and the majority of its assets are stored in cold wall",
+      "published": "2026-12-22T23:02:28+00:00",
+      "source": "Cointelegraph.com News",
+      "ai_summary": "Популярна криптовалютна біржа Paribu була змушена тимчасово заблокувати виведення активів для користувачів через підозрілу активність у гарячому гаманці. Засновник запевняє, що кошти клієнтів у безпеці, адже більшість активів зберігається на холодних носіях.",
+      "ai_title": "Криржабіржа Paribu зупинила виведення коштів через інцидент з гаманцем",
+      "video_keywords": "computer hacking, security alert, padlock screen, stressed trader"
     }
   ]
 }
