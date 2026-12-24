@@ -1,56 +1,6 @@
 {
   "IT / AI": [
     {
-      "title": "Nvidia scandal propels Congress to crack down on chip exports",
-      "link": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
-      "summary": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip [&#8230;]",
-      "published": "2026-12-21T23:05:26+00:00",
-      "source": "The Verge",
-      "ai_summary": "Після масштабного скандалу з безпекою в Nvidia американський Конгрес швидко ухвалив пакет законопроектів щодо експортного контролю чіпів. Документи, що включають закон AI OVERWATCH та інші ініціативи, були відправлені на підпис президенту Дональду Трампу.",
-      "ai_title": "Скандал з Nvidia змусив Конгрес посилити контроль за експортом чіпів",
-      "video_keywords": "server room, microchip, politician speaking, computer hardware"
-    },
-    {
-      "title": "Meta allegedly seeded 82 TB of pirated books via Anna's Archive in largest known",
-      "link": "https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months",
-      "summary": "<p>Article URL: <a href=\"https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-piracy-operation-lawsuit-claims-2-000-aws-servers-ran-torrents-for-21-months\">https://www.tomshardware.com/tech-industry/artificial-intelligence/meta-allegedly-seeded-82-tib-of-pirated-books-via-annas-archive-in-largest-known-p",
-      "published": "2026-12-21T22:00:36+00:00",
-      "source": "Hacker News: Front Page",
-      "ai_summary": "Згідно з позовом, компанія Meta нібито поширила 82 терабайти піратських книжок через платформу Anna's Archive. Для підтримки цієї масштабної операції тисячі серверів AWS роздавали торренти протягом майже двох років.",
-      "ai_title": "Meta звинувачують у найбільшій піратській операції з використанням піратських книг",
-      "video_keywords": "server racks, data center, flashing lights, computer terminal"
-    },
-    {
-      "title": "Cursor, Antigravity and Positron vulnerable to zero-click RCE on folder open",
-      "link": "https://pluto.security/blog/ai-ides-zero-click-rce/",
-      "summary": "<p>Article URL: <a href=\"https://pluto.security/blog/ai-ides-zero-click-rce/\">https://pluto.security/blog/ai-ides-zero-click-rce/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=50997945\">https://news.ycombinator.com/item?id=50997945</a></p>\n<p>Points: 44</p>\n<p># Comments: 6</p>",
-      "published": "2026-12-21T21:46:34+00:00",
-      "source": "Hacker News: Front Page",
-      "ai_summary": "Популярні інструменти для програмування Cursor, Antigravity та Positron виявилися вразливими до віддаленого виконання коду просто під час відкриття папки. Це створює серйозні ризики безпеки для розробників, які використовують ці платформи.",
-      "ai_title": "Популярні AI-середовища розробки мають вразливість нульового кліку",
-      "video_keywords": "hacker typing, computer screen, code scrolling, cyber security"
-    },
-    {
-      "title": "Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards",
-      "link": "https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1",
-      "summary": "With the new Linux 7.4 kernel update this week, some AMD GPUs will be able to offer higher resolutions and refresh rates over HDMI 2.1. As Phoronix reports, now that AMD's open-source GPU driver has VRR and Auto Low Latency Mode (ALLM), the support for HDMI 2.1 Fixed Rate Link that arrived in Linux 7.2 [&#8230;]",
-      "published": "2026-12-21T21:42:20+00:00",
-      "source": "The Verge",
-      "ai_summary": "Нове оновлення ядра Linux 7.4 додає повноцінну підтримку HDMI 2.1 для графічних карт AMD. Завдяки цьому користувачі зможуть насолоджуватися вищою роздільною здатністю та частотою оновлення екрана.",
-      "ai_title": "Реліз Linux 7.4 приніс підтримку HDMI 2.1 для відеокарт AMD",
-      "video_keywords": "computer monitor, gaming setup, motherboard, electronic circuit"
-    },
-    {
-      "title": "Congress approves warrantless surveillance — but swears change is coming",
-      "link": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
-      "summary": "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets the federal government intercept foreigners' communications without a warrant. The Senate's 73-25 vote came early Sunday morning, not long after midnight. President Donald Trump is expected to [&#8230;",
-      "published": "2026-12-21T22:37:01+00:00",
-      "source": "The Verge",
-      "ai_summary": "Після тривалих дебатів та нічного голосування Конгрес повторно авторизував суперечливу статтю 702 закону про спостереження за іноземною розвідкою. Це дозволяє федеральному уряду перехоплювати комунікації іноземців без спеціального ордера.",
-      "ai_title": "Конгрес США схвалив продовження закону про безордерне стеження",
-      "video_keywords": "government building, USA flag, courtroom, security camera"
-    },
-    {
       "title": "Claude won't finish an XSS audit on my own website without \"Defense Access\"",
       "link": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
       "summary": "<p>Article URL: <a href=\"https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27\">https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51002442\">https://news.ycombinator.com/item?id=51002442</a></p>\n<p>Points: 77</p>\n<p># Comments: 13</p>",
@@ -319,39 +269,59 @@
       "summary": "<p>Article URL: <a href=\"https://www.adriankrebs.ch/hn-lab-sentiment/\">https://www.adriankrebs.ch/hn-lab-sentiment/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51026332\">https://news.ycombinator.com/item?id=51026332</a></p>\n<p>Points: 134</p>\n<p># Comments: 57</p>",
       "published": "2026-12-23T17:46:50+00:00",
       "source": "Hacker News: Front Page"
+    },
+    {
+      "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
+      "link": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+      "summary": "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some clarification about the October slowdown that limited connections to fast-moving devices, and how. Its post explains the commercial [&#8230;]",
+      "published": "2026-12-23T21:40:44+00:00",
+      "source": "The Verge",
+      "ai_summary": "Компанія SpaceX підтвердила, що навмисно обмежила швидкість роботи супутникового інтернету Starlink для рухомих пристроїв в Україні. За заявою представників компанії, це було зроблено задля запобігання нецільовому використанню технології. При цьому конкретні імена осіб, які ухвалили це рішення, не розголошуються.",
+      "ai_title": "SpaceX зізналася у свідомому уповільненні Starlink в Україні",
+      "video_keywords": "satellite dish, sky, laptop, war zone, electronics"
+    },
+    {
+      "title": "The Museum of Modern A.I. opens its doors",
+      "link": "https://museumofmodernai.art/",
+      "summary": "<p>Article URL: <a href=\"https://museumofmodernai.art/\">https://museumofmodernai.art/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51030373\">https://news.ycombinator.com/item?id=51030373</a></p>\n<p>Points: 4</p>\n<p># Comments: 1</p>",
+      "published": "2026-12-23T23:04:51+00:00",
+      "source": "Hacker News: Front Page",
+      "ai_summary": "Відбулося офіційне відкриття Музею сучасного штучного інтелекту (Museum of Modern A.I.), присвяченого експонатам та артефактам епохи генеративних нейромереж. Новий культурний простір покликаний досліджувати вплив алгоритмів на візуальне мистецтво та суспільство загалом. Відвідувачі можуть ознайомитися з унікальними проєктами, створеними за допомогою передових ІТ-технологій.",
+      "ai_title": "У світі відкрився Музей сучасного штучного інтелекту",
+      "video_keywords": "art gallery, futuristic exhibition, digital screen, visitors walking"
+    },
+    {
+      "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+      "link": "https://devin.ai/blog/neon-vs-opus",
+      "summary": "<p>Article URL: <a href=\"https://devin.ai/blog/neon-vs-opus\">https://devin.ai/blog/neon-vs-opus</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51030851\">https://news.ycombinator.com/item?id=51030851</a></p>\n<p>Points: 7</p>\n<p># Comments: 3</p>",
+      "published": "2026-12-23T23:51:07+00:00",
+      "source": "Hacker News: Front Page",
+      "ai_summary": "Розробники опублікували глибокий аналіз реальної продуктивності систем Neon та Opus, вийшовши за межі звичних тестів та бенчмарків. Дослідження показує, як моделі поводяться в щоденних робочих сценаріях, де показники ефективності можуть суттєво відрізнятися від лабораторних. Це допомагає краще зрозуміти сильні та слабкі сторони сучасних рішень.",
+      "ai_title": "Порівняння Neon та Opus: що приховують бенчмарки",
+      "video_keywords": "computer screen, graphs, software code, programmer working"
+    },
+    {
+      "title": "The Tragedy of WebRTC",
+      "link": "https://pion.ly/blog/the-tragedy-of-webrtc/",
+      "summary": "<p>Article URL: <a href=\"https://pion.ly/blog/the-tragedy-of-webrtc/\">https://pion.ly/blog/the-tragedy-of-webrtc/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51029680\">https://news.ycombinator.com/item?id=51029680</a></p>\n<p>Points: 24</p>\n<p># Comments: 6</p>",
+      "published": "2026-12-23T22:12:22+00:00",
+      "source": "Hacker News: Front Page",
+      "ai_summary": "Експерти опублікували критичний огляд проблем та викликів, із якими зіткнувся популярний протокол реального часу WebRTC. Незважаючи на широке поширення для відео- та аудіозв'язку в браузерах, розробники стикаються зі складністю підтримки та архітектурними обмеженнями. Стаття висвітлює внутрішні труднощі екосистеми.",
+      "ai_title": "Технічна драма навколо протоколу WebRTC",
+      "video_keywords": "coding, keyboard, server room, engineer working"
+    },
+    {
+      "title": "Ironies of Automation [pdf]",
+      "link": "https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf",
+      "summary": "<p>Article URL: <a href=\"https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf\">https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51029408\">https://news.ycombinator.com/item?id=51029408</a></p>\n<p>Points: 29</p>\n<p># Comments: 5</p>",
+      "published": "2026-12-23T21:53:41+00:00",
+      "source": "Hacker News: Front Page",
+      "ai_summary": "У фокусі уваги опинилася фундаментальна наукова праця про психологічні та технічні пастки автоматизації процесів. Дослідження пояснює, чому створення складних автономних систем часто створює нові проблеми для операторів замість того, щоб повністю їх усунути. Ця тема є надзвичайно актуальною сьогодні на тлі буму штучного інтелекту.",
+      "ai_title": "Класичні іронії автоматизації: уроки минулого для сучасного ІТ",
+      "video_keywords": "factory machinery, control panel, engineer, futuristic technology"
     }
   ],
   "Бізнес / Стартапи": [
-    {
-      "title": "Less diligence, smaller stakes — how VC has changed in the last decade",
-      "link": "https://techcrunch.com/2026/12/21/less-diligence-smaller-stakes-how-vc-has-changed-in-the-last-decade/",
-      "summary": "VCs are moving faster and doing less homework than they did a decade ago, and they're settling for much smaller slices of startups, though even a sliver can now be worth a fortune.",
-      "published": "2026-12-21T21:41:00+00:00",
-      "source": "TechCrunch",
-      "ai_summary": "Сучасні венчурні інвестори укладають угоди набагато швидше і проводять менше перевірок стартапів, ніж десять років тому. Вони часто задовольняються значно меншими частками у компаніях, хоча навіть такі крихітні мікроінвестиції тепер можуть коштувати статки.",
-      "ai_title": "Як венчурний ринок змінився за останнє десятиліття: швидші угоди та менші частки",
-      "video_keywords": "business handshake, financial charts, modern office desk, startup team"
-    },
-    {
-      "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
-      "link": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
-      "summary": "Facing enterprise complaints, OpenAI released a new cybersecurity model designed to help defenders patch their systems more quickly.",
-      "published": "2026-12-21T21:35:40+00:00",
-      "source": "TechCrunch",
-      "ai_summary": "У відповідь на скарги бізнесу компанія OpenAI випустила нову модель штучного інтелекту, адаптовану для спеціалістів із захисту даних. Вона допоможе експертам з кібербезпеки швидше знаходити вразливості та латати системи.",
-      "ai_title": "OpenAI пом'якшує обмеження на використання своїх моделей для фахівців з кібербезпеки",
-      "video_keywords": "software code screen, developer typing, matrix digital rain, computer monitor"
-    },
-    {
-      "title": "Slate Auto starts production of its low-cost analog EV pickup truck",
-      "link": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
-      "summary": "Slate Auto is zigging where many automakers have zagged, with a simple unpainted gray electric truck that lacks the technological bells and whistles common in modern vehicles.",
-      "published": "2026-12-21T21:31:09+00:00",
-      "source": "TechCrunch",
-      "ai_summary": "Компанія Slate Auto пішла проти ринкових трендів і запустила серійне виробництво простенького електричного пікапа без зайвих технологічних надмодулів. Автомобіль має нефарбований сірий кузов і фокусується на практичності та доступній ціні.",
-      "ai_title": "Slate Auto розпочала виробництво бюджетного та мінімалістичного електропікапа",
-      "video_keywords": "electric vehicle manufacturing, car assembly line, industrial robotics, pickup truck"
-    },
     {
       "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
       "link": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
@@ -401,39 +371,19 @@
       "ai_summary": "Компанія Palo Alto Networks оголосила про придбання стартапу Terra Security. Ця угода допоможе організаціям усувати вразливості в безпеці до того, як їх зможуть використати зловмисники за допомогою штучного інтелекту.",
       "ai_title": "Palo Alto Networks купує Terra Security для захисту від загроз ШІ",
       "video_keywords": "cybersecurity, digital lock, computer screen, glowing code"
+    },
+    {
+      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
+      "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
+      "published": "2026-12-23T22:19:38+00:00",
+      "source": "TechCrunch",
+      "ai_summary": "Генеральний директор OpenAI Сем Альтман заявив, що розвиток штучного інтелекту вимагає безпосередньої уваги та регулювання з боку уряду. За його словами, сучасні моделі вже в деяких важливих аспектах перевершують людей, що робить питання безпеки критично важливим.",
+      "ai_title": "Сем Альтман запропонував створити нове федеральне агентство для контролю ШІ",
+      "video_keywords": "server room, data center, artificial intelligence, politician speaking"
     }
   ],
   "Крипта": [
-    {
-      "title": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
-      "link": "https://cointelegraph.com/news/bank-cyber-incidents-double-europe-ecb-flags-ai-crypto-risks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bank cyber incidents double in Europe as ECB flags AI, crypto risks\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAD9MGSEWSTXQY0V833T7VRA/bank-buildings-hacker.png\" /></p><p>An ECB official warned that advances in AI are making cyberattacks more sophisticated and called for a dedi",
-      "published": "2026-12-21T23:08:15+00:00",
-      "source": "Cointelegraph.com News",
-      "ai_summary": "Європейський центральний банк закликав посилити безпеку через зростання кількості кіберінцидентів. За словами регулятора, розвиток штучного інтелекту робить хакерські атаки на фінансовий сектор значно складнішими та небезпечнішими.",
-      "ai_title": "Кібератаки на європейські банки подвоїлися на тлі загрози від штучного інтелекту",
-      "video_keywords": "bank building, hacker typing, computer screen, cybersecurity"
-    },
-    {
-      "title": "US Congress passes bill to ban prediction market bets on war, death",
-      "link": "https://cointelegraph.com/news/us-congress-passes-bill-to-ban-prediction-market-bets-war-death?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"US Congress passes bill to ban prediction market bets on war, death\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAD48WX0YKC8R7W4934YD8H5/top-10-congresspeople-involved-in-crypto1.png\" /></p><p>The bipartisan DEATH BETS Act heads to President Donald Trump’s desk as gaming groups w",
-      "published": "2026-12-21T21:40:33+00:00",
-      "source": "Cointelegraph.com News",
-      "ai_summary": "Американський конгрес схвалив двопартійний законопроєкт, який забороняє прогнозування трагічних подій через спеціальні платформи ставок. Тепер документ має підписати президент Дональд Трамп, що суттєво вплине на ринки прогнозів.",
-      "ai_title": "Конгрес США заборонив ставки на війну та смерть на ринках прогнозів",
-      "video_keywords": "us capítol building, politicians voting, american flag, handshake"
-    },
-    {
-      "title": "Early Ethereum buyer turns $31,600 into $155 million, moves ETH after six years",
-      "link": "https://www.coindesk.com/markets/2026/12/22/early-ethereum-buyer-turns-usd31-600-into-usd155-million-moves-eth-after-six-years",
-      "summary": "",
-      "published": "2026-12-22T05:28:05+00:00",
-      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-      "ai_summary": "Один із перших покупців Ethereum переказав свої активи після шести років бездіяльності. Його початкова інвестиція зросла до астрономічної суми завдяки багаторічному зростанню курсу криптовалюти.",
-      "ai_title": "Ранній інвестор Ethereum перетворив 31 тисячу доларів на 155 мільйонів",
-      "video_keywords": "cryptocurrency wallet, digital coins, computer screen, trading charts"
-    },
     {
       "title": "Bitcoin stalls near $45,500 as Asian chip stocks slide on new China curbs",
       "link": "https://www.coindesk.com/markets/2026/12/22/bitcoin-stalls-near-usd45-500-as-asian-chip-stocks-slide-on-new-china-curbs",
