@@ -1,36 +1,6 @@
 {
   "IT / AI": [
     {
-      "title": "Claude won't finish an XSS audit on my own website without \"Defense Access\"",
-      "link": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-      "summary": "<p>Article URL: <a href=\"https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27\">https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51002442\">https://news.ycombinator.com/item?id=51002442</a></p>\n<p>Points: 77</p>\n<p># Comments: 13</p>",
-      "published": "2026-12-22T06:05:14+00:00",
-      "source": "Hacker News: Front Page",
-      "ai_summary": "Під час спроби перевірити власний вебсайт на вразливість XSS, штучний інтелект Claude зупиняє роботу через вбудовані обмеження безпеки. Це викликає дискусії серед розробників щодо надмірної цензури та обмеження корисності інструментів для етичного хакінгу.",
-      "ai_title": "Штучний інтелект Claude відмовляється проводити аудит безпеки сайтів через захисні фільтри",
-      "video_keywords": "programmer typing computer code, cybersecurity dashboard, digital hacker screen"
-    },
-    {
-      "title": "Radiance Sweeping – Building Real-Time Global Illumination",
-      "link": "https://jason.today/radiance-sweeping-post",
-      "summary": "<p>Article URL: <a href=\"https://jason.today/radiance-sweeping-post\">https://jason.today/radiance-sweeping-post</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51001954\">https://news.ycombinator.com/item?id=51001954</a></p>\n<p>Points: 15</p>\n<p># Comments: 2</p>",
-      "published": "2026-12-22T04:53:09+00:00",
-      "source": "Hacker News: Front Page",
-      "ai_summary": "Розроблено новий алгоритм Radiance Sweeping, який оптимізує рендеринг тривимірної графіки та глобального освітлення в реальному часі. Технологія дозволяє досягти високої реалістичності візуальних ефектів зі значно меншими витратами обчислювальних ресурсів.",
-      "ai_title": "Новий метод Radiance Sweeping для розрахунку глобального освітлення в реальному часі",
-      "video_keywords": "3d computer graphics rendering, ray tracing light simulation, modern video game engine"
-    },
-    {
-      "title": "Linux on Apple Silicon M1-M6",
-      "link": "https://aurorasilicon.org/",
-      "summary": "<p>Article URL: <a href=\"https://aurorasilicon.org/\">https://aurorasilicon.org/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51006486\">https://news.ycombinator.com/item?id=51006486</a></p>\n<p>Points: 68</p>\n<p># Comments: 40</p>",
-      "published": "2026-12-22T13:38:26+00:00",
-      "source": "Hacker News: Front Page",
-      "ai_summary": "Розробники досягли значного прогресу у запуску операційної системи Linux на процесорах серії Apple Silicon. Це відкриває нові можливості для користувачів, які хочуть використовувати альтернативні ОС на «яблучних» комп'ютерах. Проєкт демонструє успішну адаптацію архітектури під нові покоління чіпів.",
-      "ai_title": "Linux тепер працює на чіпах Apple Silicon від M1 до M6",
-      "video_keywords": "laptop, coding, keyboard, monitor"
-    },
-    {
       "title": "Google admits AI search is making ‘far fewer people’ visit websites",
       "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
       "summary": "Google has acknowledged that AI search features are actively reducing traffic to the publishers and websites they're sourcing information from. In a now-deleted Google Cloud blog post, published on December 15th and spotted by Search Engine Roundtable, Google representatives Vinod Muralidhar and Mike Hansen said that \"far fewer people\" are clicking through to the sources [&#8230;]",
@@ -319,6 +289,16 @@
       "ai_summary": "У фокусі уваги опинилася фундаментальна наукова праця про психологічні та технічні пастки автоматизації процесів. Дослідження пояснює, чому створення складних автономних систем часто створює нові проблеми для операторів замість того, щоб повністю їх усунути. Ця тема є надзвичайно актуальною сьогодні на тлі буму штучного інтелекту.",
       "ai_title": "Класичні іронії автоматизації: уроки минулого для сучасного ІТ",
       "video_keywords": "factory machinery, control panel, engineer, futuristic technology"
+    },
+    {
+      "title": "OpenAI just banned Codex from composing music through code",
+      "link": "https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/",
+      "summary": "<p>Article URL: <a href=\"https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/\">https://www.reddit.com/r/codex/comments/1ysbqke/did_openai_just_ban_codex_from_composing_music/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51033607\">https://news.ycombinator.com/item?id=51033607</a></p>\n<p>Points: 34</p>\n<p># Comments: 13</p>",
+      "published": "2026-12-24T05:23:39+00:00",
+      "source": "Hacker News: Front Page",
+      "ai_summary": "Користувачі помітили нові обмеження в роботі штучного інтелекту Codex від OpenAI. Тепер система блокує спроби генерувати музичні композиції через програмний код. Це рішення викликало обговорення в спільноті розробників.",
+      "ai_title": "OpenAI заборонила Codex створювати музику за допомогою коду",
+      "video_keywords": "programmer typing, code on screen, computer monitor, digital audio workstation"
     }
   ],
   "Бізнес / Стартапи": [
@@ -384,16 +364,6 @@
     }
   ],
   "Крипта": [
-    {
-      "title": "Bitcoin stalls near $45,500 as Asian chip stocks slide on new China curbs",
-      "link": "https://www.coindesk.com/markets/2026/12/22/bitcoin-stalls-near-usd45-500-as-asian-chip-stocks-slide-on-new-china-curbs",
-      "summary": "",
-      "published": "2026-12-22T05:21:53+00:00",
-      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-      "ai_summary": "Ріст біткоїна призупинився на тлі падіння акцій азіатських виробників чіпів. Нові торгові обмеження проти Китаю негативно вплинули на загальні настрої на глобальних ринках.",
-      "ai_title": "Біткоїн зупинився біля позначки 45 500 доларів через обмеження проти Китаю",
-      "video_keywords": "stock market ticker, red numbers, financial charts, computer terminal"
-    },
     {
       "title": "Speculation is part of markets and is maturing, not dying, crypto execs tell Coinbase's Brian Armstrong",
       "link": "https://www.coindesk.com/markets/2026/12/22/speculation-is-part-of-markets-and-is-maturing-not-dying-crypto-execs-tell-coinbase-s-brian-armstrong",
@@ -621,6 +591,36 @@
       "ai_summary": "Платформа для відстеження криптогаманців Cielo оголосила про припинення своєї роботи всього через п'ять місяців після купівлі сервісу торгових ботів. Користувачам дали час до 20 січня на виведення власних активів з платформи.",
       "ai_title": "Популярний криптотрекер Cielo закривається",
       "video_keywords": "laptop screen, sad person, empty office, closed sign"
+    },
+    {
+      "title": "Experimental crypto projects are ditching decimals to let miners train AI",
+      "link": "https://www.coindesk.com/markets/2026/12/24/experimental-crypto-projects-are-ditching-decimals-to-let-miners-train-ai",
+      "summary": "",
+      "published": "2026-12-24T06:12:18+00:00",
+      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+      "ai_summary": "Нові блокчейн-ініціативи змінюють структуру транзакцій, щоб дозволити майнерам використовувати обчислювальну потужність для навчання моделей штучного інтелекту. Такий підхід стирає межі між криптодобуванням та розвитком AI-технологій. Це може відкрити нові джерела доходу для майнерів на тлі зменшення винагород за блоки.",
+      "ai_title": "Експериментальні криптопроєкти відмовляються від десяткових дробів заради штучного інтелекту",
+      "video_keywords": "server rack, glowing cables, cryptocurrency mining rig, artificial intelligence"
+    },
+    {
+      "title": "A proposed bitcoin quantum fix could take more than 1% of small balances in fees",
+      "link": "https://www.coindesk.com/tech/2026/12/24/a-proposed-bitcoin-quantum-fix-could-take-more-than-1-of-small-balances-in-fees",
+      "summary": "",
+      "published": "2026-12-24T05:59:43+00:00",
+      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
+      "ai_summary": "Запропоноване оновлення мережі для захисту біткоина від потенційних квантових загроз може призвести до значних втрат. Близько одного відсотка або й більше від невеликих балансів доведеться віддати як комісію за транзакцію під час міграції. Це викликає занепокоєння щодо доступності та справедливості майбутнього хардфорку для звичайних користувачів.",
+      "ai_title": "Квантовий захист для біткоина може коштувати власникам дрібних гаманців комісій",
+      "video_keywords": "digital padlock, glowing data stream, cyber security, computer screen code"
+    },
+    {
+      "title": "Over 70% of surveyed Korean banks, brokers eye stablecoin deals",
+      "link": "https://cointelegraph.com/news/over-70-of-surveyed-korean-banks-brokers-eye-stablecoin-deals?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Over 70% of surveyed Korean banks, brokers eye stablecoin deals\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/10/01M5ES4410V5T0TB2Z1ESB86ZY/hi-south-korea-lifts-9-year-corporate-crypto-ban-what-the-policy-change-means-2.jpg\" /></p><p>A Bank of Korea survey also found that around 40% of ",
+      "published": "2026-12-24T04:27:05+00:00",
+      "source": "Cointelegraph.com News",
+      "ai_summary": "Опитування Банку Кореї показало високу зацікавленість місцевих банків та брокерських компаній у роботі зі стейблкоїнами. Близько 40% респондентів також вивчають практичні сценарії їх впровадження у щоденні фінансові послуги. Це свідчить про стрімку легітимізацію та інтеграцію цифрових активів у традиційну банківську систему країни.",
+      "ai_title": "Понад 70% фінансових інститутів Південної Кореї планують запускати стейблкоїни",
+      "video_keywords": "modern bank interior, digital currency exchange, skyscraper finance district, businessman typing on smartphone"
     }
   ]
 }
