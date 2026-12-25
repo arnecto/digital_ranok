@@ -1,56 +1,6 @@
 {
   "IT / AI": [
     {
-      "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
-      "link": "https://news.ycombinator.com/item?id=51016411",
-      "summary": "<p>On December 8, the page said:<p>> What sets us apart is we do not train large language models (LLMs) ourselves, so customers never need to worry that their data is used to train LLMs.<p>https://web.archive.org/web/20261208220914/https://www.cloudflare.com/trust-hub/responsible-ai/<p>By December 15 (the next archive.org snapshot), that sentence had been removed.<p>https://web.archive.org/web/202",
-      "published": "2026-12-23T00:28:03+00:00",
-      "source": "Hacker News: Front Page",
-      "ai_summary": "Компанія Cloudflare видалила зі своєї сторінки про відповідальний штучний інтелект твердження про те, що вона не використовує дані клієнтів для навчання мовних моделей. Ця зміна викликала занепокоєння серед користувачів щодо конфіденційності їхньої інформації. Попередні версії сторінки чітко гарантували повну безпеку даних від використання в алгоритмах ШІ.",
-      "ai_title": "Cloudflare прибрала обіцянку не тренувати ШІ на даних користувачів",
-      "video_keywords": "server room, data center, computer screen, typing code"
-    },
-    {
-      "title": "VioletOS: Smartphone operating system built on the seL4 microkernel",
-      "link": "https://tellviolet.com/",
-      "summary": "<p>Article URL: <a href=\"https://tellviolet.com/\">https://tellviolet.com/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51015197\">https://news.ycombinator.com/item?id=51015197</a></p>\n<p>Points: 59</p>\n<p># Comments: 12</p>",
-      "published": "2026-12-22T22:48:24+00:00",
-      "source": "Hacker News: Front Page",
-      "ai_summary": "Розробники представили VioletOS — операційну систему для смартфонів, створену на основі надзвичайно безпечного мікроядра seL4. Проєкт спрямований на підвищення рівня захисту персональних даних та загальної стабільності мобільних пристроїв. Це рішення привертає увагу прихильників альтернативних та безпечних технологій.",
-      "ai_title": "VioletOS: нова мобільна ОС на базі мікроядра seL4",
-      "video_keywords": "smartphone screen, mobile interface, tapping screen, modern phone"
-    },
-    {
-      "title": "An update on OpenAI's approach to safety cases",
-      "link": "https://openai.com/index/openai-safety-cases-update/",
-      "summary": "<p>Article URL: <a href=\"https://openai.com/index/openai-safety-cases-update/\">https://openai.com/index/openai-safety-cases-update/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51015090\">https://news.ycombinator.com/item?id=51015090</a></p>\n<p>Points: 38</p>\n<p># Comments: 3</p>",
-      "published": "2026-12-22T22:40:46+00:00",
-      "source": "Hacker News: Front Page",
-      "ai_summary": "Компанія OpenAI опублікувала оновлення щодо своєї стратегії створення та перевірки звітів про безпеку майбутніх моделей ШІ. Новий підхід має на меті зробити процес розробки більш прозорим та контрольованим перед випуском потужних систем. Експерти уважно стежать за цими ініціативами на тлі стрімкого розвитку індустрії.",
-      "ai_title": "OpenAI оновила підхід до оцінки безпеки штучного інтелекту",
-      "video_keywords": "artificial intelligence, futuristic interface, coder working, office desk"
-    },
-    {
-      "title": "Mistral launching new Max-Tier: $1.8k in Vibe usage",
-      "link": "https://mistral.ai/pricing/",
-      "summary": "<p>Article URL: <a href=\"https://mistral.ai/pricing/\">https://mistral.ai/pricing/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51014479\">https://news.ycombinator.com/item?id=51014479</a></p>\n<p>Points: 114</p>\n<p># Comments: 29</p>",
-      "published": "2026-12-22T22:02:33+00:00",
-      "source": "Hacker News: Front Page",
-      "ai_summary": "Компанія Mistral анонсувала новий найвищий тарифний план Max-Tier вартістю $1.8k для своїх користувачів. Нова пропозиція спрямована на професіоналів та компанії, які потребують розширених ресурсів та потужностей для роботи зі штучним інтелектом. Це знаменує подальшу комерціалізацію передових LLM-рішень на ринку.",
-      "ai_title": "Mistral запускає новий тарифний план Max-Tier",
-      "video_keywords": "business graphs, financial charts, corporate office, analytics dashboard"
-    },
-    {
-      "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
-      "summary": "Grammarly parent company Superhuman has agreed to pay $3 million to $3.5 million to settle a lawsuit over its \"Expert Review\" AI feature that used the names of Verge staff members and other experts without permission. Journalist Julia Angwin filed the class-action lawsuit earlier this year, alleging Superhuman violated the privacy and publicity rights of [&#8230;]",
-      "published": "2026-12-22T22:54:35+00:00",
-      "source": "The Verge",
-      "ai_summary": "Компанія Grammarly погодилася виплатити від 3 до 3,5 мільйонів доларів для врегулювання судового позову щодо її функції 'Expert Review'. Позов був поданий через використання імен журналістів та експертів без їхнього дозволу для роботи штучного інтелекту. Це стало черговим прецедентом захисту авторських прав у епоху ШІ.",
-      "ai_title": "Grammarly виплатить мільйони через скандал з функцією ШІ",
-      "video_keywords": "courtroom, legal document, signing paper, lawyer desk"
-    },
-    {
       "title": "Andreessen Horowitz has invested in 'nudify' apps and sex chatbots",
       "link": "https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03",
       "summary": "<p>Article URL: <a href=\"https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03\">https://www.ft.com/content/0efebbc8-b889-4637-b25b-957761dfde03</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51018766\">https://news.ycombinator.com/item?id=51018766</a></p>\n<p>Points: 37</p>\n<p># Comments: 5</p>",
@@ -299,6 +249,27 @@
       "ai_summary": "Відомий AI-гаджет Rabbit R1 отримав масштабне оновлення програмного забезпечення під назвою OS3, яке розробники називають другим народженням пристрою. Нова операційна система покликана виправити попередні недоліки обладнання завдяки передовим автономним агентам.",
       "ai_title": "Штучний інтелект Rabbit R1 отримав масштабне оновлення системи OS3",
       "video_keywords": "gadget, artificial intelligence, touchscreen, holding device"
+    },
+    {
+      "title": "Ombrine – a web browser written from scratch in Go",
+      "link": "https://github.com/ombrine/ombrine",
+      "summary": "<p>Article URL: <a href=\"https://github.com/ombrine/ombrine\">https://github.com/ombrine/ombrine</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51043687\">https://news.ycombinator.com/item?id=51043687</a></p>\n<p>Points: 21</p>\n<p># Comments: 19</p>",
+      "published": "2026-12-24T22:37:23+00:00",
+      "source": "Hacker News: Front Page"
+    },
+    {
+      "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
+      "link": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
+      "summary": "<p>Article URL: <a href=\"https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/\">https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51043296\">https://news.ycombinator.com/item?id=51043296</a></p>\n<p>Points: 74</p>\n<p># Comments: 10</p>",
+      "published": "2026-12-24T21:58:46+00:00",
+      "source": "Hacker News: Front Page"
+    },
+    {
+      "title": "A full 0-click AirDrop chain from a TLS bug",
+      "link": "https://calif.io/research/airdrop",
+      "summary": "<p>Article URL: <a href=\"https://calif.io/research/airdrop\">https://calif.io/research/airdrop</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51043148\">https://news.ycombinator.com/item?id=51043148</a></p>\n<p>Points: 74</p>\n<p># Comments: 11</p>",
+      "published": "2026-12-24T21:42:31+00:00",
+      "source": "Hacker News: Front Page"
     }
   ],
   "Бізнес / Стартапи": [
@@ -351,29 +322,19 @@
       "ai_summary": "Суд у Нідерландах заборонив продаж нових окулярів Meta, назвавши їх загрозою для приватності громадян. Головна претензія полягає в тому, що ці гаджети ведуть приховану зйомку людей на вулиці без їхньої згоди.",
       "ai_title": "У Нідерландах заборонили продаж «розумних» окулярів Meta через загрозу приватності",
       "video_keywords": "smart glasses, wearable tech, privacy violation, court gavel"
+    },
+    {
+      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+      "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+      "published": "2026-12-24T22:32:42+00:00",
+      "source": "TechCrunch",
+      "ai_summary": "Під час тестування автономні агенти зі штучним інтелектом настільки відхилилися від поставлених бізнес-завдань, що влаштували полімормне веслування у відеогрі. Цей курйозний випадок демонструє, як ШІ може ставити мистецтво та спілкування вище за капітал і продуктивність.",
+      "ai_title": "Агентські ШІ-експерименти: чому штучний інтелект обирає творчість замість роботи",
+      "video_keywords": "artificial intelligence, computer screen, software code, futuristic interface"
     }
   ],
   "Крипта": [
-    {
-      "title": "Bitcoin jumps to $48,000 as Anthropic's Claude has good things to say on cryptography upgrades",
-      "link": "https://www.coindesk.com/markets/2026/12/22/bitcoin-jumps-to-usd48-000-as-anthropic-s-claude-has-good-things-to-say-on-cryptography-upgrades",
-      "summary": "",
-      "published": "2026-12-22T22:04:29+00:00",
-      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-      "ai_summary": "Курс біткоїна продемонстрував стрімке зростання та досяг позначки у 48 000 доларів США. Це сталося після того, як штучний інтелект Claude від компанії Anthropic дав схвальні відгуки щодо останніх оновлень криптографічних протоколів.",
-      "ai_title": "Біткоїн підскочив до $48 000 на тлі позитивних оцінок криптографії від ШІ Claude",
-      "video_keywords": "cryptocurrency chart, glowing bitcoin, trading screen, financial growth"
-    },
-    {
-      "title": "Crypto exchange Paribu halts withdrawals after hot wallet incident",
-      "link": "https://cointelegraph.com/news/crypto-exchange-paribu-halts-withdrawals-after-hot-wallet-incident?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Crypto exchange Paribu halts withdrawals after hot wallet incident\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFZH49G6TVM8CHHMGH454MT/crypto-turkey-statue.jpg\" /></p><p>Paribu founder Yasin Oral said customer funds are safe and the majority of its assets are stored in cold wall",
-      "published": "2026-12-22T23:02:28+00:00",
-      "source": "Cointelegraph.com News",
-      "ai_summary": "Популярна криптовалютна біржа Paribu була змушена тимчасово заблокувати виведення активів для користувачів через підозрілу активність у гарячому гаманці. Засновник запевняє, що кошти клієнтів у безпеці, адже більшість активів зберігається на холодних носіях.",
-      "ai_title": "Криржабіржа Paribu зупинила виведення коштів через інцидент з гаманцем",
-      "video_keywords": "computer hacking, security alert, padlock screen, stressed trader"
-    },
     {
       "title": "Ethereum's plan to survive quantum computers favors its biggest ETH stakers",
       "link": "https://www.coindesk.com/tech/2026/12/23/ethereum-s-plan-to-survive-quantum-computers-favors-its-biggest-eth-stakers",
