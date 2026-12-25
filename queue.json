@@ -1,26 +1,6 @@
 {
   "IT / AI": [
     {
-      "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
-      "link": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
-      "summary": "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some clarification about the October slowdown that limited connections to fast-moving devices, and how. Its post explains the commercial [&#8230;]",
-      "published": "2026-12-23T21:40:44+00:00",
-      "source": "The Verge",
-      "ai_summary": "Компанія SpaceX підтвердила, що навмисно обмежила швидкість роботи супутникового інтернету Starlink для рухомих пристроїв в Україні. За заявою представників компанії, це було зроблено задля запобігання нецільовому використанню технології. При цьому конкретні імена осіб, які ухвалили це рішення, не розголошуються.",
-      "ai_title": "SpaceX зізналася у свідомому уповільненні Starlink в Україні",
-      "video_keywords": "satellite dish, sky, laptop, war zone, electronics"
-    },
-    {
-      "title": "The Museum of Modern A.I. opens its doors",
-      "link": "https://museumofmodernai.art/",
-      "summary": "<p>Article URL: <a href=\"https://museumofmodernai.art/\">https://museumofmodernai.art/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51030373\">https://news.ycombinator.com/item?id=51030373</a></p>\n<p>Points: 4</p>\n<p># Comments: 1</p>",
-      "published": "2026-12-23T23:04:51+00:00",
-      "source": "Hacker News: Front Page",
-      "ai_summary": "Відбулося офіційне відкриття Музею сучасного штучного інтелекту (Museum of Modern A.I.), присвяченого експонатам та артефактам епохи генеративних нейромереж. Новий культурний простір покликаний досліджувати вплив алгоритмів на візуальне мистецтво та суспільство загалом. Відвідувачі можуть ознайомитися з унікальними проєктами, створеними за допомогою передових ІТ-технологій.",
-      "ai_title": "У світі відкрився Музей сучасного штучного інтелекту",
-      "video_keywords": "art gallery, futuristic exhibition, digital screen, visitors walking"
-    },
-    {
       "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
       "link": "https://devin.ai/blog/neon-vs-opus",
       "summary": "<p>Article URL: <a href=\"https://devin.ai/blog/neon-vs-opus\">https://devin.ai/blog/neon-vs-opus</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51030851\">https://news.ycombinator.com/item?id=51030851</a></p>\n<p>Points: 7</p>\n<p># Comments: 3</p>",
@@ -29,26 +9,6 @@
       "ai_summary": "Розробники опублікували глибокий аналіз реальної продуктивності систем Neon та Opus, вийшовши за межі звичних тестів та бенчмарків. Дослідження показує, як моделі поводяться в щоденних робочих сценаріях, де показники ефективності можуть суттєво відрізнятися від лабораторних. Це допомагає краще зрозуміти сильні та слабкі сторони сучасних рішень.",
       "ai_title": "Порівняння Neon та Opus: що приховують бенчмарки",
       "video_keywords": "computer screen, graphs, software code, programmer working"
-    },
-    {
-      "title": "The Tragedy of WebRTC",
-      "link": "https://pion.ly/blog/the-tragedy-of-webrtc/",
-      "summary": "<p>Article URL: <a href=\"https://pion.ly/blog/the-tragedy-of-webrtc/\">https://pion.ly/blog/the-tragedy-of-webrtc/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51029680\">https://news.ycombinator.com/item?id=51029680</a></p>\n<p>Points: 24</p>\n<p># Comments: 6</p>",
-      "published": "2026-12-23T22:12:22+00:00",
-      "source": "Hacker News: Front Page",
-      "ai_summary": "Експерти опублікували критичний огляд проблем та викликів, із якими зіткнувся популярний протокол реального часу WebRTC. Незважаючи на широке поширення для відео- та аудіозв'язку в браузерах, розробники стикаються зі складністю підтримки та архітектурними обмеженнями. Стаття висвітлює внутрішні труднощі екосистеми.",
-      "ai_title": "Технічна драма навколо протоколу WebRTC",
-      "video_keywords": "coding, keyboard, server room, engineer working"
-    },
-    {
-      "title": "Ironies of Automation [pdf]",
-      "link": "https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf",
-      "summary": "<p>Article URL: <a href=\"https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf\">https://ckrybus.com/static/papers/Bainbridge_1983_Automatica.pdf</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51029408\">https://news.ycombinator.com/item?id=51029408</a></p>\n<p>Points: 29</p>\n<p># Comments: 5</p>",
-      "published": "2026-12-23T21:53:41+00:00",
-      "source": "Hacker News: Front Page",
-      "ai_summary": "У фокусі уваги опинилася фундаментальна наукова праця про психологічні та технічні пастки автоматизації процесів. Дослідження пояснює, чому створення складних автономних систем часто створює нові проблеми для операторів замість того, щоб повністю їх усунути. Ця тема є надзвичайно актуальною сьогодні на тлі буму штучного інтелекту.",
-      "ai_title": "Класичні іронії автоматизації: уроки минулого для сучасного ІТ",
-      "video_keywords": "factory machinery, control panel, engineer, futuristic technology"
     },
     {
       "title": "OpenAI just banned Codex from composing music through code",
@@ -240,29 +200,29 @@
       "ai_summary": "Штучний інтелект Claude успішно згенерував синтвейв-демо одночасно для кількох легендарних платформ, включаючи Commodore 64, Atari STE та процесор 286. Цей експеримент демонструє зростаючі можливості штучного інтелекту у створенні ретро-програмного забезпечення.",
       "ai_title": "Claude написав повноцінне ретро-синтвейв демо для старих комп'ютерів",
       "video_keywords": "vintage computer, retro gaming, glowing neon lights"
+    },
+    {
+      "title": "/visualize (open-source skill to visualize anything)",
+      "link": "https://aaryan1524.github.io/Visualize/",
+      "summary": "<p>Article URL: <a href=\"https://aaryan1524.github.io/Visualize/\">https://aaryan1524.github.io/Visualize/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51053961\">https://news.ycombinator.com/item?id=51053961</a></p>\n<p>Points: 57</p>\n<p># Comments: 10</p>",
+      "published": "2026-12-25T21:11:10+00:00",
+      "source": "Hacker News: Front Page",
+      "ai_summary": "Розроблено відкритий програмний інструмент під назвою /visualize, який дозволяє легко та наочно візуалізувати практично будь-яку концепцію чи інформацію. Проєкт уже привернув увагу спільноти своєю гнучкістю та простотою використання.",
+      "ai_title": "Новий open-source інструмент для візуалізації будь-яких даних",
+      "video_keywords": "data visualization, computer screen, dashboard, developer coding"
+    },
+    {
+      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+      "link": "https://github.com/daedlock/hyperbox",
+      "summary": "<p>Article URL: <a href=\"https://github.com/daedlock/hyperbox\">https://github.com/daedlock/hyperbox</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51053511\">https://news.ycombinator.com/item?id=51053511</a></p>\n<p>Points: 73</p>\n<p># Comments: 17</p>",
+      "published": "2026-12-25T20:26:59+00:00",
+      "source": "Hacker News: Front Page",
+      "ai_summary": "Розробники представили Daedlock/hyperbox — надшвидкий електронний клієнт, доступний для операційних систем Linux, macOS та Windows. Програма орієнтована на максимальну продуктивність та зручність роботи з великими обсягами пошти.",
+      "ai_title": "Вийшов новий надшвидкий поштовий клієнт для всіх ОС",
+      "video_keywords": "typing keyboard, laptop screen, email notification, office desk"
     }
   ],
   "Бізнес / Стартапи": [
-    {
-      "title": "Sam Altman proposes a new federal agency, says AI safety ‘requires the attention of the federal government’",
-      "link": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
-      "summary": "\"Models are now smarter than people in some important ways,\" Altman wrote in a post on X.",
-      "published": "2026-12-23T22:19:38+00:00",
-      "source": "TechCrunch",
-      "ai_summary": "Генеральний директор OpenAI Сем Альтман заявив, що розвиток штучного інтелекту вимагає безпосередньої уваги та регулювання з боку уряду. За його словами, сучасні моделі вже в деяких важливих аспектах перевершують людей, що робить питання безпеки критично важливим.",
-      "ai_title": "Сем Альтман запропонував створити нове федеральне агентство для контролю ШІ",
-      "video_keywords": "server room, data center, artificial intelligence, politician speaking"
-    },
-    {
-      "title": "Dutch court bans sale of Meta ‘pervert glasses’ citing public privacy risks",
-      "link": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
-      "summary": "A key complaint is that internet-connected wearables violate people's privacy by not allowing them to opt-out of recordings.",
-      "published": "2026-12-24T13:45:26+00:00",
-      "source": "TechCrunch",
-      "ai_summary": "Суд у Нідерландах заборонив продаж нових окулярів Meta, назвавши їх загрозою для приватності громадян. Головна претензія полягає в тому, що ці гаджети ведуть приховану зйомку людей на вулиці без їхньої згоди.",
-      "ai_title": "У Нідерландах заборонили продаж «розумних» окулярів Meta через загрозу приватності",
-      "video_keywords": "smart glasses, wearable tech, privacy violation, court gavel"
-    },
     {
       "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
       "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
@@ -384,6 +344,16 @@
       "ai_summary": "Відомий піонер біткоїна Ерік Вурхіс готує до запуску нову приватну компанію у сфері штучного інтелекту. Оцінка стартапу у Венеції вже сягнула позначки в один мільярд доларів.",
       "ai_title": "Ерік Вурхіс запускає амбітний AI-проєкт вартістю мільярд доларів",
       "video_keywords": "artificial intelligence, server room, businessman, modern office"
+    },
+    {
+      "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
+      "link": "https://cointelegraph.com/news/lido-operator-launchnodes-exit-ethereum-validators-security-breach?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Lido operator Launchnodes to exit Ethereum validators following security breach\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAQHX34M7BKMAQWJB3PHZTBA/hi-secure-encryption-key-management-modules-ethereum.jpg\" /></p><p>An onchain analysis estimates that validators holding $289 milli",
+      "published": "2026-12-25T21:50:46+00:00",
+      "source": "Cointelegraph.com News",
+      "ai_summary": "Компанія Launchnodes вирішила припинити роботу валідаторів Ethereum у мережі Lido після нещованого порушення безпеки. Це рішення зачепило значний обсяг заблокованих активів на сотні мільйонів доларів та викликало занепокоєння в інвесторів щодо децентралізації стейкінгу.",
+      "ai_title": "Оператор Lido Launchnodes згортає валідатори Ethereum через інцидент безпеки",
+      "video_keywords": "server room, data center, cybersecurity breach, digital lock"
     }
   ]
 }
