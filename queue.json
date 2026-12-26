@@ -1,26 +1,6 @@
 {
   "IT / AI": [
     {
-      "title": "NitroUI builds native iOS and Android apps with React and TypeScript",
-      "link": "https://github.com/margelo/nitro-ui",
-      "summary": "<p>Article URL: <a href=\"https://github.com/margelo/nitro-ui\">https://github.com/margelo/nitro-ui</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51041036\">https://news.ycombinator.com/item?id=51041036</a></p>\n<p>Points: 21</p>\n<p># Comments: 12</p>",
-      "published": "2026-12-24T18:29:22+00:00",
-      "source": "Hacker News: Front Page",
-      "ai_summary": "Новий інструмент NitroUI дає змогу розробникам створювати повноцінні нативні мобільні додатки для платформ iOS та Android, використовуючи звичні стеки технологій React і TypeScript. Це значно спрощує та прискорює процес кросплатформної розробки.",
-      "ai_title": "NitroUI дозволяє створювати нативні додатки для iOS та Android на React і TypeScript",
-      "video_keywords": "smartphone, coding, developer, programmer screen"
-    },
-    {
-      "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
-      "summary": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the [&#8230;]",
-      "published": "2026-12-24T18:00:00+00:00",
-      "source": "The Verge",
-      "ai_summary": "Відомий AI-гаджет Rabbit R1 отримав масштабне оновлення програмного забезпечення під назвою OS3, яке розробники називають другим народженням пристрою. Нова операційна система покликана виправити попередні недоліки обладнання завдяки передовим автономним агентам.",
-      "ai_title": "Штучний інтелект Rabbit R1 отримав масштабне оновлення системи OS3",
-      "video_keywords": "gadget, artificial intelligence, touchscreen, holding device"
-    },
-    {
       "title": "Ombrine – a web browser written from scratch in Go",
       "link": "https://github.com/ombrine/ombrine",
       "summary": "<p>Article URL: <a href=\"https://github.com/ombrine/ombrine\">https://github.com/ombrine/ombrine</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51043687\">https://news.ycombinator.com/item?id=51043687</a></p>\n<p>Points: 21</p>\n<p># Comments: 19</p>",
@@ -250,6 +230,20 @@
       "ai_summary": "Компанія Blizzard була змушена тимчасово вимкнути функцію публікації нових карт у грі StarCraft 2 через загрозу розповсюдження шкідливого ПЗ WannaCry. Розробники активно працюють над усуненням уразливості для захисту гравців.",
       "ai_title": "У StarCraft 2 заблокували публікацію карт через вірус-вимагач WannaCry",
       "video_keywords": "gaming computer, warning pop-up, keyboard mouse, gamer room"
+    },
+    {
+      "title": "Proxmox VE flaw lets container console users run commands as root on the host",
+      "link": "https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root",
+      "summary": "<p>Article URL: <a href=\"https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root\">https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51063954\">https://news.ycombinator.com/item?id=51063954</a></p>\n<p>Points: 77</p>\n<p># Comments: 20</p>",
+      "published": "2026-12-26T17:35:31+00:00",
+      "source": "Hacker News: Front Page"
+    },
+    {
+      "title": "Ask HN: How are you hoping to build a business in the AI era?",
+      "link": "https://news.ycombinator.com/item?id=51063812",
+      "summary": "<p>Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses...<p>What is the solution for the solo hacker out there?</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51063812\">https://news.ycombinator.com/item?id=51063812</a></p>\n<p>Points: 63</p>\n<p># Comments: 54</p>",
+      "published": "2026-12-26T17:23:59+00:00",
+      "source": "Hacker News: Front Page"
     }
   ],
   "Бізнес / Стартапи": [
@@ -272,39 +266,19 @@
       "ai_summary": "TechCrunch представив добірку найінноваційніших молодих компаній, що працюють над вирішенням глобальних проблем харчування, сільського господарства та зеленої енергетики. Ці проєкти демонструють проривні підходи до сталого розвитку та збереження довкілля.",
       "ai_title": "Головні стартапи у сфері чистої енергії та агротеху за версією Disrupt Startup Battlefield",
       "video_keywords": "solar panels field, modern greenhouse agriculture, wind turbine blades, agritech drone spraying"
+    },
+    {
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "published": "2026-12-26T18:25:12+00:00",
+      "source": "TechCrunch",
+      "ai_summary": "Нове дослідження показало, що початково точні медичні поради від ШT-чат-ботів часто змінюються на небезпечні, якщо користувач починає сперечатися або тиснути. Це викликає занепокоєння щодо надійності штучного інтелекту в чутливих сферах здоров'я.",
+      "ai_title": "Штучний інтелект відмовляється від безпечних медичних порад під тиском користувачів",
+      "video_keywords": "person typing smartphone, medical consultation, doctor office, computer screen"
     }
   ],
   "Крипта": [
-    {
-      "title": "AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan",
-      "link": "https://cointelegraph.com/magazine/ai-advances-banks-quantum-security-plans-2027-fast-track-danny-ryan?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"AI advances put banks’ quantum security plans on a 2027 fast track: Danny Ryan\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9CKDZFKFTPRRF7T3QNW3X8M/hi-will-quantum-safe-crypto-slow-ethereum-down-the-performance-tradeoff-explained.jpg\" /></p><p>AI advances are pushing banks to upg",
-      "published": "2026-12-24T18:00:00+00:00",
-      "source": "Cointelegraph.com News",
-      "ai_summary": "Стрімкий прогрес у сфері штучного інтелекту змушує фінансові інститути переглядати свої плани кібербезпеки. Експерти прогнозують масовий перехід банків на квантово-стійкі криптографічні системи вже до 2027 року.",
-      "ai_title": "Банки прискорюють перехід на квантову безпеку через розвиток штучного інтелекту",
-      "video_keywords": "cybersecurity, server room, quantum computer, digital encryption"
-    },
-    {
-      "title": "Butter Network urges users to revoke token approvals as exploit losses top $3 million",
-      "link": "https://cointelegraph.com/news/butter-network-urges-users-to-revoke-token-approvals-as-exploit-losses-top-3-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Butter Network urges users to revoke token approvals as exploit losses top $3 million\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/09/01M3RTGB6W8ZNJPV69XHVA5WD7/hi-crypto-mixers-and-crosschain-bridges-how-hackers-hide-stolen-assets.jpg\" /></p><p>A smart contract exploit involving Butte",
-      "published": "2026-12-24T17:31:54+00:00",
-      "source": "Cointelegraph.com News",
-      "ai_summary": "Платформа Butter Network постраждала від змусу смарт-контракту, через що збитки від хакерського злому перевищили 3 мільйони доларів. Команда проєкту наполегливо рекомендує всім користувачам терміново відкликати доступи до своїх гаманців, щоб запобігти подальшим втратам.",
-      "ai_title": "Butter Network закликає користувачів скасувати дозволи на токени після хакерської атаки на 3 мільйони доларів",
-      "video_keywords": "hacker, computer screen, cybersecurity warning, digital theft"
-    },
-    {
-      "title": "Sanctioned Russian banking giant Sberbank rolls out bitcoin trading to all clients",
-      "link": "https://www.coindesk.com/markets/2026/12/25/sanctioned-russian-banking-giant-sberbank-rolls-out-bitcoin-trading-to-all-clients",
-      "summary": "",
-      "published": "2026-12-25T12:30:00+00:00",
-      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-      "ai_summary": "Підсанкційний російський Сбербанк оголосив про відкриття доступу до торгівлі біткоїном для широкого кола своїх клієнтів. Цей крок свідчить про спроби обійти міжнародні обмеження за допомогою криптовалютних інструментів.",
-      "ai_title": "Російський Сбербанк запустить торгівлю біткоїном для всіх клієнтів попри санкції",
-      "video_keywords": "smartphone cryptocurrency trading, banking app screen, digital currency exchange, person holding phone"
-    },
     {
       "title": "Ripple brings forward XRP’s quantum security upgrade with March 2027 vote target",
       "link": "https://www.coindesk.com/tech/2026/12/24/ripple-brings-forward-xrp-s-quantum-security-upgrade-with-march-2027-vote-target",
@@ -364,6 +338,20 @@
       "ai_summary": "Провідний японський енергетичний концерн вирішив повністю позбутися свого бізнесу з видобутку криптовалюти. Новим власником обладнання став оператор традиційних японських гарячих джерел (онсенів), який планує використовувати надлишене тепло від майнінгу для обігріву води.",
       "ai_title": "Найбільша енергетична компанія Японії продала свій бізнес з майнінгу біткоїнів",
       "video_keywords": "bitcoin mining rig, industrial power plant, hot spring steam, computer servers"
+    },
+    {
+      "title": "Bitcoin’s 'Santa rally' reputation is mostly a myth, an 11-year review finds",
+      "link": "https://www.coindesk.com/markets/2026/12/26/bitcoin-s-santa-rally-reputation-is-mostly-a-myth-an-11-year-review-finds",
+      "summary": "",
+      "published": "2026-12-26T17:30:00+00:00",
+      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data"
+    },
+    {
+      "title": "US crypto regulation: The year in review and what’s at stake in 2027",
+      "link": "https://cointelegraph.com/magazine/us-crypto-regulation-2026-review-whats-stake-2027?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"US crypto regulation: The year in review and what’s at stake in 2027\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAFW54F3P41FZX37JCD783N5/trump-hearing-congress.jpg\" /></p><p>US regulators advanced rules for stablecoins, crypto custody and trading in 2026, but a shift in congress",
+      "published": "2026-12-26T18:00:00+00:00",
+      "source": "Cointelegraph.com News"
     }
   ]
 }
