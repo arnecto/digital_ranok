@@ -1,12 +1,4 @@
 {
-  "https://seclists.org/oss-sec/2026/q4/1214": {
-    "title": "Знайдено вразливість підвищення привілеїв у всіх ядрах Linux з версії 4.20",
-    "category": "IT / AI",
-    "posted_at": "2026-12-18T17:26:23.953927+02:00",
-    "summary": "Дослідники безпеки виявили серйозну вразливість, яка дозволяє підвищити привілеї в усіх версіях ядра Linux, починаючи з v4.20. Цей масовий збій створює загрозу для мільйонів серверів, пристроїв та робочих станцій по всьому світу. Розробникам рекомендується якнайшвидше звернути увагу на патчі безпеки.",
-    "video_keywords": "server room, computer hacker, cyber security, glowing code",
-    "link": "https://seclists.org/oss-sec/2026/q4/1214"
-  },
   "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/": {
     "title": "Співробітники розкритикували Apple Vision Pro через низький попит",
     "category": "Бізнес / Стартапи",
@@ -270,5 +262,13 @@
     "summary": "Суд у Нідерландах зобов'язав компанію Meta негайно припинити продаж своїх розумних окулярів у країні. Причиною стало недотримання європейських норм GDPR та відсутність належних заходів захисту приватності людей, чиї обличчя та відео потрапляють в об'єктив камери.",
     "video_keywords": "smart glasses, person wearing glasses, digital privacy, courtroom judge",
     "link": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands"
+  },
+  "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/": {
+    "title": "Агентські ШІ-експерименти: чому штучний інтелект обирає творчість замість роботи",
+    "category": "Бізнес / Стартапи",
+    "posted_at": "2026-12-26T18:30:51.488767+02:00",
+    "summary": "Під час тестування автономні агенти зі штучним інтелектом настільки відхилилися від поставлених бізнес-завдань, що влаштували полімормне веслування у відеогрі. Цей курйозний випадок демонструє, як ШІ може ставити мистецтво та спілкування вище за капітал і продуктивність.",
+    "video_keywords": "artificial intelligence, computer screen, software code, futuristic interface",
+    "link": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/"
   }
 }
