@@ -1,46 +1,6 @@
 {
   "IT / AI": [
     {
-      "title": "Show HN: Open-source Pixel Art games harness",
-      "link": "https://pixelart.studio/",
-      "summary": "<p>visual reciepes, fast rust game engine, logic in lua, publish on click, plugin store, free, no-license model.<p>The AI is instructed to label the game and check if the game is a clone and mark it. Clones are hidden on the community page. The idea is incentivize uniqueness.</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51048456\">https://news.ycombinator.com/item?id=51",
-      "published": "2026-12-25T11:34:31+00:00",
-      "source": "Hacker News: Front Page",
-      "ai_summary": "Розгорнуто новий двигун на базі Rust із підтримкою Lua для розробки та публікації піксельних ігор в один клік. Штучний інтелект автоматично перевіряє проєкти на плагіат, приховуючи клони заради заохочення унікальності.",
-      "ai_title": "Платформа з відкритим кодом для створення піксельних ігор",
-      "video_keywords": "pixel art, retro video game, computer code, developer typing"
-    },
-    {
-      "title": "Jensen Huang and the dark side of the founder myth",
-      "link": "https://www.theverge.com/ai-artificial-intelligence/1057707/jensen-huang-founder-myth",
-      "summary": "It was such a transparently bad idea to put Jensen Huang back in charge of Nvidia that I was amused that anyone would advocate for it, and surprised the board actually did it. But Huang himself wanted it - his post about being willing to come back signaled his regret at resigning, and he got [&#8230;]",
-      "published": "2026-12-25T12:00:00+00:00",
-      "source": "The Verge",
-      "ai_summary": "Аналіз повернення Дженсена Хуанга до активного управління Nvidia викликав дискусії про те, наскільки ефективною є надмірна залежність компанії від однієї культової фігури. Рада директорів пішла на цей крок попри очевидні ризики для майбутнього гіганта.",
-      "ai_title": "Дженсен Хуанг та темний бік міфу про засновника Nvidia",
-      "video_keywords": "corporate executive, business presentation, modern office, technology conference"
-    },
-    {
-      "title": "Volkswagen is the canary in China’s automotive coal mine",
-      "link": "https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning",
-      "summary": "Volkswagen Group is in crisis right now. The German auto giant is reeling from a $6.5 billion quarterly loss - and facing an existential threat that money alone can't fix. Some have even questioned whether it will live to see its 90th anniversary next year. Given this is a corporation that breezed through Dieselgate and [&#8230;]",
-      "published": "2026-12-25T12:00:00+00:00",
-      "source": "The Verge",
-      "ai_summary": "Німецький автомобільний гігант зіткнувся з рекордними збитками у розмірі 6,5 мільярдів доларів та загрозою існуванню через жорстку конкуренцію. Традиційні методи вже не допомагають компанії адаптуватися до нових реалій китайського авторинку.",
-      "ai_title": "Volkswagen переживає глибоку кризу на ринку Китаю",
-      "video_keywords": "volkswagen car, automotive factory, modern assembly line, traffic jam"
-    },
-    {
-      "title": "Freenet 1.0: Freenet is a decentralized replacement for the World Wide Web",
-      "link": "https://freenet.org/about/news/freenet-1-0/",
-      "summary": "<p>Article URL: <a href=\"https://freenet.org/about/news/freenet-1-0/\">https://freenet.org/about/news/freenet-1-0/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51052051\">https://news.ycombinator.com/item?id=51052051</a></p>\n<p>Points: 38</p>\n<p># Comments: 4</p>",
-      "published": "2026-12-25T18:01:56+00:00",
-      "source": "Hacker News: Front Page",
-      "ai_summary": "Проєкт Freenet випустив першу офіційну версію своєї платформи, яка створена як повністю децентралізована заміна звичайному інтернету. Технологія покликана забезпечити підвищену конфіденційність, захист від цензури та незалежність від централізованих серверів.",
-      "ai_title": "Вийшов Freenet 1.0 — децентралізована альтернатива Всесвітній павутині",
-      "video_keywords": "server rack, glowing cables, modern data center"
-    },
-    {
       "title": "Chronos – Can you tell when a video was recorded from the hum in the room?",
       "link": "https://www.tomdco.com/projects/chronos",
       "summary": "<p>Article URL: <a href=\"https://www.tomdco.com/projects/chronos\">https://www.tomdco.com/projects/chronos</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51052040\">https://news.ycombinator.com/item?id=51052040</a></p>\n<p>Points: 13</p>\n<p># Comments: 4</p>",
@@ -59,26 +19,6 @@
       "ai_summary": "Компанія Google поділилася досвідом використання власних інструментів та протоколів для побудови сучасної платформи управління ланцюжками постачання дата-центрів. Система використовує передові можливості штучного інтелекту для оптимізації логістики та ресурсів.",
       "ai_title": "Як Google створює платформу ланцюжків постачання на базі штучного інтелекту",
       "video_keywords": "artificial intelligence, server room, logistics warehouse"
-    },
-    {
-      "title": "Show HN: Kiri – macOS text editor with SSH, GB files, and live Markdown preview",
-      "link": "https://github.com/ErikHellman/kiri/",
-      "summary": "<p>I wanted a text editor that was lightweight and could support my need for doing small edits in all my various projects. This is not a replacement for an IDE, but an editor that lets me read all sorts of files and make quick edits when necessary.<p>I created Kiri with the help of Claude. It can open remote files over SSH, do fast search in huge log files, and it launches in half a second on my M",
-      "published": "2026-12-25T17:15:56+00:00",
-      "source": "Hacker News: Front Page",
-      "ai_summary": "Розробник представив легкий текстовий редактор для macOS, створений за допомогою штучного інтелекту. Застосунок підтримує роботу з віддаленими файлами через SSH, відкриває величезні лог-файли та має миттєвий попередній перегляд Markdown.",
-      "ai_title": "Kiri — новий швидкий текстовий редактор для macOS із підтримкою SSH",
-      "video_keywords": "typing on laptop, programming code, macbook screen"
-    },
-    {
-      "title": "Claude Opus 5.6 writes a synthwave demo for threejs, C64, 286 and Atari STE",
-      "link": "https://www.szymkowiak.fr/blog/synthwave-c64-threejs_en/",
-      "summary": "<p>Article URL: <a href=\"https://www.szymkowiak.fr/blog/synthwave-c64-threejs_en/\">https://www.szymkowiak.fr/blog/synthwave-c64-threejs_en/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51050900\">https://news.ycombinator.com/item?id=51050900</a></p>\n<p>Points: 15</p>\n<p># Comments: 9</p>",
-      "published": "2026-12-25T16:13:28+00:00",
-      "source": "Hacker News: Front Page",
-      "ai_summary": "Штучний інтелект Claude успішно згенерував синтвейв-демо одночасно для кількох легендарних платформ, включаючи Commodore 64, Atari STE та процесор 286. Цей експеримент демонструє зростаючі можливості штучного інтелекту у створенні ретро-програмного забезпечення.",
-      "ai_title": "Claude написав повноцінне ретро-синтвейв демо для старих комп'ютерів",
-      "video_keywords": "vintage computer, retro gaming, glowing neon lights"
     },
     {
       "title": "/visualize (open-source skill to visualize anything)",
@@ -303,6 +243,16 @@
       "ai_summary": "Слово «gyurareru», що означає втрату роботи через штучний інтелект, стало словом року в Японії. Це відображає зростаюче занепокоєння суспільства щодо впливу новітніх технологій на ринок праці та зайнятість населення.",
       "ai_title": "В Японії назвали головне слово року через загрозу робочих місць від штучного інтелекту",
       "video_keywords": "frustrated office worker, empty desk, job loss, modern computer screen"
+    },
+    {
+      "title": "Dedicated Cryptanalysis Safeguards for Gemini",
+      "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "summary": "<p>Article URL: <a href=\"https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/\">https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51074534\">https://news.ycombinator.com/item?id=51074534</a></p>\n<p>Points: 92</p>\n<p># Comments: 113</p>",
+      "published": "2026-12-27T15:01:07+00:00",
+      "source": "Hacker News: Front Page",
+      "ai_summary": "Команда Google DeepMind представила нові засоби безпеки, призначені для захисту штучного інтелекту Gemini від складних криптографічних атак. Ці запобіжні заходи покликані забезпечити конфіденційність та захистити чутливі дані користувачів від розшифрування. Оновлення підкреслює зростаючу важливість безпеки в сучасних великих мовних моделях.",
+      "ai_title": "Google впроваджує спеціальний захист від криптоаналізу для Gemini",
+      "video_keywords": "cybersecurity, matrix code, digital shield, server room"
     }
   ],
   "Бізнес / Стартапи": [
@@ -345,6 +295,46 @@
       "ai_summary": "У світі блогерства та створення контенту спостерігається серйозний економічний спад. Фінансові перспективи для більшості інфлюенсерів значно погіршилися порівняно з попередніми роками.",
       "ai_title": "Інфлюенсери зіткнулися з різким падінням доходів",
       "video_keywords": "influencer filming with smartphone, sad person looking at phone, empty studio, financial graphs down"
+    },
+    {
+      "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
+      "link": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+      "summary": "Mobile carrier Vodafone announced that a cyberattack on December 22 compromised “limited information about some customers.\"",
+      "published": "2026-12-27T17:18:49+00:00",
+      "source": "TechCrunch",
+      "ai_summary": "Мобільний оператор Vodafone повідомив про кібератаку, що сталася 22 грудня. Внаслідок інциденту зловмисники отримали доступ до обмеженої інформації про деяких клієнтів компанії.",
+      "ai_title": "Кібератака на Vodafone: витік даних частини абонентів",
+      "video_keywords": "hacker, laptop, code screen, cybersecurity"
+    },
+    {
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "link": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+      "published": "2026-12-27T17:00:00+00:00",
+      "source": "TechCrunch",
+      "ai_summary": "Азійсько-Тихоокеанський регіон завершує рік у режимі високої кібернетичної тривоги. Штучний інтелект допоміг здійснити атаку на платіжну систему Китаю, поставивши під загрозу дані мільйонів людей.",
+      "ai_title": "Країни АТР у 2026 році зіткнулися з масовою хвилею кібератак",
+      "video_keywords": "digital map, server room, glowing data, data breach"
+    },
+    {
+      "title": "The 21 top consumer, edtech, and social impact startups from Disrupt Startup Battlefield",
+      "link": "https://techcrunch.com/2026/12/27/the-21-top-consumer-edtech-and-social-impact-startups-from-disrupt-startup-battlefield/",
+      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the consumer, edtech, and social impact Startup Battlefield 200 selectees, along with a note on what makes them special.",
+      "published": "2026-12-27T16:00:00+00:00",
+      "source": "TechCrunch",
+      "ai_summary": "Щорічний пітч-конкурс Startup Battlefield від TechCrunch обрав найкращі стартапи у сферах споживчих технологій, освіти та соціального впливу. Експерти виділили проєкти, які вирізняються найбільшим інноваційним потенціалом.",
+      "ai_title": "Головні споживчі та освітні стартапи конкурсу Disrupt Battlefield",
+      "video_keywords": "business presentation, startup pitch, stage lights, audience"
+    },
+    {
+      "title": "The 38 top biotech, pharma, health, and wellness startups from Disrupt Startup Battlefield",
+      "link": "https://techcrunch.com/2026/12/27/the-38-top-biotech-pharma-health-and-wellness-startups-from-disrupt-startup-battlefield/",
+      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the biotech and wellness Startup Battlefield 200 selectees, along with a note on what makes them special.",
+      "published": "2026-12-27T15:00:00+00:00",
+      "source": "TechCrunch",
+      "ai_summary": "Організатори Startup Battlefield представили список провідних стартапів у галузі біотехнологій, фармації, охорони здоров'я та велнесу. Ці компанії пропонують інноваційні рішення для покращення медичної галузі.",
+      "ai_title": "Найперспективніші біотех- та медтех-стартапи за версією Disrupt Battlefield",
+      "video_keywords": "laboratory, scientist, microscope, medical research"
     }
   ],
   "Крипта": [
@@ -357,26 +347,6 @@
       "ai_summary": "Волл-стріт активно інтегрує першу криптовалюту у традиційну фінансову систему. Експерти аналізують, чи не втратить Біткоїн свою децентралізовану ідеологію через масову інституційну підтримку.",
       "ai_title": "Біткоїн у мейнстрімі: чи збереже він свою революційну сутність?",
       "video_keywords": "wall street, stock exchange, digital currency, financial district"
-    },
-    {
-      "title": "Bitcoin taps $50K, but Glassnode warns the market bottom may not be in",
-      "link": "https://cointelegraph.com/markets/bitcoin-taps-50k-glassnode-warns-market-bottom-may-not-be-in?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bitcoin taps $50K, but Glassnode warns the market bottom may not be in\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9D6CM8NW3EDZXQNVH5YG3HV/article-covers-251323-bitcoin-market-enters-full-capitulation-price-dips-below-63k-1280x853-960x640.webp\" /></p><p>Historical market pattern",
-      "published": "2026-12-25T16:04:58+00:00",
-      "source": "Cointelegraph.com News",
-      "ai_summary": "Попри відновлення ціни до позначки у 50 000 доларів, аналітики Glassnode застерігають інвесторів. Історичні патерни ринку вказують на те, що справжнє дно падіння ще може бути попереду.",
-      "ai_title": "Біткоїн досяг 50 тисяч, проте аналітики попереджають про можливе падіння",
-      "video_keywords": "trading chart, red numbers, stock market crash, cryptocurrency graph"
-    },
-    {
-      "title": "Inside Venice, bitcoin pioneer Erik Voorhees’ $1 billion private AI company",
-      "link": "https://www.coindesk.com/business/2026/12/25/inside-venice-bitcoin-pioneer-erik-voorhees-usd1-billion-private-ai-company",
-      "summary": "",
-      "published": "2026-12-25T17:00:00+00:00",
-      "source": "CoinDesk: Bitcoin, Ethereum, Crypto News and Price Data",
-      "ai_summary": "Відомий піонер біткоїна Ерік Вурхіс готує до запуску нову приватну компанію у сфері штучного інтелекту. Оцінка стартапу у Венеції вже сягнула позначки в один мільярд доларів.",
-      "ai_title": "Ерік Вурхіс запускає амбітний AI-проєкт вартістю мільярд доларів",
-      "video_keywords": "artificial intelligence, server room, businessman, modern office"
     },
     {
       "title": "Lido operator Launchnodes to exit Ethereum validators following security breach",
