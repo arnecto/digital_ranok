@@ -253,19 +253,49 @@
       "ai_summary": "Представлено проєкт WholeChip, який забезпечує прискорення навчання машинного навчання за допомогою Swift Metal 4.1 FP8. Розробники заявляють про значне зростання продуктивності порівняно з іншими фреймворками.",
       "ai_title": "WholeChip: новий інструмент для швидкого навчання моделей на базі Swift Metal",
       "video_keywords": "computer hardware, microchip, electronic circuit, server room"
+    },
+    {
+      "title": "Ask HN: How Would AI Smell?",
+      "link": "https://news.ycombinator.com/item?id=51069669",
+      "summary": "<p>If we're trying to achieve omnimodal ASI, how would it know what smells are in a room?<p>Would a future model have an \"e-nose\" device? Are there any people who are working on this type of technology?</p>\n<hr />\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51069669\">https://news.ycombinator.com/item?id=51069669</a></p>\n<p>Points: 16</p>\n<p># Comments: 26</p>",
+      "published": "2026-12-27T02:48:26+00:00",
+      "source": "Hacker News: Front Page",
+      "ai_summary": "Експерти обговорюють концепцію створення штучного інтелекту загального призначення (ASI), який міг би сприймати запахи в приміщенні. Для цього майбутні моделі потребуватимуть спеціальних електронних пристроїв типу «електронний ніс», і розробки в цьому напрямку вже ведуться.",
+      "ai_title": "Як штучний інтелект відчуватиме запахи: роздуми про майбутнє ошінно-мультимодального ШІ",
+      "video_keywords": "electronic nose, laboratory sensor, futuristic technology, smelling device"
+    },
+    {
+      "title": "Show HN: An ESP32 Car Gauge",
+      "link": "https://github.com/zhengnanli/round-gauge",
+      "summary": "<p>Article URL: <a href=\"https://github.com/zhengnanli/round-gauge\">https://github.com/zhengnanli/round-gauge</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51069573\">https://news.ycombinator.com/item?id=51069573</a></p>\n<p>Points: 17</p>\n<p># Comments: 4</p>",
+      "published": "2026-12-27T02:35:48+00:00",
+      "source": "Hacker News: Front Page",
+      "ai_summary": "На GitHub представлено новий проєкт компактного круглого датчика для автомобілів, створеного на популярному мікроконтролері ESP32. Пристрій демонструє можливості кастомної апаратної інженерії та програмування мікроконтролерів для авто.",
+      "ai_title": "Розробник створив автомобільний датчик на базі мікроконтролера ESP32",
+      "video_keywords": "microcontroller circuit board, soldering electronics, dashboard gauge, digital display"
+    },
+    {
+      "title": "Offline 2026 IRS Schedule C bank CSV categorizer (MIT Python, zero deps)",
+      "link": "https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer",
+      "summary": "<p>Article URL: <a href=\"https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer\">https://github.com/CARSONBOO/2026-schedule-c-csv-categorizer</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51069516\">https://news.ycombinator.com/item?id=51069516</a></p>\n<p>Points: 5</p>\n<p># Comments: 0</p>",
+      "published": "2026-12-27T02:28:47+00:00",
+      "source": "Hacker News: Front Page",
+      "ai_summary": "Розроблено новий Python-скрипт з відкритим кодом (ліцензія MIT), який працює повністю офлайн і не має жодних зовнішніх залежностей. Програма призначена для швидкого сортування банківських CSV-файлів відповідно до податкових вимог.",
+      "ai_title": "З'явився офлайн-інструмент на Python для категоризації банківських виписок",
+      "video_keywords": "computer screen, spreadsheet data, coding python, typing keyboard"
+    },
+    {
+      "title": "Compute on Demand – P2P GPU Compute Marketplace and MCP Server on Base",
+      "link": "https://github.com/Pinchloaf/compute-on-demand-mainnet",
+      "summary": "<p>Article URL: <a href=\"https://github.com/Pinchloaf/compute-on-demand-mainnet\">https://github.com/Pinchloaf/compute-on-demand-mainnet</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51069464\">https://news.ycombinator.com/item?id=51069464</a></p>\n<p>Points: 5</p>\n<p># Comments: 0</p>",
+      "published": "2026-12-27T02:19:58+00:00",
+      "source": "Hacker News: Front Page",
+      "ai_summary": "З'явилася нова платформа Compute on Demand, що працює як P2P-маркетплейс для обчислювальних ресурсів графічних процесорів. Проєкт інтегровано з MCP-сервером на блокчейні Base для гнучкого розподілу обчислень за запитом.",
+      "ai_title": "Запущено децентралізований маркетплейс для оренди GPU потужностей",
+      "video_keywords": "server room, computer racks, glowing cables, modern data center"
     }
   ],
   "Бізнес / Стартапи": [
-    {
-      "title": "The 17 top automotive, transportation, space, and defense tech startups from Disrupt Startup Battlefield",
-      "link": "https://techcrunch.com/2026/12/26/the-17-top-automotive-transportation-space-and-defense-tech-startups-from-disrupt-startup-battlefield/",
-      "summary": "Every year, TechCrunch’s Startup Battlefield pitch contest draws thousands of applicants. Here is the full list of the auto/transportation and space Startup Battlefield 200 selectees, along with a note on what makes them special.",
-      "published": "2026-12-26T16:00:00+00:00",
-      "source": "TechCrunch",
-      "ai_summary": "Щорічний пітч-конкурс Startup Battlefield обрав найкращі компанії у сферах автопрому, транспорту, космосу та оборонних технологій із тисяч заявників. Експерти виділили ключові інновації, які визначатимуть майбутнє цих галузей найближчими роками.",
-      "ai_title": "Найперспективніші транспортні та космічні стартапи року за версією TechCrunch",
-      "video_keywords": "electric car assembly line, rocket launch pad, modern warehouse robotics, futuristic transport"
-    },
     {
       "title": "The 18 top ag, food, energy, and clean tech startups from Disrupt Startup Battlefield",
       "link": "https://techcrunch.com/2026/12/26/the-18-top-ag-food-energy-and-clean-tech-startups-from-disrupt-startup-battlefield/",
