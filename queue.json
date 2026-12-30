@@ -1,56 +1,6 @@
 {
   "IT / AI": [
     {
-      "title": "Mistral AI discloses breach, asks users to rotate credentials",
-      "link": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
-      "summary": "<p>Article URL: <a href=\"https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/\">https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51091536\">https://news.ycombinator.com/item?id=51091536</a></p>\n<p>Points: 43",
-      "published": "2026-12-28T18:06:20+00:00",
-      "source": "Hacker News: Front Page",
-      "ai_summary": "Французький стартап Mistral AI повідомив про безпековий інцидент у своєму середовищі Vibe sandbox. Компанія рекомендує всім користувачам сервісу терміново оновити свої облікові дані для запобігання несанкціонованому доступу.",
-      "ai_title": "Витік даних у Mistral AI: користувачів закликали змінити паролі",
-      "video_keywords": "cybersecurity, hacker typing, computer screen, data breach"
-    },
-    {
-      "title": "Major breach of Ansible's official registry",
-      "link": "https://lava.security/blog/ansible-galaxy-compromise",
-      "summary": "<p>Article URL: <a href=\"https://lava.security/blog/ansible-galaxy-compromise\">https://lava.security/blog/ansible-galaxy-compromise</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51090466\">https://news.ycombinator.com/item?id=51090466</a></p>\n<p>Points: 174</p>\n<p># Comments: 41</p>",
-      "published": "2026-12-28T17:00:54+00:00",
-      "source": "Hacker News: Front Page",
-      "ai_summary": "Дослідники безпеки виявили масштабний компрометуючий інцидент в офіційному репозиторії Ansible Galaxy. Ця подія становить загрозу для розробників, які використовують автоматизацію у своїх проєктах.",
-      "ai_title": "Серйозний злам офіційного реєстру Ansible Galaxy",
-      "video_keywords": "server room, network cables, flashing lights, data center"
-    },
-    {
-      "title": "Claymation with Three.js",
-      "link": "https://github.com/fournarin/claymation",
-      "summary": "<p>Article URL: <a href=\"https://github.com/fournarin/claymation\">https://github.com/fournarin/claymation</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51090336\">https://news.ycombinator.com/item?id=51090336</a></p>\n<p>Points: 291</p>\n<p># Comments: 66</p>",
-      "published": "2026-12-28T16:52:49+00:00",
-      "source": "Hacker News: Front Page",
-      "ai_summary": "Розробник представив цікавий проєкт на GitHub, який дозволяє створювати стилізовану під пластилінову анімацію (claymation) графіку прямо в браузері. Технологія базується на популярній бібліотеці Three.js для 3D-візуалізації.",
-      "ai_title": "Створення ефекту пластилінової анімації за допомогою Three.js",
-      "video_keywords": "3d animation, web development, coding screen, digital graphics"
-    },
-    {
-      "title": "Geoffrey Hinton wants open weights banned",
-      "link": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
-      "summary": "<p>Article URL: <a href=\"https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban\">https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51090253\">https://news.ycombinator.com/item?id=51090253</a></p>\n<p>Points: 108</p>\n<p># Comments: 180</p>",
-      "published": "2026-12-28T16:47:41+00:00",
-      "source": "Hacker News: Front Page",
-      "ai_summary": "Відомий вчений та «хрещений батько штучного інтелекту» Джеффрі Гінтон виступив із попередженням про ризики майбутніх моделей ШІ. Він вважає за необхідне заборонити відкриті ваги (open weights) через потенційну загрозу глобальної катастрофи.",
-      "ai_title": "Джеффрі Гінтон закликає заборонити штучний інтелект з відкритими вагами",
-      "video_keywords": "artificial intelligence, futuristic tech, digital brain, data stream"
-    },
-    {
-      "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
-      "link": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
-      "summary": "If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon, Best Buy, and Target are once again selling the 42mm, GPS-enabled Apple Watch Series 12 for $299 ($100 off), which is its best price [&#8230;]",
-      "published": "2026-12-28T17:16:06+00:00",
-      "source": "The Verge",
-      "ai_summary": "Популярні смарт-годинники Apple Watch знову продаються за вигідною знижкою у великих американських ритейлерів. Покупці мають шанс придбати гаджет на $100 дешевше перед новорічними святами.",
-      "ai_title": "Apple Watch за зниженою ціною напередодні нового року",
-      "video_keywords": "smartwatch, wrist, unboxing product, shopping mall"
-    },
-    {
       "title": "The future of electronics is European: A sovereign factory in Hamburg [video]",
       "link": "https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg",
       "summary": "<p>Article URL: <a href=\"https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg\">https://media.ccc.de/v/40c3-3515-the-future-of-electronics-is-european-a-sovereign-factory-in-hamburg</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51097384\">https://news.ycombinator.com/item?id=51097384</a></p>\n<p>Points: 24</p>\n<p># Comments: 11",
@@ -189,6 +139,56 @@
       "ai_summary": "Компанія Google вирішила відмовитися від функціоналу Camera Coach, який активно рекламували під час презентації лінійки Pixel. Цей інтегрований помічник на базі штучного інтелекту мав допомагати користувачам створювати кращі знімки, проте його автоматично видалять із додатку камери.",
       "ai_title": "Google закриває ще одну AI-функцію в смартфонах Pixel",
       "video_keywords": "smartphone screen, mobile app, person taking photo, digital interface"
+    },
+    {
+      "title": "Spain arrests man suspected of AI-powered cyberattack on traffic authority",
+      "link": "https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/",
+      "summary": "<p>Article URL: <a href=\"https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/\">https://www.reuters.com/technology/spain-arrests-man-suspected-ai-powered-cyberattack-traffic-authority-2026-12-30/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51120164\">https://news.ycombinator.com/item?id=51120164</a></p>\n<p>Poin",
+      "published": "2026-12-30T15:42:51+00:00",
+      "source": "Hacker News: Front Page",
+      "ai_summary": "Поліція Іспанії заарештувала чоловіка, якого підозрюють у проведенні складної кібератаки на національну систему управління дорожнім рухом із використанням штучного інтелекту. Цей інцидент підкреслює зростаючі загрози використання передових технологій у зловмисних цілях.",
+      "ai_title": "В Іспанії затримали підозрюваного в кібератаці на основі штучного інтелекту",
+      "video_keywords": "cybersecurity, hacker typing, computer screen, police arrest"
+    },
+    {
+      "title": "How LLMs work, an intuitive and visual guide",
+      "link": "https://www.jonathanlhuang.com/llms/",
+      "summary": "<p>Article URL: <a href=\"https://www.jonathanlhuang.com/llms/\">https://www.jonathanlhuang.com/llms/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51120884\">https://news.ycombinator.com/item?id=51120884</a></p>\n<p>Points: 208</p>\n<p># Comments: 27</p>",
+      "published": "2026-12-30T16:38:29+00:00",
+      "source": "Hacker News: Front Page",
+      "ai_summary": "Опубліковано новий навчальний матеріал, який пояснює внутрішню будову та принципи функціонування великих мовних моделей (LLM) простими словами. Гід містить чимало візуальних схем, що допомагають краще зрозуміти процеси генерації текстів.",
+      "ai_title": "Візуальний та інтуїтивний гід про роботу великих мовних моделей",
+      "video_keywords": "artificial intelligence, neural network, digital brain, computer monitor"
+    },
+    {
+      "title": "Ladybird is now available for Windows",
+      "link": "https://ladybird.org/posts/windows-alpha/",
+      "summary": "<p>Article URL: <a href=\"https://ladybird.org/posts/windows-alpha/\">https://ladybird.org/posts/windows-alpha/</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51120999\">https://news.ycombinator.com/item?id=51120999</a></p>\n<p>Points: 366</p>\n<p># Comments: 138</p>",
+      "published": "2026-12-30T16:50:14+00:00",
+      "source": "Hacker News: Front Page",
+      "ai_summary": "Незалежний веб-браузер Ladybird випустив альфа-версію для операційної системи Windows, що викликало великий інтерес в IT-спільноті. Розробники активно працюють над створенням нового движка з нуля, прагнувши запропонувати альтернативу домінуючим на ринку рішенням.",
+      "ai_title": "Браузер Ladybird тепер доступний на платформі Windows",
+      "video_keywords": "computer screen, web browser, software interface, typing keyboard"
+    },
+    {
+      "title": "'Artificial' Is the True, Terrifying Sequel to 'The Social Network'",
+      "link": "https://www.gq.com/story/artificial-movie-the-social-network",
+      "summary": "<p>Article URL: <a href=\"https://www.gq.com/story/artificial-movie-the-social-network\">https://www.gq.com/story/artificial-movie-the-social-network</a></p>\n<p>Comments URL: <a href=\"https://news.ycombinator.com/item?id=51121539\">https://news.ycombinator.com/item?id=51121539</a></p>\n<p>Points: 27</p>\n<p># Comments: 8</p>",
+      "published": "2026-12-30T17:35:24+00:00",
+      "source": "Hacker News: Front Page",
+      "ai_summary": "Кінокритики обговорюють нову стрічку під назвою 'Artificial', яка досліджує сучасний стан технологічної індустрії та епоху штучного інтелекту. Фільм порівнюють із культовою 'Соціальною мережею' через глибокий аналіз впливу кремнієвої долини на суспільство.",
+      "ai_title": "Фільм 'Artificial' називають лячним продовженням 'Соціальної мережі'",
+      "video_keywords": "cinema screen, movie theater, audience watching, film projector"
+    },
+    {
+      "title": "Trump signs ban on prediction market gambling involving war and death",
+      "link": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+      "summary": "On Tuesday night, the White House announced that the president has signed new legislation widening the bans on what contracts Commodity Futures Trading Commission (CFTC)-registered prediction markets like Kalshi and Polymarket can offer. The CFTC had the power to block wagers on activities determined to be against the public interest, but backers have said the [&#8230;]",
+      "published": "2026-12-30T18:25:25+00:00",
+      "source": "The Verge",
+      "ai_summary": "Білий дім оголосив про підписання закону, що розширює заборони на ринки прогнозів, зареєстровані в Комісії з торгівлі товарними ф'ючерсами (CFTC). Нові правила унеможливлюють створення спекулятивних ставок на події, пов'язані з війною та загибеллю людей.",
+      "ai_title": "У США заборонили ставки на прогнози про війну та смерть",
+      "video_keywords": "signing document, white house, US flag, press conference"
     }
   ],
   "Бізнес / Стартапи": [
@@ -231,23 +231,30 @@
       "ai_summary": "Генеральний директор китайського автовиробника XPeng прогнозує, що вже за три-чотири роки напрямок гуманоїдної робототехніки приноситиме компанії більше прибутку, ніж виробництво машин. Це свідчить про серйозний розворот стратегії компанії в бік штучного інтелекту та роботів.",
       "ai_title": "Роботи можуть стати прибутковішими за автомобілі для XPeng",
       "video_keywords": "humanoid robot, factory automation, futuristic technology, robot hand"
+    },
+    {
+      "title": "The worst hacks, breaches, and cyberattacks of 2026",
+      "link": "https://techcrunch.com/2026/12/30/the-worst-hacks-breaches-and-cyberattacks-of-2026/",
+      "summary": "From the massive DOGE data breach and the compromise of critical infrastructure to the hack of federal agencies, here are the most damaging security incidents and data breaches of 2026.",
+      "published": "2026-12-30T17:05:00+00:00",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "Geothermal promises to start reshaping the grid in 2027",
+      "link": "https://techcrunch.com/2026/12/30/geothermal-promises-to-start-reshaping-the-grid-in-2027/",
+      "summary": "Geothermal power made big strides in the past year, setting it up for a big 2027.",
+      "published": "2026-12-30T16:45:00+00:00",
+      "source": "TechCrunch"
+    },
+    {
+      "title": "Treating yourself after the holidays? How Oura Ring 5 and RingConn Gen 3 compare",
+      "link": "https://techcrunch.com/2026/12/30/treating-yourself-after-the-holidays-how-oura-ring-5-and-ringconn-gen-3-compare/",
+      "summary": "While both have plenty to offer, there are differences that could make one a better fit than the other for you.",
+      "published": "2026-12-30T15:43:18+00:00",
+      "source": "TechCrunch"
     }
   ],
   "Крипта": [
-    {
-      "title": "Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses",
-      "link": "https://cointelegraph.com/news/gold-worst-year-since-2013-bitcoin-braces-back-to-back-annual-losses?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Gold faces worst year since 2013, Bitcoin braces for back-to-back annual losses\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/11/01M6JYK2EH5NQHTWBFQ5A01VV5/hi-biggest-disappointments-in-crypto-in-2021.jpg\" /></p><p>Central bank buying and ETF inflows have cushioned gold’s decline, while",
-      "published": "2026-12-28T19:17:10+00:00",
-      "source": "Cointelegraph.com News"
-    },
-    {
-      "title": "Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks",
-      "link": "https://cointelegraph.com/markets/bitcoin-holds-48k-us-strikes-cuba-weigh-stocks?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bitcoin holds near $48.5K as US strikes on Cuba weigh on stocks\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MAYP02YYJ879HB1XBBEJZSK5/article-covers-101739-bitcoin-price-pares-weekend-gains-as-another-cme-gap-lurks-below-20k-960x640.webp\" /></p><p>The US dollar held near a 21-mont",
-      "published": "2026-12-28T16:43:29+00:00",
-      "source": "Cointelegraph.com News"
-    },
     {
       "title": "Aave proposal seeks to accelerate $477M leveraged ETH unwind",
       "link": "https://cointelegraph.com/news/aave-proposal-seeks-to-accelerate-477m-leveraged-eth-unwind?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
@@ -413,6 +420,26 @@
       "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bitcoin buyers on Coinbase, Binance in focus as $50K breakout stays play\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB3611FX57EQS4HC6XHD69ZK/hi-bitcoin-could-be-the-next-big-inflation-hedge-960x640.webp\" /></p><p>Buyers could propel Bitcoin past $50,000 amid relatively weak sell",
       "published": "2026-12-30T10:25:56+00:00",
       "source": "Cointelegraph.com News"
+    },
+    {
+      "title": "Bittensor co-founder pledges to repay users after $39M hack",
+      "link": "https://cointelegraph.com/news/bittensor-co-founder-pledges-reimburse-users-following-39m-hack?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bittensor co-founder pledges to repay users after $39M hack\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01MB3W0MM2ZD86BSRWAWC45320/red-version.jpeg\" /></p><p>Around $14 million in stolen TAO has been recovered as the decentralized AI network delays resuming operations.</p>",
+      "published": "2026-12-30T18:25:50+00:00",
+      "source": "Cointelegraph.com News",
+      "ai_summary": "Децентралізована мережа штучного інтелекту Bittensor відкладає відновлення роботи після масштабної кібератаки. Водночас розробникам вдалося повернути близько $14 мільйонів у токенах TAO, а керівництво пообіцяло компенсувати постраждалим користувачам усі втрати.",
+      "ai_title": "Співзасновник Bittensor обіцяє повернути кошти після ззлому на $39 мільйонів",
+      "video_keywords": "hacker computer screen, digital security shield, data breach"
+    },
+    {
+      "title": "Bitcoin price tests $49K as markets brace for Fed minutes",
+      "link": "https://cointelegraph.com/markets/bitcoin-price-tests-49k-as-markets-brace-for-fed-minutes?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+      "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bitcoin price tests $49K as markets brace for Fed minutes\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/2026/12/01M9B54N3WDZ20AXTJQS6PMMK1/crypto-bitcoin-btc-price-960x640-960x640-960x640.webp\" /></p><p>Bitcoin gained ground as investors weighed the outlook for monetary tightening in early 2",
+      "published": "2026-12-30T15:59:01+00:00",
+      "source": "Cointelegraph.com News",
+      "ai_summary": "Курс першої криптовалюти продемонстрував зростання, оскільки інвестори оцінюють перспективи подальшого посилення монетарної політики. Ринки готуються до публікації протоколів засідання Федеральної резервної системи США, що може вплинути на подальший рух активу.",
+      "ai_title": "Біткоїн тестує позначку $49 000 на тлі очікування протоколів ФРС",
+      "video_keywords": "bitcoin chart on monitor, stock market display, digital currency trading"
     }
   ]
 }
